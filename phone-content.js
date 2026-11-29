@@ -1,6 +1,32 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-13-qua-nhiet-tam-dung-sac",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Nhiệt độ và sạc",
+  "title": "iPhone 13 báo quá nhiệt, tạm dừng sạc: kiểm tra trước khi sửa",
+  "description": "Nhận biết phản ứng bảo vệ nhiệt, xử lý an toàn và ghi nhận tình trạng để khoanh vùng lỗi tái diễn.",
+  "date": "2026-11-29",
+  "sourceDate": "2026-05-14",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-13-temperature.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về cảnh báo nhiệt và tạm dừng sạc trên iPhone 13",
+  "tags": [
+    "iPhone 13",
+    "quá nhiệt",
+    "tạm dừng sạc",
+    "chẩn đoán"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Thiết bị quá nóng hoặc quá lạnh · 14/05/2026",
+      "url": "https://support.apple.com/en-us/118431"
+    }
+  ],
+  "body": "<h2>Nhận diện đúng triệu chứng</h2><p>Trên iPhone 13, cần phân biệt máy ấm khi làm việc với cảnh báo nhiệt độ hoặc thông báo tạm dừng sạc. Apple cho biết thiết bị có thể ấm khi cập nhật, khôi phục, sạc không dây hoặc chạy tác vụ nặng. Khi nhiệt độ bên trong vượt phạm vi bình thường, sạc có thể chậm hoặc dừng, màn hình tối và hiệu năng giảm.</p><h2>Xử lý an toàn trước</h2><p>Nếu xuất hiện màn hình cảnh báo nhiệt độ, Apple hướng dẫn tắt máy, chuyển đến nơi mát hơn, tránh nắng trực tiếp và chờ nguội. Thông báo Charging On Hold có thể xuất hiện khi máy quá nóng hoặc quá lạnh. Apple quy định nhiệt độ môi trường sử dụng từ 0–35°C; đây không phải ngưỡng nhiệt đo trên vỏ máy để kết luận hỏng linh kiện.</p><h2>Khoanh vùng khi lỗi lặp lại</h2><p>MRSTUDY đề nghị ghi lại ứng dụng đang chạy, kiểu sạc, môi trường và thời điểm cảnh báo. Sau khi máy nguội và hoạt động ổn định, sao lưu dữ liệu trước khi bàn giao kiểm tra. Nếu cảnh báo tái diễn trong điều kiện sử dụng nhẹ, hãy mang máy cùng bộ sạc đến nơi sửa chữa để đối chiếu tình trạng thực tế. Chỉ cảm giác nóng tay hoặc một lần tạm dừng sạc chưa đủ xác định lỗi pin, cổng sạc hay bo mạch.</p><h2>Phương án xử lý và hậu kiểm</h2><p>Hướng xử lý phụ thuộc kết quả chẩn đoán: điều chỉnh điều kiện sử dụng nếu nguyên nhân là môi trường hoặc tải công việc; chỉ sửa hay thay linh kiện khi đã xác định lỗi. MRSTUDY khuyến nghị hậu kiểm bằng cùng tác vụ từng gây cảnh báo, theo dõi sạc và khả năng sử dụng sau khi máy nguội. Nếu có phồng pin, hở vỏ hoặc mùi bất thường, ngừng sử dụng và sạc, không ép vỏ hoặc tự mở máy. Bài là định hướng tiếp nhận và chẩn đoán, không phải quy trình tháo máy. Minh họa do MRSTUDY tự vẽ, không phải ảnh giao diện thực tế.</p>"
+},
+{
   "id": "iphone-14-man-den-van-do-chuong",
   "type": "repair",
   "sourceSite": "iFixit",
