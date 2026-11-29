@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-don-dung-luong-an-toan",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "MacBook gần đầy ổ: dọn dung lượng từ đâu cho an toàn?",
+  "description": "Xem nhóm tệp chiếm chỗ, ưu tiên dữ liệu có thể xác định và kiểm tra bản sao trước khi xóa.",
+  "date": "2026-11-29",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-storage-cleanup.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về phân nhóm dung lượng trên MacBook",
+  "tags": [
+    "MacBook",
+    "dung lượng",
+    "lưu trữ",
+    "dọn tệp"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Giải phóng dung lượng Mac · 16/10/2026",
+      "url": "https://support.apple.com/en-us/102624"
+    }
+  ],
+  "body": "<p>Ổ khởi động gần đầy có thể khiến MacBook thiếu chỗ để tải, cài đặt hoặc sao chép. Apple hướng dẫn bắt đầu từ bảng Dung lượng để biết loại dữ liệu nào đang chiếm chỗ.</p><h2>Xem đúng nơi trước khi xóa</h2><p>Trên macOS Ventura 13 trở lên, mở menu Apple → Cài đặt hệ thống → Cài đặt chung → Dung lượng. Với macOS cũ hơn, chọn Giới thiệu về máy Mac này → Dung lượng. Nút thông tin cạnh một số nhóm cung cấp thêm cách quản lý. Theo Apple, Dữ liệu hệ thống là nhóm tổng hợp những tệp không thuộc nhóm cụ thể hơn.</p><h2>Ưu tiên tệp nhận ra được</h2><p>Apple đề xuất xem thư mục Tải về, ứng dụng không dùng và nội dung phương tiện có thể tải lại. Có thể chuyển tệp sang ổ ngoài. Tệp đưa vào Thùng rác chưa giải phóng chỗ cho đến khi dọn Thùng rác.</p><h2>Kiểm tra bản sao trước bước cuối</h2><p>MRSTUDY gợi ý bắt đầu bằng vài video hoặc bộ cài bạn biết rõ, tránh xóa hàng loạt chỉ vì tên thư mục lạ. Nếu chuyển tài liệu quan trọng ra ổ ngoài, mở thử bản sao trước khi xóa bản trên máy. Đọc lại danh sách trong Thùng rác rồi mới dọn; dừng lại nếu chưa xác định được tệp thuộc công việc nào. Minh họa do MRSTUDY tự vẽ.</p>"
+},
+{
+  "id": "iphone-thay-the-van-ban-go-tat",
+  "type": "knowledge",
+  "category": "iPhone",
+  "title": "Gõ nhanh trên iPhone bằng Thay thế văn bản",
+  "description": "Tạo chữ viết tắt cho câu hay dùng, phân biệt với tự sửa chính tả và xóa mục không còn cần.",
+  "date": "2026-11-29",
+  "readTime": 2,
+  "image": "./assets/knowledge/iphone-text-replacement.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về chữ gõ tắt và cụm văn bản trên iPhone",
+  "tags": [
+    "iPhone",
+    "bàn phím",
+    "gõ tắt",
+    "Thay thế văn bản"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Tự sửa, dự đoán và Thay thế văn bản · 30/03/2026",
+      "url": "https://support.apple.com/en-il/104995"
+    }
+  ],
+  "body": "<p>Nếu thường nhập lại một câu, bạn có thể tạo chữ gõ tắt bằng Thay thế văn bản trên iPhone. Apple cho phép gán một cụm dài cho chuỗi ký tự ngắn để dùng trong ô nhập văn bản.</p><h2>Tạo mục đầu tiên</h2><p>Mở Cài đặt → Cài đặt chung → Bàn phím → Thay thế văn bản. Chạm nút thêm, nhập câu đầy đủ vào Cụm từ và chuỗi gõ tắt vào Phím tắt, rồi lưu. Ví dụ do MRSTUDY đề xuất: dùng “xnhen” cho “Tôi xác nhận lịch hẹn.” Hãy thử trong một ghi chú trước khi dùng để trả lời khách.</p><h2>Phân biệt với tự sửa chính tả</h2><p>Theo Apple, Tự động sửa dùng từ điển bàn phím để sửa từ viết sai; Thay thế văn bản dùng cặp cụm từ và phím tắt bạn đã đặt. Để xóa một mục, mở lại danh sách, chạm Sửa, chọn nút xóa cạnh mục cần bỏ, xác nhận Xóa rồi Xong.</p><h2>Chọn câu ít phải sửa lại</h2><p>MRSTUDY gợi ý đặt chuỗi đủ khác từ thông thường để tránh bung câu ngoài ý muốn. Bắt đầu bằng lời chào hoặc câu xác nhận đơn giản. Với giá tiền, địa chỉ hay lịch hẹn, luôn đọc lại nội dung trước khi gửi; đừng dùng một mẫu cũ cho mọi khách. Không đưa mật khẩu hoặc mã xác thực vào câu mẫu. Minh họa là tranh gốc, không phải ảnh giao diện.</p>"
+},
+{
   "id": "iphone-tap-trung-chon-thong-bao",
   "type": "knowledge",
   "category": "iPhone",
