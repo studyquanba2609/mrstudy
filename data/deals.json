@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T03:06:15Z",
+  "updatedAt": "2026-11-29T07:06:52Z",
   "items": [
     {
       "id": "deal-1574131062-download",
@@ -937,6 +937,27 @@
       ],
       "icon": "./assets/deals/6761425441-icon.jpg",
       "image": "./assets/deals/6761425441-screen.jpg"
+    },
+    {
+      "id": "deal-1466120520-download",
+      "topicDate": "2026-11-29",
+      "name": "iVerify Basic",
+      "kind": "download",
+      "summary": "Tiện ích kiểm tra bảo mật thiết bị, hỗ trợ nhận diện vấn đề bảo mật và nâng cao nhận thức về nguy cơ. Phù hợp người muốn rà soát an toàn trên iPhone/iPad từ iOS 14, giao diện tiếng Anh.",
+      "sourceUrl": "https://appdrop.rs/en/deal/iverify-basic-1466120520",
+      "checkedAt": "2026-11-29T07:06:52Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/iverify-basic/id1466120520",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-11-29T07:06:52Z"
+        }
+      ],
+      "icon": "./assets/deals/1466120520-icon.jpg",
+      "image": "./assets/deals/1466120520-screen.jpg"
     }
   ],
   "reportedOffers": [

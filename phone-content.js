@@ -1,6 +1,56 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-duo-apple-uu-tien-sua-man-hinh-nut",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Báo cáo",
+  "title": "Apple được cho là ưu tiên sửa màn hình trong iPhone Duo bị nứt",
+  "description": "MacRumors ghi nhận thay đổi cách tiếp nhận máy khi linh kiện sửa chữa đã có thể đặt.",
+  "date": "2026-11-29",
+  "sourceDate": "2026-11-28",
+  "readTime": 1,
+  "image": "./assets/news/iphone-duo-display-service.svg",
+  "imageAlt": "Minh họa gốc về màn hình gập và dịch vụ sửa chữa",
+  "tags": [
+    "iPhone Duo",
+    "màn hình",
+    "bảo hành"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Joe Rossignol · 28/11/2026",
+      "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 28/11 cho biết khách gặp lỗi nứt màn hình trong iPhone Duo có thể được sửa máy thay vì đổi nguyên chiếc như giai đoạn đầu. Theo báo cáo, các điểm dịch vụ của Apple đã có khả năng đặt linh kiện, nên việc sửa chữa được ưu tiên trước phương án thay máy.</p><p>Trang này dẫn phản ánh từ một số khách hàng cho thấy việc xử lý có thể liên quan tới cụm màn hình trong, bản lề và pin. Đây là thông tin do MacRumors ghi nhận, chưa phải cam kết áp dụng cho mọi trường hợp hoặc mọi quốc gia. Người dùng cần hỏi điểm bảo hành về phương án cụ thể cho máy của mình.</p>"
+},
+{
+  "id": "iphone-20-pro-tin-don-phien-ban-gom",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Tin đồn iPhone 20 Pro có phiên bản giới hạn dùng gốm",
+  "description": "Thông tin rò rỉ mới đề cập linh kiện gốm, chưa rõ vị trí sử dụng hoặc khả năng thương mại hóa.",
+  "date": "2026-11-26",
+  "sourceDate": "2026-11-26",
+  "readTime": 1,
+  "image": "./assets/news/iphone-ceramic-concept.svg",
+  "imageAlt": "Minh họa gốc về vật liệu gốm, không phải thiết kế iPhone đã xác nhận",
+  "tags": [
+    "iPhone 20 Pro",
+    "gốm",
+    "tin đồn"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Tim Hardwick · 26/11/2026",
+      "url": "https://www.macrumors.com/2026/11/26/iphone-20-pro-ceramic-limited-edition-model/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 26/11 dẫn tài khoản Fixed Focus Digital trên Weibo nói rằng một số linh kiện gốm đang được chuẩn bị cho iPhone kỷ niệm 20 năm. Nguồn rò rỉ cho rằng quy mô sản xuất dự kiến nhỏ, làm dấy lên khả năng xuất hiện phiên bản giới hạn.</p><p>Hiện chưa rõ gốm sẽ nằm ở mặt lưng, khung hay một chi tiết nhỏ. Việc đưa vật liệu này vào sản phẩm còn phụ thuộc kết quả thử nghiệm kỹ thuật. Apple từng sử dụng gốm trên Apple Watch, nhưng điều đó không xác nhận thiết kế iPhone tương lai. Tên gọi iPhone 20 Pro, thời điểm bán và thông số sản phẩm vẫn là thông tin chưa được Apple công bố.</p>"
+},
+{
   "id": "iphone-13-qua-nhiet-tam-dung-sac",
   "type": "repair",
   "sourceSite": "Apple Support",
