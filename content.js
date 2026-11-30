@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-ghi-chu-nhanh-luu-y-tuong",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Ghi chú nhanh trên iPad: lưu ý tưởng khi đang làm việc",
+  "description": "Mở ghi chú từ Trung tâm điều khiển hoặc ứng dụng hỗ trợ và tìm lại trong thư mục Ghi chú nhanh.",
+  "date": "2026-11-30",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-quick-note.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về ghi chú nhanh trên iPad",
+  "tags": [
+    "iPad",
+    "Ghi chú nhanh",
+    "Quick Note",
+    "ghi chép"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Dùng Ghi chú nhanh trên iPad, iPadOS 27 · tài liệu không ghi ngày, đối chiếu 30/11/2026",
+      "url": "https://support.apple.com/en-euro/guide/ipad/ipad5d91fd88/27/ipados/27"
+    }
+  ],
+  "body": "<p>Ghi chú nhanh giúp ghi lại thông tin trên ứng dụng hoặc màn hình đang mở của iPad. Theo Apple, ghi chú có thể chứa liên kết, hình ảnh và nội dung ghi chép để bạn tìm lại ý tưởng sau đó.</p><h2>Chọn cách mở thuận tay</h2><p>Thêm nút Ghi chú nhanh vào Trung tâm điều khiển rồi chạm để mở. Trong ứng dụng hỗ trợ, dùng nút Chia sẻ → Thêm → Thêm vào Ghi chú nhanh. Nếu dùng bàn phím ngoài Apple, tổ hợp Globe-Q mở Ghi chú nhanh; khi cửa sổ này đã mở, Command-N tạo ghi chú mới. Với Apple Pencil, có thể vuốt lên từ góc dưới bên phải màn hình.</p><h2>Tìm lại và sắp xếp</h2><p>Mở ứng dụng Ghi chú, chọn Ghi chú nhanh trong danh sách thư mục. Apple lưu ý muốn khóa một ghi chú nhanh, bạn cần chuyển nó sang thư mục khác. Khi chuyển, nó trở thành ghi chú thông thường và không còn xuất hiện dưới dạng ghi chú nhanh trong ứng dụng khác.</p><h2>Dùng cho việc gì?</h2><p>MRSTUDY gợi ý dùng để ghi câu hỏi trong lúc đọc hoặc việc cần làm khi đang tra cứu. Trước khi kết thúc buổi làm việc, đặt lại tiêu đề và chuyển những ý quan trọng vào thư mục phù hợp để tránh bỏ quên. Minh họa do MRSTUDY tự vẽ, không phải ảnh giao diện.</p>"
+},
+{
+  "id": "macbook-goc-nong-phim-bo-tro",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "Góc nóng trên MacBook: gọi thao tác nhanh mà ít chạm nhầm",
+  "description": "Gán hành động cho góc màn hình và kết hợp phím bổ trợ khi muốn thao tác có chủ ý.",
+  "date": "2026-11-30",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-hot-corners.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về góc màn hình và phím bổ trợ trên MacBook",
+  "tags": [
+    "MacBook",
+    "Góc nóng",
+    "Hot Corners",
+    "macOS"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Dùng Góc nóng trên Mac, macOS 27 · tài liệu không ghi ngày, đối chiếu 30/11/2026",
+      "url": "https://support.apple.com/en-bw/guide/mac-help/mchlp3000/mac"
+    }
+  ],
+  "body": "<p>Góc nóng (Hot Corners) cho phép khởi chạy một hành động khi đưa con trỏ tới góc màn hình MacBook. Apple đưa ví dụ khóa màn hình hoặc bật trình bảo vệ màn hình, giúp gọi thao tác thường dùng bằng trackpad hay chuột.</p><h2>Gán một góc trước</h2><p>Mở Cài đặt hệ thống → Màn hình nền &amp; Dock → Góc nóng. Chọn menu của góc muốn dùng, chọn hành động rồi bấm Xong. Tài liệu Apple cho biết góc dưới bên phải mặc định dành cho Ghi chú nhanh; bạn có thể xem lại thiết lập nếu cửa sổ ghi chú thường xuất hiện ngoài ý muốn.</p><h2>Kết hợp phím bổ trợ</h2><p>Khi đang chọn hành động trong menu của góc, Apple cho phép giữ Command, Shift, Option hoặc Control, hay tổ hợp các phím này, để gán kèm phím bổ trợ. Ví dụ do MRSTUDY đề xuất: chọn khóa màn hình với Option để chủ động hơn khi sử dụng góc đó.</p><h2>Tập thói quen trước khi mở rộng</h2><p>MRSTUDY gợi ý chỉ cấu hình một góc, thử di chuyển con trỏ bình thường rồi thử lại cùng phím đã đặt. Chọn góc ít vướng vào cách bạn kéo cửa sổ hằng ngày. Sau vài buổi sử dụng mới thêm hành động khác; nếu thấy bất tiện, quay lại đúng menu để điều chỉnh. Minh họa là tranh gốc, không phải ảnh giao diện.</p>"
+},
+{
   "id": "macbook-don-dung-luong-an-toan",
   "type": "knowledge",
   "category": "MacBook",
