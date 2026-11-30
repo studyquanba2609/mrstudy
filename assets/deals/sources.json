@@ -694,5 +694,45 @@
         480
       ]
     }
+  },
+  "6818939740": {
+    "icon": {
+      "path": "./assets/deals/6818939740-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/53/80/3e538037-b9d3-7624-ad9e-1078ab75ce68/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "size": 37524,
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    "screen": {
+      "path": "./assets/deals/6818939740-screen.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/84/8e/c4848ea1-1033-0e73-caa4-9c1587d3e0bc/iPhone-6.3-1.png/320x480bb.jpg",
+      "size": 27593,
+      "dimensions": [
+        221,
+        480
+      ]
+    }
+  },
+  "6742772789": {
+    "icon": {
+      "path": "./assets/deals/6742772789-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/ee/f1/37eef166-8358-e3a5-d493-e6c7a0fd7e48/AppIcon-0-0-85-220-0-1-0-2x.png/512x512bb.png",
+      "size": 15031,
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    "screen": {
+      "path": "./assets/deals/6742772789-screen.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/f3/90/b2f390e6-5f87-965f-4e35-43fbc2d3808c/0x0ss_new.png/800x500bb.jpg",
+      "size": 60077,
+      "dimensions": [
+        800,
+        500
+      ]
+    }
   }
 }

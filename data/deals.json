@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:06:52Z",
+  "updatedAt": "2026-11-30T03:04:37Z",
   "items": [
     {
       "id": "deal-1574131062-download",
@@ -958,6 +958,48 @@
       ],
       "icon": "./assets/deals/1466120520-icon.jpg",
       "image": "./assets/deals/1466120520-screen.jpg"
+    },
+    {
+      "id": "deal-6818939740-download",
+      "topicDate": "2026-11-30",
+      "name": "Light Here: World Clock",
+      "kind": "download",
+      "summary": "Đồng hồ thế giới hiển thị giờ địa phương theo màu để biết lúc nào thuận tiện liên lạc. Xem chênh lệch múi giờ, tìm khung giờ chung và đặt widget; phù hợp người có người thân hoặc đồng nghiệp ở nước ngoài, iOS/iPadOS 18 trở lên.",
+      "sourceUrl": "https://appdrop.rs/en/deal/light-here-world-clock-6818939740",
+      "checkedAt": "2026-11-30T03:04:37Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/light-here-world-clock/id6818939740",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-11-30T03:04:37Z"
+        }
+      ],
+      "icon": "./assets/deals/6818939740-icon.jpg",
+      "image": "./assets/deals/6818939740-screen.jpg"
+    },
+    {
+      "id": "deal-6742772789-download",
+      "topicDate": "2026-11-30",
+      "name": "PasteTiny",
+      "kind": "download",
+      "summary": "Tiện ích Mac chỉnh kích thước ảnh trong clipboard, nén JPEG và khôi phục ảnh gốc bằng phím tắt. Hữu ích khi chèn ảnh vào tài liệu hoặc ghi chú, macOS 12.4 trở lên.",
+      "sourceUrl": "https://appdrop.rs/en/deal/pastetiny-6742772789",
+      "checkedAt": "2026-11-30T03:04:37Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/pastetiny/id6742772789",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-11-30T03:04:37Z"
+        }
+      ],
+      "icon": "./assets/deals/6742772789-icon.jpg",
+      "image": "./assets/deals/6742772789-screen.jpg"
     }
   ],
   "reportedOffers": [
