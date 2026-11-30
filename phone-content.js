@@ -1,6 +1,36 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-khong-tu-dieu-chinh-do-sang",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Màn hình",
+  "title": "iPhone 14 không tự đổi độ sáng: kiểm tra trước khi thay màn",
+  "description": "Phân biệt cài đặt, nhiệt độ và lỗi cảm biến ánh sáng; xác định khi nào cần chẩn đoán kỹ thuật.",
+  "date": "2026-11-30",
+  "sourceDate": "2026-10-29",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-14-auto-brightness.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về cảm biến ánh sáng và độ sáng màn hình iPhone 14",
+  "tags": [
+    "iPhone 14",
+    "độ sáng tự động",
+    "cảm biến ánh sáng",
+    "màn hình"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Chẩn đoán lỗi hiển thị iPhone · 29/10/2026",
+      "url": "https://support.apple.com/en-us/101966"
+    },
+    {
+      "title": "Apple Support · Độ sáng và màu màn hình · 20/11/2026",
+      "url": "https://support.apple.com/en-ie/109351"
+    }
+  ],
+  "body": "<h2>Ghi nhận đúng dấu hiệu</h2><p>Với iPhone 14, hãy ghi lại màn hình luôn tối, luôn sáng hay chỉ không thay đổi khi môi trường sáng tối khác nhau. Apple cho biết Độ sáng tự động dùng cảm biến ánh sáng môi trường; khi hoạt động, thanh độ sáng thay đổi theo điều kiện xung quanh. Máy quá nóng cũng có thể giảm độ sáng tối đa cho tới khi nguội.</p><h2>Kiểm tra an toàn bên ngoài</h2><p>Vào Cài đặt → Trợ năng → Màn hình &amp; Cỡ chữ, kiểm tra Độ sáng tự động. Apple đề xuất tắt rồi bật lại nếu khả năng thích ứng không đúng. Thử chỉnh tay trong Trung tâm điều khiển để ghi nhận màn hình có thay đổi hay không.</p><p>Trong tài liệu chẩn đoán, Apple hướng dẫn tháo ốp hoặc miếng bảo vệ và lau màn hình bằng khăn mềm, hơi ẩm, không xơ. Rút cáp và tắt máy trước khi lau; tránh nước vào khe hở, chất tẩy chứa thuốc tẩy hoặc hydrogen peroxide và khí nén.</p><h2>Khi cần kiểm tra kỹ thuật</h2><p>Nếu lỗi còn, tài liệu Apple chuyển sang chẩn đoán MRI. Khi bài kiểm tra Ambient Light Sensor thất bại, tài liệu chỉ định thay màn hình đối với iPhone 7 trở lên, bao gồm iPhone 14. Đây là kết luận dựa trên bài kiểm tra, không phải chỉ định thay màn chỉ từ việc máy trông tối. Apple cũng lưu ý thay linh kiện có thể chưa giải quyết được vấn đề.</p><h2>Bàn giao và hậu kiểm</h2><p>MRSTUDY đề nghị ghi lịch sử rơi, vào nước hoặc thay màn và sao lưu dữ liệu trước khi giao máy. Yêu cầu nơi sửa giải thích kết quả chẩn đoán và loại linh kiện dự kiến. Việc mở máy cần quy trình đúng model, bảo vệ pin và cụm cảm biến/Face ID; không tự cạy màn hoặc thử cáp khi chưa được đào tạo.</p><p>Apple yêu cầu xác nhận các chức năng màn hình và cảm biến sau sửa. MRSTUDY gợi ý kiểm tra lại trong điều kiện từng xuất hiện lỗi, cùng cảm ứng và Face ID trước khi nhận máy. Bài là định hướng chẩn đoán, không thay thế quy trình tháo lắp đầy đủ. Minh họa do MRSTUDY tự vẽ.</p>"
+},
+{
   "id": "iphone-duo-apple-uu-tien-sua-man-hinh-nut",
   "type": "news",
   "sourceSite": "MacRumors",
