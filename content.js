@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-khoa-an-ung-dung",
+  "type": "knowledge",
+  "category": "iPhone",
+  "title": "Khóa và ẩn ứng dụng trên iPhone: dùng đúng để giữ riêng tư",
+  "description": "Cách yêu cầu xác thực khi mở app, tìm lại ứng dụng đã ẩn và hiểu giới hạn bảo vệ trên từng iPhone.",
+  "date": "2026-12-01",
+  "readTime": 2,
+  "image": "./assets/knowledge/iphone-app-lock.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY: ứng dụng được bảo vệ bằng khóa, không phải giao diện thực tế",
+  "tags": [
+    "iPhone",
+    "riêng tư",
+    "khóa ứng dụng",
+    "Face ID"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Khóa hoặc ẩn ứng dụng trên iPhone · tài liệu không ghi ngày, đối chiếu 01/12/2026",
+      "url": "https://support.apple.com/en-by/guide/iphone/iph00f208d05/ios"
+    }
+  ],
+  "body": "<p>Khi đưa iPhone cho người khác xem ảnh hoặc tài liệu, bạn có thể muốn bảo vệ một số ứng dụng riêng. MRSTUDY gợi ý chọn từng app cần giữ kín thay vì bật hàng loạt rồi khó nhớ cách mở lại.</p><h2>Khóa hoặc ẩn bằng menu ứng dụng</h2><p>Theo Apple, nhấn giữ biểu tượng trên Màn hình chính, chọn Yêu cầu Face ID, Touch ID hoặc mật mã. Chọn yêu cầu xác thực để khóa; nếu có tùy chọn Ẩn và yêu cầu xác thực, xác nhận để ẩn. App đã ẩn chuyển vào thư mục Ẩn ở cuối Thư viện ứng dụng.</p><p>Để mở lại, vào thư mục này và xác thực. Muốn bỏ ẩn, nhấn giữ app, chọn Không yêu cầu Face ID hoặc lựa chọn tương ứng rồi xác thực. App xuất hiện lại trong Thư viện ứng dụng.</p><h2>Hiểu giới hạn trước khi dùng</h2><p>Apple cho biết trạng thái khóa/ẩn chỉ áp dụng trên iPhone đang thiết lập, không đồng bộ qua iCloud. Chỉ app tải riêng từ App Store mới có thể ẩn; không phải mọi app đều hỗ trợ khóa. Tên app ẩn vẫn có thể xuất hiện trong Thời gian sử dụng, thống kê pin hoặc lịch sử mua.</p><p>Khuyến nghị của MRSTUDY: thử đóng rồi mở lại một app sau khi thiết lập, đồng thời ghi nhớ nơi tìm app đã ẩn. Đừng coi việc biến mất biểu tượng là bằng chứng mọi dấu vết sử dụng đã bị xóa. Nếu dùng chung thiết bị, nên thống nhất quyền riêng tư trước khi cho mượn.</p>"
+},
+{
+  "id": "ipad-safari-danh-sach-doc-ngoai-tuyen",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Danh sách đọc Safari trên iPad: chuẩn bị bài đọc khi mất mạng",
+  "description": "Lưu trang vào Danh sách đọc, bật tự động lưu ngoại tuyến và kiểm tra trước chuyến đi.",
+  "date": "2026-12-01",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-reading-list.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY: iPad và danh sách bài đọc, không phải ảnh giao diện thực tế",
+  "tags": [
+    "iPad",
+    "Safari",
+    "Danh sách đọc",
+    "ngoại tuyến"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Lưu trang để đọc sau trong Safari trên iPad · tài liệu không ghi ngày, đối chiếu 01/12/2026",
+      "url": "https://support.apple.com/en-au/guide/ipad/ipad3b3c7222/ipados"
+    }
+  ],
+  "body": "<p>Nếu hay gặp bài hay khi đang bận, bạn có thể gom chúng vào Danh sách đọc của Safari trên iPad. Đây là lựa chọn đáng thử trước chuyến đi hoặc buổi học ở nơi mạng không ổn định.</p><h2>Thêm trang và tìm lại</h2><p>Theo Apple, mở trang trong Safari, chạm nút Chia sẻ rồi chọn Thêm vào Danh sách đọc. Với liên kết chưa mở, có thể nhấn giữ liên kết và chọn lệnh này.</p><p>Để xem, mở thanh bên của Safari và chọn Danh sách đọc. Nếu chưa thấy mục đó, dùng nút quay lại ở đầu thanh bên. Nhấn giữ một mục để đánh dấu đã đọc hoặc xóa khi không còn cần.</p><h2>Bật lưu ngoại tuyến</h2><p>Apple hướng dẫn vào Cài đặt → Ứng dụng → Safari, bật Tự động lưu ngoại tuyến trong phần Danh sách đọc. Tính năng này cho phép tải các mục để đọc khi không có Internet.</p><h2>Chuẩn bị trước khi rời mạng</h2><p>Khuyến nghị thực hành của MRSTUDY: chỉ chọn vài trang cần nhất, mở lại từ danh sách khi còn mạng, sau đó thử tắt kết nối và kiểm tra nội dung bạn định đọc. Nếu phần cần thiết chưa hiện, hãy chuẩn bị thêm ghi chú riêng hoặc tài liệu tải xuống hợp pháp trước chuyến đi.</p><p>Với tài liệu quan trọng, nên giữ bản do đơn vị phát hành cung cấp để dễ đối chiếu về sau. Dọn các mục đã đọc định kỳ cũng giúp danh sách dễ tìm hơn; đừng để nơi đọc sau trở thành một hàng chờ quá dài.</p>"
+},
+{
   "id": "ipad-ghi-chu-nhanh-luu-y-tuong",
   "type": "knowledge",
   "category": "iPad",
