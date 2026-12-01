@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:04:37Z",
+  "updatedAt": "2026-12-01T07:03:21Z",
   "items": [
     {
       "id": "deal-1574131062-download",
@@ -1000,6 +1000,27 @@
       ],
       "icon": "./assets/deals/6742772789-icon.jpg",
       "image": "./assets/deals/6742772789-screen.jpg"
+    },
+    {
+      "id": "deal-1436429074-download",
+      "topicDate": "2026-12-01",
+      "name": "FILCA - Vintage Film Camera",
+      "kind": "download",
+      "summary": "Máy ảnh phong cách phim cổ điển, có bộ lọc màu phim, chỉnh tốc độ màn trập và ISO, thêm hiệu ứng hạt phim. Phù hợp người thích chụp ảnh hoài cổ trên iPhone; một số tính năng Pro tính phí.",
+      "sourceUrl": "https://appdrop.rs/en/deal/filca-vintage-film-camera-1436429074",
+      "checkedAt": "2026-12-01T07:03:21Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/filca-vintage-film-camera/id1436429074",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-01T07:03:21Z"
+        }
+      ],
+      "icon": "./assets/deals/1436429074-icon.jpg",
+      "image": "./assets/deals/1436429074-screen.jpg"
     }
   ],
   "reportedOffers": [

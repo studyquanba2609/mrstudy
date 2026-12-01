@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-3-beta-3",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Beta",
+  "title": "Apple phát hành iOS 27.3 beta 3 cho nhà phát triển",
+  "description": "Bản thử nghiệm thứ ba nối tiếp beta 2 sau hai tuần.",
+  "date": "2026-12-01",
+  "sourceDate": "2026-11-30",
+  "readTime": 1,
+  "image": "./assets/news/ios-27-3-beta-3.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iOS 27.3 beta 3",
+  "tags": [
+    "iOS 27.3",
+    "beta",
+    "iPhone"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 30/11/2026",
+      "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/"
+    }
+  ],
+  "body": "<p>Ngày 30/11, MacRumors đưa tin Apple đã phát hành bản thử nghiệm thứ ba của iOS 27.3 cho các nhà phát triển đăng ký, sau khoảng hai tuần kể từ beta 2.</p><p>Nhánh iOS này đang thử bố cục tab dọc trong Safari và khả năng điều chỉnh màu trang web theo chế độ tối. Siri AI cũng được mở rộng thao tác trên nhiều ứng dụng; giới hạn sử dụng đã xuất hiện ở bản beta trước. Nguồn chưa nêu danh sách thay đổi riêng đầy đủ của beta 3.</p><p>MacRumors cho biết Apple dự kiến phát hành bản chính thức trong tháng 12. Đây vẫn là phần mềm thử nghiệm; người dùng máy chính nên cân nhắc chờ bản ổn định.</p>"
+},
+{
   "id": "iphone-13-finish-repair-sau-thay-man",
   "type": "repair",
   "sourceSite": "Apple Support",
