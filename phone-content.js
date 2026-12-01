@@ -1,6 +1,36 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-13-finish-repair-sau-thay-man",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Màn hình",
+  "title": "iPhone 13 hiện Finish Repair sau thay màn: cần kiểm tra gì?",
+  "description": "Hiểu trạng thái chưa hoàn tất sửa chữa, điều kiện chạy Repair Assistant và hậu kiểm màn hình sau xử lý.",
+  "date": "2026-12-01",
+  "sourceDate": "2026-11-05",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-13-finish-repair.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về kiểm tra hoàn tất sửa màn hình iPhone 13",
+  "tags": [
+    "iPhone 13",
+    "Finish Repair",
+    "Repair Assistant",
+    "thay màn"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Hoàn tất sửa chữa bằng Repair Assistant · 05/11/2026",
+      "url": "https://support.apple.com/en-us/120579"
+    },
+    {
+      "title": "Apple Support · Màn hình iPhone chính hãng · 22/10/2026",
+      "url": "https://support.apple.com/en-us/103256"
+    }
+  ],
+  "body": "<h2>Nhận diện trạng thái sau thay màn</h2><p>Nếu iPhone 13 vẫn dùng được nhưng mục Lịch sử linh kiện và dịch vụ hiện Finish Repair cạnh màn hình, hãy ghi lại đúng thông báo và thời điểm thay màn. Apple cho biết Repair Assistant cài dữ liệu hiệu chuẩn để hoàn tất sửa chữa; iPhone 13 nằm trong danh sách hỗ trợ đối với màn hình.</p><h2>Không đánh đồng mọi thông báo</h2><p>Theo Apple, Finish Repair có thể xuất hiện sau khi lắp màn Apple mới cho tới khi hoàn tất quy trình. Unknown có nhiều khả năng: linh kiện không chính hãng, hoạt động không đúng, chưa được xác minh và liên kết với máy, hoặc đã bị sửa đổi nên không xác minh được. Vì vậy một nhãn riêng lẻ chưa đủ kết luận toàn bộ chất lượng màn.</p><h2>Kiểm tra điều kiện trước khi thao tác</h2><p>Apple yêu cầu Wi-Fi, pin trên 20% và iOS mới nhất. Vào Cài đặt → Cài đặt chung → Giới thiệu → Lịch sử linh kiện và dịch vụ, chọn Restart &amp; Finish Repair nếu có rồi làm theo màn hình. MRSTUDY khuyến nghị sao lưu trước khi cập nhật hoặc giao máy lại cho nơi sửa.</p><h2>Nếu quy trình không hoàn tất</h2><p>Apple hướng dẫn kiểm tra lại các điều kiện trên và khởi động lại thiết bị. Nếu nơi khác đã lắp linh kiện, hãy yêu cầu nơi đó hoàn tất sửa chữa; linh kiện có thể bị Khóa kích hoạt. Không có đủ thông tin tài khoản cần thiết thì có thể không hoàn tất được. Đây không phải quy trình vượt khóa, cũng không phải cách biến mọi màn thay thế thành linh kiện được Apple xác minh.</p><h2>Hậu kiểm trước khi nhận máy</h2><p>Apple nêu màn không chính hãng có thể gặp lỗi cảm ứng, độ sáng, màu hoặc True Tone. MRSTUDY đề nghị kiểm tra cuộn và gõ ở nhiều vùng, độ sáng cùng màu hiển thị, sau đó ghi lại trạng thái linh kiện cuối cùng trên phiếu bàn giao. Kiểm tra thêm Face ID nếu máy đã được mở sửa. Nhãn hoàn tất không thay cho việc thử chức năng thực tế.</p><p>Nếu còn lỗi, cần chẩn đoán trực tiếp, không mặc định thay thêm màn hoặc sửa bo mạch. Không tự mở máy để thử cáp: quá trình này có rủi ro với pin và cụm cảm biến/Face ID. Minh họa do MRSTUDY tự vẽ; bài không phải hướng dẫn tháo lắp đầy đủ.</p>"
+},
+{
   "id": "iphone-14-khong-tu-dieu-chinh-do-sang",
   "type": "repair",
   "sourceSite": "Apple Support",
