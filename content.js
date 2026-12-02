@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-nen-giai-nen-zip-finder",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "Nén và giải nén ZIP trên MacBook bằng Finder",
+  "description": "Gom nhiều tệp để gửi, mở ZIP và kiểm tra dung lượng trước khi giải nén.",
+  "date": "2026-12-02",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-zip-finder.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về gom tệp vào ZIP, không phải giao diện Finder",
+  "tags": [
+    "MacBook",
+    "ZIP",
+    "Finder",
+    "tệp"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Nén và giải nén tệp trên Mac · tài liệu không ghi ngày, đối chiếu 02/12/2026",
+      "url": "https://support.apple.com/guide/mac-help/zip-and-unzip-files-and-folders-on-mac-mchlp2528/mac"
+    }
+  ],
+  "body": "<p>Khi cần gửi một nhóm tài liệu, gom chúng vào ZIP giúp người nhận tải một tệp thay vì lần lượt nhiều tệp. MRSTUDY gợi ý đặt các tài liệu liên quan vào một thư mục có tên rõ trước khi nén.</p><h2>Tạo ZIP ngay trong Finder</h2><p>Theo Apple, trong Finder hoặc trên màn hình nền, giữ Control rồi bấm vào tệp hay thư mục, chọn Nén. Nén một mục sẽ tạo tệp mang tên mục gốc với đuôi .zip; chọn nhiều mục rồi nén sẽ tạo Archive.zip.</p><p>Để giải nén, bấm đúp tệp ZIP. Nội dung được mở rộng trong cùng thư mục với tệp nén. Nếu không mở được, Apple hướng dẫn kiểm tra máy còn đủ dung lượng cho nội dung sau giải nén; tệp do người khác gửi có thể cần được nén và gửi lại.</p><h2>Kiểm tra trước khi gửi hoặc xóa bản gốc</h2><p>Khuyến nghị của MRSTUDY: đổi tên tệp ZIP theo dự án và ngày để tránh nhầm nhiều bản Archive.zip. Thử giải nén một bản vào chỗ riêng, mở vài tài liệu quan trọng và đối chiếu danh sách tệp trước khi gửi.</p><p>Đừng xóa tài liệu gốc chỉ vì đã tạo được ZIP. Với hồ sơ cần giữ lâu, nên có bản sao lưu riêng và kiểm tra khả năng mở lại. Khi nhận tệp lạ, xác nhận người gửi trước khi mở nội dung hoặc chạy bất kỳ ứng dụng nào bên trong.</p>"
+},
+{
+  "id": "iphone-live-text-sao-chep-chu-anh",
+  "type": "knowledge",
+  "category": "iPhone",
+  "title": "Live Text trên iPhone: lấy chữ từ ảnh và video",
+  "description": "Sao chép đoạn chữ sang Ghi chú, nhận diện thao tác nhanh và kiểm tra lại dữ liệu quan trọng.",
+  "date": "2026-12-02",
+  "readTime": 2,
+  "image": "./assets/knowledge/iphone-live-text.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về lấy chữ từ ảnh, không phải ảnh giao diện thực tế",
+  "tags": [
+    "iPhone",
+    "Live Text",
+    "Văn bản trực tiếp",
+    "Ảnh"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Tương tác với chữ trong ảnh hoặc video bằng Live Text · tài liệu không ghi ngày, đối chiếu 02/12/2026",
+      "url": "https://support.apple.com/en-gb/guide/iphone/iph37fdd714b/ios"
+    }
+  ],
+  "body": "<p>Ảnh chụp bảng thông tin hoặc tài liệu có thể chứa đoạn chữ bạn muốn đưa vào ghi chú. Live Text giúp giảm thao tác gõ lại; MRSTUDY khuyến nghị dùng nó như điểm bắt đầu rồi đối chiếu với ảnh gốc.</p><h2>Bật và chọn chữ</h2><p>Theo Apple, vào Cài đặt → Cài đặt chung → Ngôn ngữ &amp; Vùng, bật Live Text. Tính năng không hỗ trợ mọi ngôn ngữ hoặc khu vực.</p><p>Mở ảnh hoặc tạm dừng video có chữ, chạm nút phát hiện văn bản rồi nhấn giữ đoạn chữ. Kéo các điểm chọn để lấy phần cần thiết và chọn Sao chép; sau đó dán vào Ghi chú hoặc ứng dụng khác. Menu còn có lựa chọn dịch, tra cứu và chia sẻ tùy nội dung.</p><h2>Thao tác nhanh đúng nội dung</h2><p>Apple cho biết Live Text có thể đưa ra thao tác như gọi điện, chỉ đường hoặc mở trang web theo thông tin nhận dạng. Hãy đọc lại số hoặc địa chỉ trước khi chạm, đặc biệt với ảnh do người khác gửi.</p><h2>Đối chiếu trước khi dùng</h2><p>Khuyến nghị của MRSTUDY: kiểm tra từng ký tự ở mã hàng, số điện thoại và số tài khoản thay vì tin hoàn toàn vào kết quả. Với một đoạn dài, dán vào ghi chú để rà soát xuống dòng, dấu câu và phần chữ bị thiếu trước khi chuyển tiếp.</p><p>Nếu chưa thấy lựa chọn văn bản, thử ảnh khác có chữ rõ để khoanh vùng. Đừng coi việc một ảnh không nhận chữ là bằng chứng camera hỏng. Tránh chia sẻ ảnh tài liệu riêng tư chỉ để nhờ sao chép một đoạn ngắn.</p>"
+},
+{
   "id": "iphone-khoa-an-ung-dung",
   "type": "knowledge",
   "category": "iPhone",
