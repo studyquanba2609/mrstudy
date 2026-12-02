@@ -1,6 +1,54 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-3-public-beta-3",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Beta",
+  "title": "iOS 27.3 beta 3 mở cho người dùng thử nghiệm",
+  "description": "Người tham gia chương trình beta công khai đã có thể cài bản thử thứ ba.",
+  "date": "2026-12-02",
+  "sourceDate": "2026-12-01",
+  "readTime": 1,
+  "image": "./assets/news/ios-27-3-public-beta-3.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iOS 27.3 · Public beta 3",
+  "tags": [
+    "Beta",
+    "iOS 27.3"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 01/12/2026",
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-public-beta-3/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 01/12 cho biết Apple đã mở iOS 27.3 beta 3 cho người dùng thử nghiệm công khai. Người đã đăng ký chương trình Apple Beta Software Program có thể tìm bản thử trong phần Cập nhật phần mềm trên iPhone.</p><p>Trong nhánh 27.3, Safari đang thử tab dọc và khả năng làm tối trang web theo chế độ hiển thị. Siri AI được mở rộng khả năng thao tác trong và giữa các ứng dụng Apple. Các tính năng này thuộc đợt thử nghiệm 27.3 và đã được giới thiệu qua nhiều bản beta.</p><p>MacRumors dự kiến bản chính thức ra mắt trong tháng 12. Nếu cần iPhone ổn định cho công việc hằng ngày, người dùng có thể chờ bản phát hành chính thức.</p>"
+},
+{
+  "id": "iphone-18-18e-tin-don-dung-chung-linh-kien",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Tin đồn iPhone 18 và 18e có thể dùng chung nhiều linh kiện",
+  "description": "Các rò rỉ đề cập khả năng thu hẹp khác biệt giữa hai mẫu, nhưng còn bất nhất về màn hình.",
+  "date": "2026-12-02",
+  "sourceDate": "2026-12-01",
+  "readTime": 1,
+  "image": "./assets/news/iphone-18-18e-tin-don-dung-chung-linh-kien.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone 18 và 18e · Tin đồn",
+  "tags": [
+    "Tin đồn",
+    "iPhone 18"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Hartley Charlton · 01/12/2026",
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18-downgrades/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 01/12 dẫn tài khoản Fixed Focus Digital trên Weibo cho rằng Apple có thể đưa một số công đoạn sản xuất iPhone 18 bản tiêu chuẩn gần với iPhone 18e. Các rò rỉ còn đề cập khả năng hai mẫu dùng chung chip A20. Ảnh mô hình do Sonny Dickson đăng cũng gợi ý iPhone 18e có thể chuyển sang Dynamic Island.</p><p>Hai mẫu vẫn được đồn khác nhau về tốc độ làm tươi màn hình và số camera sau. Kích thước màn hình 18e còn có thông tin trái chiều. Mô hình rò rỉ chỉ gợi ý hình dáng bên ngoài. Apple chưa xác nhận thiết kế hay cấu hình, nên chưa thể kết luận mức chênh lệch thực tế giữa hai mẫu.</p>"
+},
+{
   "id": "iphone-14-camera-rung-gia-do-nam-cham",
   "type": "repair",
   "sourceSite": "Apple Support",

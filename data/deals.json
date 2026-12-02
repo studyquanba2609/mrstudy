@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:03:21Z",
+  "updatedAt": "2026-12-02T07:05:33Z",
   "items": [
     {
       "id": "deal-1574131062-download",
@@ -1021,6 +1021,27 @@
       ],
       "icon": "./assets/deals/1436429074-icon.jpg",
       "image": "./assets/deals/1436429074-screen.jpg"
+    },
+    {
+      "id": "deal-957061929-download",
+      "topicDate": "2026-12-02",
+      "name": "PDF Scanner: Date Stamp",
+      "kind": "download",
+      "summary": "Quét giấy tờ hoặc nhập ảnh, sắp xếp trang rồi xuất PDF có dấu ngày giờ và ghi chú. Hợp để lưu biên lai, biểu mẫu hoặc hồ sơ công việc trên iPhone và iPad từ phiên bản hệ điều hành 15.8. Có mục mua trong ứng dụng.",
+      "sourceUrl": "https://appdrop.rs/en/deal/pdf-scanner-date-stamp-957061929",
+      "checkedAt": "2026-12-02T07:05:33Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/pdf-scanner-date-stamp/id957061929",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-02T07:05:33Z"
+        }
+      ],
+      "icon": "./assets/deals/957061929-icon.jpg",
+      "image": "./assets/deals/957061929-screen.jpg"
     }
   ],
   "reportedOffers": [

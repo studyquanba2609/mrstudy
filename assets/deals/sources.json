@@ -51,6 +51,26 @@
       ]
     }
   },
+  "957061929": {
+    "icon": {
+      "path": "./assets/deals/957061929-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/de/1b/93de1b57-35c9-25e5-bdda-b0f9fff360e6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "size": 37298,
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    "screen": {
+      "path": "./assets/deals/957061929-screen.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/bf/e7/d6bfe7ff-ebe5-fe8b-daa9-f543b9105ecb/pr_source.jpg/640x1136bb.jpg",
+      "size": 34759,
+      "dimensions": [
+        361,
+        640
+      ]
+    }
+  },
   "1012363691": {
     "icon": {
       "path": "./assets/deals/1012363691-icon.jpg",
