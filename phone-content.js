@@ -1,6 +1,41 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-camera-rung-gia-do-nam-cham",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Camera",
+  "title": "Camera iPhone 14 rung, khó lấy nét: kiểm tra giá đỡ trước khi thay",
+  "description": "Khoanh vùng ảnh hưởng của phụ kiện từ tính và rung kéo dài; xác định khi nào cần kiểm tra cụm camera.",
+  "date": "2026-12-02",
+  "sourceDate": "2026-10-22",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-14-camera-mount.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về camera và giá đỡ, không phải ảnh tháo máy",
+  "tags": [
+    "iPhone 14",
+    "camera rung",
+    "lấy nét",
+    "giá đỡ",
+    "nam châm"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Camera hoặc flash không hoạt động · 22/10/2026",
+      "url": "https://support.apple.com/en-us/102514"
+    },
+    {
+      "title": "Apple Support · Phụ kiện từ tính ảnh hưởng camera · 22/01/2024",
+      "url": "https://support.apple.com/en-au/102434"
+    },
+    {
+      "title": "Apple Support · Rung động ảnh hưởng camera · 10/11/2023",
+      "url": "https://support.apple.com/es-es/102175"
+    }
+  ],
+  "body": "<h2>Ghi lại triệu chứng trên iPhone 14</h2><p>Nếu hình xem trước rung dù tay giữ yên, camera liên tục tìm nét hoặc ảnh mờ sau khi dùng giá đỡ, hãy ghi lại lỗi xuất hiện ở chế độ nào và có còn khi tháo phụ kiện hay không. MRSTUDY khuyến nghị thử trong chỗ đủ sáng, với vật đứng yên; chỉ một ảnh mờ chưa đủ kết luận hỏng cụm camera.</p><h2>Hai khả năng cần phân biệt</h2><p>Apple cho biết nam châm hoặc tấm kim loại có từ tính đặt gần camera sau có thể gây nhiễu cảm biến vị trí ống kính, ảnh hưởng chống rung quang học và tự động lấy nét. Tác động này có thể chỉ tạm thời. Vì vậy, tháo phụ kiện là bước khoanh vùng trước khi quyết định sửa.</p><p>Mặt khác, theo Apple, tiếp xúc trực tiếp lâu dài với rung biên độ cao ở một số dải tần có thể làm giảm hiệu suất các hệ thống camera. Hãng không khuyến nghị gắn iPhone lên xe máy động cơ công suất hoặc phân khối lớn. Với xe nhỏ hơn, giá đỡ giảm rung có thể giảm nguy cơ; vẫn nên tránh sử dụng kéo dài thường xuyên.</p><h2>Kiểm tra an toàn trước khi giao sửa</h2><p>Theo hướng dẫn Apple, tháo ốp, phụ kiện hoặc miếng che có thể cản camera hay đặt nam châm gần camera; lau kính bằng khăn microfiber. Khởi động lại, cập nhật iOS rồi thử chụp, chuyển giữa camera trước và sau để xác định bên gặp lỗi.</p><p>MRSTUDY đề nghị so sánh ảnh và video ngắn trong cùng điều kiện trước và sau khi tháo giá đỡ. Không cố tạo rung hoặc đưa nam châm sát camera để tái hiện lỗi. Nếu hết lỗi, đổi cách gắn phụ kiện và theo dõi; nếu vẫn rung hoặc không lấy nét, cần chẩn đoán trực tiếp. Apple khuyến nghị dịch vụ sửa chữa khi các bước kiểm tra không giải quyết được vấn đề.</p><h2>Phương án xử lý và hậu kiểm</h2><p>Khi bàn giao, cung cấp video lỗi, lịch sử rơi va chạm và loại giá đỡ đã dùng. Chỉ quyết định sửa hoặc thay cụm sau khi kỹ thuật viên xác định nguyên nhân; mô tả từ xa không phân biệt chắc chắn lỗi camera, kết nối hay phần cứng khác. Sao lưu dữ liệu trước khi giao máy.</p><p>Sau xử lý, thử lấy nét gần và xa, ảnh tĩnh, video và chuyển camera; kiểm tra lại Face ID nếu máy đã được mở. Không tự tháo máy hoặc tác động lên cụm camera vì có rủi ro với pin, cáp và linh kiện. Bài dùng minh họa gốc, không thay thế quy trình sửa chữa đầy đủ.</p>"
+},
+{
   "id": "ios-27-3-beta-3",
   "type": "news",
   "sourceSite": "MacRumors",
