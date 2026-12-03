@@ -8,6 +8,53 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-sap-xep-trung-tam-dieu-khien",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Sắp xếp Trung tâm điều khiển trên iPad cho thao tác hằng ngày",
+  "description": "Thêm, di chuyển và đổi kích thước điều khiển theo nhu cầu sử dụng.",
+  "date": "2026-12-03",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-control-center.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về sắp xếp điều khiển, không phải ảnh giao diện iPad",
+  "tags": [
+    "iPad",
+    "Trung tâm điều khiển",
+    "iPadOS"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Dùng và tùy chỉnh Trung tâm điều khiển, iPadOS 27 · tài liệu không ghi ngày, đối chiếu 03/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/ipad/ipade572ca56/27/ipados/27"
+    }
+  ],
+  "body": "<p>Trung tâm điều khiển tiện nhất khi những nút bạn dùng nhiều nằm ở vị trí dễ nhớ. MRSTUDY gợi ý bắt đầu với vài thao tác hằng ngày, chẳng hạn chỉnh độ sáng và âm lượng, rồi bổ sung dần theo nhu cầu.</p><h2>Mở và chỉnh bố cục</h2><p>Theo hướng dẫn Apple cho iPadOS 27, vuốt xuống từ góc trên bên phải để mở Trung tâm điều khiển. Chạm nút Thêm ở góc trên trái để bắt đầu chỉnh sửa. Kéo một điều khiển sang vị trí mới; dùng nút Xóa ở góc của điều khiển để bỏ khỏi bố cục.</p><p>Để thêm nút, chọn Thêm điều khiển rồi chọn trong thư viện. Có thể kéo tay nắm ở góc dưới bên phải của điều khiển để đổi kích thước. Khi xong, vuốt lên từ giữa cạnh dưới để đóng.</p><h2>Khám phá lựa chọn bên trong</h2><p>Apple cho biết nhiều điều khiển có thêm lựa chọn khi nhấn giữ. Ví dụ, nhấn giữ điều khiển Camera để chọn chụp ảnh, selfie hoặc quay video. Hãy thử với những nút thường dùng để biết có thể mở nhanh thao tác nào.</p><h2>Chọn bố cục dễ nhớ</h2><p>Khuyến nghị của MRSTUDY là chỉ đổi vài vị trí mỗi lần rồi dùng thử trong một ngày. Đặt những nút liên quan gần nhau và để nút ít dùng ở khu vực khác. Nếu thường chạm nhầm, thử tăng kích thước hoặc đổi vị trí thay vì thêm nhiều nút mới.</p><p>Cách bố trí tốt là cách bạn tìm được thao tác quen thuộc nhanh chóng. Chụp lại bố cục trước khi thử thay đổi lớn cũng giúp bạn dễ khôi phục cách sắp xếp cũ.</p>"
+},
+{
+  "id": "macbook-trackpad-cham-bam-toc-do",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "Chỉnh trackpad MacBook: chạm để bấm, bấm phụ và tốc độ con trỏ",
+  "description": "Làm quen các tùy chọn trackpad và thử từng thay đổi để thao tác thoải mái hơn.",
+  "date": "2026-12-03",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-trackpad-settings.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về trackpad và con trỏ, không phải ảnh giao diện macOS",
+  "tags": [
+    "MacBook",
+    "trackpad",
+    "con trỏ",
+    "macOS"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Cài đặt Trackpad, macOS 27 · tài liệu không ghi ngày, đối chiếu 03/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp1226/27/mac/27"
+    }
+  ],
+  "body": "<p>Nếu mới chuyển sang MacBook, cảm giác phải bấm xuống hoặc cách mở menu có thể chưa quen. MRSTUDY gợi ý xem cài đặt trackpad trước khi thay đổi thói quen dùng máy, rồi điều chỉnh từng mục một.</p><h2>Mở cài đặt Trackpad</h2><p>Theo Apple, vào menu Apple → Cài đặt hệ thống → Trackpad. Các tùy chọn xuất hiện phụ thuộc máy và loại trackpad đang dùng. Trong phần Trỏ &amp; Bấm, tốc độ di chuyển giúp chỉnh độ nhanh của con trỏ khi rê ngón tay.</p><p>Chạm để bấm cho phép chạm một ngón để thực hiện cú bấm. Mục Bấm phụ dùng để chọn cử chỉ mở menu ngữ cảnh. Nếu có tùy chọn lực bấm, bạn có thể chỉnh mức nhấn cần thiết; Force Click và phản hồi xúc giác cũng có mục bật riêng trên thiết bị hỗ trợ.</p><h2>Kiểm tra cách cuộn và thu phóng</h2><p>Apple mô tả Cuộn tự nhiên là di chuyển nội dung cửa sổ cùng hướng ngón tay. Trong phần Cuộn &amp; Thu phóng còn có lựa chọn chụm hoặc tách hai ngón để thay đổi mức phóng và chạm hai lần bằng hai ngón để thu phóng thông minh.</p><h2>Thử trong công việc thật</h2><p>Khuyến nghị của MRSTUDY là mở một thư mục và một tài liệu để thử chọn tệp, mở menu và cuộn trang sau mỗi thay đổi. Nếu con trỏ thường vượt quá vị trí cần chọn, thử giảm tốc độ từng chút rồi dùng lại với tác vụ quen thuộc.</p><p>Ghi nhớ lựa chọn cũ trước khi chỉnh giúp bạn dễ quay lại. Tránh đổi đồng thời mọi cử chỉ vì sẽ khó nhận ra mục nào làm thao tác thuận tay hơn.</p>"
+},
+{
   "id": "macbook-nen-giai-nen-zip-finder",
   "type": "knowledge",
   "category": "MacBook",
