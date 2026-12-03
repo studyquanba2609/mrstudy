@@ -1,6 +1,40 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-tu-khoi-dong-lai-khi-dang-dung",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Nguồn và iOS",
+  "title": "iPhone 14 tự khởi động lại khi đang dùng: khoanh vùng trước khi sửa",
+  "description": "Ghi nhận tình huống lỗi, phân biệt cảm ứng và ứng dụng, chuẩn bị dữ liệu trước chẩn đoán.",
+  "date": "2026-12-03",
+  "sourceDate": "2026-11-04",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-14-unexpected-restart.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone tự khởi động lại, không phải ảnh tháo máy",
+  "tags": [
+    "iPhone 14",
+    "khởi động lại",
+    "treo máy",
+    "chẩn đoán"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Chẩn đoán pin, sạc và nguồn, mục khởi động lại bất thường · 04/11/2026",
+      "url": "https://support.apple.com/en-us/101969"
+    },
+    {
+      "title": "Apple Support · Sổ tay sửa chữa iPhone 14 · 12/01/2026",
+      "url": "https://support.apple.com/en-us/100308"
+    },
+    {
+      "title": "Apple Support · iOS Recovery · 22/09/2026",
+      "url": "https://support.apple.com/en-vn/128061"
+    }
+  ],
+  "body": "<h2>Ghi nhận đúng biểu hiện</h2><p>Với iPhone 14 đang dùng bỗng hiện logo rồi quay lại màn hình khóa, MRSTUDY đề nghị ghi lại giờ xảy ra, ứng dụng đang mở, mức pin và việc máy có đang sạc hay không. Nếu lỗi lặp lại, video từ một thiết bị khác có thể giúp kỹ thuật viên hiểu triệu chứng.</p><h2>Khoanh vùng ứng dụng và cảm ứng</h2><p>Apple liệt kê nhiều biểu hiện khác nhau như tự hiện logo, khởi động thành vòng lặp, đứng hình hoặc tắt hẳn. Khi máy còn hiển thị nhưng không phản hồi, hãng hướng dẫn quan sát đồng hồ hoặc kim giây trên biểu tượng Đồng hồ. Nếu thời gian vẫn chạy, cần kiểm tra theo hướng Multi-Touch. Apple cũng yêu cầu thử trên nhiều ứng dụng cài sẵn trước khi đưa máy vào quy trình dịch vụ. Lỗi chỉ xuất hiện trong một ứng dụng cần được khoanh vùng ở ứng dụng đó.</p><p>Đây là cách chọn hướng kiểm tra ban đầu. MRSTUDY khuyến nghị lưu cả tình huống máy hoạt động bình thường để so sánh, thay vì chỉ mô tả chung là “lỗi nguồn”.</p><h2>Chuẩn bị trước phương án phục hồi</h2><p>Nếu máy còn truy cập được, hãy sao lưu dữ liệu quan trọng trước khi giao sửa hoặc thực hiện thao tác phục hồi. Với iOS 27, Apple cung cấp iOS Recovery và tùy chọn chẩn đoán cần Wi-Fi. Mục Xóa tất cả nội dung và cài đặt sẽ xóa dữ liệu, nên cần đọc kỹ lựa chọn trên màn hình trước khi xác nhận.</p><h2>Khi nào cần chẩn đoán trực tiếp?</h2><p>Theo tài liệu Apple, khi các bước ban đầu chưa giải quyết được lỗi, cần kiểm tra chẩn đoán, trong đó có Mobile Resource Inspector. Linh kiện hỏng hoặc sai vị trí có thể cần được kiểm tra theo sổ tay. Việc thay linh kiện vẫn có thể không giải quyết được vấn đề.</p><p>MRSTUDY không kết luận phải thay pin hay sửa bo mạch chỉ từ mô tả tự khởi động. Hãy cung cấp lịch sử rơi, vào nước hoặc sửa trước đó để nơi tiếp nhận xây dựng phương án phù hợp. Không tự mở máy thử cáp vì có rủi ro với pin, linh kiện và cụm Face ID.</p><h2>Hậu kiểm</h2><p>Sau xử lý, thử lại các ứng dụng và tình huống từng gây lỗi, kiểm tra sạc, cảm ứng cùng Face ID nếu máy đã được mở. Với lỗi chập chờn, cần thống nhất thời gian theo dõi và cách báo lại. Minh họa do MRSTUDY tự vẽ; bài không phải quy trình tháo lắp đầy đủ.</p>"
+},
+{
   "id": "ios-27-3-public-beta-3",
   "type": "news",
   "sourceSite": "MacRumors",
