@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-duo-thieu-linh-kien-sua-man",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Báo cáo",
+  "title": "Một số Apple Store thiếu linh kiện sửa màn hình iPhone Duo",
+  "description": "Theo báo cáo, cửa hàng có thể đề xuất đổi máy khi thiếu linh kiện.",
+  "date": "2026-12-03",
+  "sourceDate": "2026-12-02",
+  "readTime": 1,
+  "image": "./assets/news/iphone-duo-thieu-linh-kien-sua-man.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về dịch vụ sửa màn hình gập",
+  "tags": [
+    "iPhone Duo",
+    "màn hình",
+    "dịch vụ"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 02/12/2026",
+      "url": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 02/12 dẫn Bloomberg cho biết Apple đã thông báo nội bộ về tình trạng thiếu linh kiện sửa iPhone Duo tại các cửa hàng. Tuần trước, hãng bắt đầu sửa màn hình hỏng thay vì đổi cả máy. Theo báo cáo, khi màn hình trong bị nứt, việc sửa liên quan đến bản lề, hai viên pin, màn hình trong và lớp phủ mờ.</p><p>Khi thiếu linh kiện, nhân viên có thể đề xuất máy thay thế hoặc máy mới từ kho bán lẻ. Khách vẫn có thể phải chờ nếu cửa hàng hết máy phù hợp. Báo cáo chưa nêu mốc bổ sung linh kiện cụ thể. Nếu cần sửa, hãy hỏi điểm tiếp nhận về phương án và thời gian dự kiến cho máy của mình.</p>"
+},
+{
   "id": "iphone-14-tu-khoi-dong-lai-khi-dang-dung",
   "type": "repair",
   "sourceSite": "Apple Support",
