@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-chu-lon-chu-dam-de-doc",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Chỉnh chữ lớn và chữ đậm trên iPad để dễ đọc hơn",
+  "description": "Tăng kích thước chữ từng mức, bật chữ đậm và kiểm tra trong ứng dụng thường dùng.",
+  "date": "2026-12-04",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-larger-text.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về các cỡ chữ trên iPad",
+  "tags": [
+    "iPad",
+    "cỡ chữ",
+    "Trợ năng",
+    "chữ đậm"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Tùy chọn màn hình và cỡ chữ trên iPhone, iPad · 02/06/2026",
+      "url": "https://support.apple.com/en-gb/111773"
+    }
+  ],
+  "body": "<p>Nếu thường phải đưa iPad lại gần để đọc, bạn có thể thử tăng cỡ chữ và độ đậm trước khi thay đổi nhiều cài đặt khác. MRSTUDY gợi ý bắt đầu bằng ứng dụng đọc hằng ngày để dễ so sánh.</p><h2>Tăng cỡ chữ trong Trợ năng</h2><p>Theo Apple, các tùy chọn nằm trong Cài đặt → Trợ năng → Màn hình &amp; Cỡ chữ. Vào Chữ lớn hơn, bật Kích cỡ Trợ năng lớn hơn nếu cần, rồi kéo thanh trượt đến mức phù hợp. Bật Chữ đậm để nét chữ đậm hơn.</p><p>Apple cũng cung cấp Hình dạng nút, giúp nhận biết nút bằng dấu hiệu hình dạng, chẳng hạn gạch dưới nút quay lại. Bạn có thể thử riêng tùy chọn này nếu thường khó phân biệt phần chữ có thể chạm.</p><h2>Chọn mức phù hợp với việc đang làm</h2><p>Khuyến nghị thực hành của MRSTUDY: tăng từng mức nhỏ, quay lại ứng dụng và đọc thử một đoạn đủ dài. Kiểm tra cả danh sách, nút và ô nhập liệu, rồi điều chỉnh tiếp theo nhu cầu. Khi đang hỗ trợ người thân, hãy để chính họ chọn mức nhìn thoải mái.</p><p>Nên ghi lại cài đặt ban đầu để dễ đổi lại nếu thấy bất tiện. Thử cỡ chữ và chữ đậm lần lượt sẽ giúp biết thay đổi nào phù hợp hơn. Nếu chỉ cần đọc một tài liệu cụ thể, hãy kiểm tra thêm tùy chọn hiển thị của ứng dụng đang mở.</p>"
+},
+{
+  "id": "macbook-hien-duoi-tep-finder",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "Hiện đuôi tệp trên MacBook để nhận biết định dạng",
+  "description": "Bật phần mở rộng tên tệp trong Finder và giữ cảnh báo khi đổi đuôi.",
+  "date": "2026-12-04",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-file-extensions.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tên tệp và phần mở rộng",
+  "tags": [
+    "MacBook",
+    "Finder",
+    "đuôi tệp",
+    "định dạng"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Hiện hoặc ẩn phần mở rộng tên tệp trên Mac · tài liệu không ghi ngày, đối chiếu 04/12/2026",
+      "url": "https://support.apple.com/en-ge/guide/mac-help/mchlp2304/mac"
+    }
+  ],
+  "body": "<p>Khi một thư mục có nhiều bản tài liệu hoặc ảnh, hiện đuôi tệp giúp bạn nhận biết định dạng ngay trong tên. Phần mở rộng là đoạn sau dấu chấm, như .jpg hoặc .txt.</p><h2>Hiện cho tất cả tệp</h2><p>Theo Apple, mở Finder, chọn Finder → Cài đặt → Nâng cao rồi bật Hiển thị tất cả phần mở rộng tên tệp. Tùy chọn này ưu tiên hiển thị ngay cả với tệp đang được đặt ẩn đuôi riêng.</p><p>Nếu chỉ muốn chỉnh một tệp, chọn tệp rồi nhấn Command-I để mở Lấy thông tin. Mở phần Tên &amp; Phần mở rộng và thay đổi tùy chọn Ẩn phần mở rộng. Khi tắt hiển thị toàn bộ trong Finder, cách hiện từng tệp sẽ phụ thuộc cài đặt riêng này.</p><h2>Giữ cảnh báo khi đổi đuôi</h2><p>Apple khuyến nghị giữ nguyên phần mở rộng khi đổi tên vì thay đổi có thể khiến ứng dụng tạo tệp không mở được. Có thể bật cảnh báo trước khi thay phần mở rộng trong mục Nâng cao. Muốn chuyển định dạng, hãy dùng chức năng chuyển đổi trong ứng dụng tạo tệp hoặc ứng dụng phù hợp.</p><h2>Đặt tên dễ tìm lại</h2><p>Khuyến nghị của MRSTUDY: đổi phần tên phía trước theo nội dung và phiên bản, giữ nguyên đuôi phía sau. Với tài liệu quan trọng, làm trên bản sao và mở lại bằng ứng dụng thường dùng sau khi đổi tên. Cách này giúp phát hiện sớm nhầm lẫn trước khi gửi cho người khác.</p>"
+},
+{
   "id": "ipad-sap-xep-trung-tam-dieu-khien",
   "type": "knowledge",
   "category": "iPad",
