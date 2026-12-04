@@ -1,6 +1,36 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-liet-cam-ung-tung-vung-multi-touch",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Cảm ứng",
+  "title": "iPhone 14 liệt cảm ứng từng vùng: kiểm tra bằng Multi-Touch",
+  "description": "Khoanh vùng điểm không nhận chạm, chuẩn bị phép thử Apple và hậu kiểm trước khi nhận máy.",
+  "date": "2026-12-04",
+  "sourceDate": "2026-09-18",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-14-multi-touch.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về vùng kiểm tra cảm ứng, không phải ảnh giao diện chẩn đoán",
+  "tags": [
+    "iPhone 14",
+    "liệt cảm ứng",
+    "Multi-Touch",
+    "màn hình"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Chế độ chẩn đoán và phép thử Multi-Touch · 18/09/2026",
+      "url": "https://support.apple.com/en-ph/101944"
+    },
+    {
+      "title": "Apple Support · Màn hình không hoạt động · 15/10/2024",
+      "url": "https://support.apple.com/en-us/102567"
+    }
+  ],
+  "body": "<h2>Ghi nhận vùng không nhận chạm</h2><p>Nếu iPhone 14 vẫn hiển thị nhưng một dải màn hình không gõ được, cuộn bị ngắt hoặc thao tác sai vị trí, MRSTUDY đề nghị ghi lại vùng lỗi và tình huống xuất hiện. Nêu rõ máy có đang sạc, có kính bảo vệ và đã từng thay màn hay chưa. Những thông tin này giúp nơi sửa chọn cách kiểm tra phù hợp.</p><h2>Loại trừ yếu tố bên ngoài</h2><p>Apple hướng dẫn khởi động lại, bảo đảm màn hình sạch và không dính nước hoặc bụi. Rút phụ kiện Lightning; nếu cảm ứng hoạt động lại, thử ổ điện, cáp hoặc bộ sạc khác. Tháo ốp và kính bảo vệ cũng nằm trong các bước kiểm tra của hãng.</p><p>MRSTUDY khuyến nghị thử từng thay đổi một và ghi nhận kết quả. Nếu kính đã vỡ hoặc bám quá chặt, hãy nhờ kỹ thuật viên xử lý thay vì cố bóc làm tổn thương tay hoặc màn hình.</p><h2>Phép thử Multi-Touch trên iPhone 14</h2><p>Tài liệu Apple liệt kê iPhone 14 trở lên trong nhóm hỗ trợ chế độ chẩn đoán và yêu cầu Wi-Fi. Hãng hướng dẫn khởi động Recovery Assistant rồi chọn Diagnostics Mode. Trong phép thử Multi-Touch, tháo ốp hoặc kính bảo vệ trước khi bắt đầu; di ngón tay khắp màn hình. Các hình chữ nhật xanh biểu thị vùng phản hồi với thao tác chạm.</p><p>MRSTUDY đề nghị ghi lại vùng đã quét và khu vực còn thiếu để trao đổi với nơi sửa. Nếu không vào được chế độ hoặc không thao tác được ở vùng cần chọn, chuyển cho điểm dịch vụ kiểm tra. Đọc kỹ các lựa chọn phục hồi, tránh xác nhận thao tác xóa dữ liệu khi chưa chuẩn bị bản sao lưu.</p><h2>Phương án xử lý và giới hạn</h2><p>Apple khuyến nghị dịch vụ khi màn hình vẫn không hoạt động sau các bước cơ bản; nơi tiếp nhận có thể chạy thêm hoặc lặp lại chẩn đoán. Kết quả phép thử giúp xác định biểu hiện, còn quyết định sửa hay thay màn cần đánh giá trực tiếp. MRSTUDY không suy ra chắc chắn hỏng màn, cáp hay bo mạch chỉ từ một vùng không phản hồi.</p><p>Sao lưu trước khi giao máy nếu còn truy cập được. Không tự mở máy thử cáp vì có rủi ro với pin, linh kiện và cụm Face ID.</p><h2>Hậu kiểm trước khi nhận</h2><p>Theo khuyến nghị thực hành của MRSTUDY, kiểm tra lại vùng từng lỗi, gõ bàn phím, kéo cuộn và thao tác ở mép màn hình. Thử lại với bộ sạc thường dùng nếu lỗi trước đây gắn với lúc sạc; kiểm tra Face ID khi máy đã được mở. Với lỗi chập chờn, thống nhất cách theo dõi và báo lại. Minh họa do MRSTUDY tự vẽ; bài không thay thế quy trình tháo lắp đầy đủ.</p>"
+},
+{
   "id": "iphone-duo-thieu-linh-kien-sua-man",
   "type": "news",
   "sourceSite": "MacRumors",
