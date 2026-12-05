@@ -8,6 +8,53 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-cham-mat-sau-back-tap",
+  "type": "knowledge",
+  "category": "iPhone",
+  "title": "Chạm vào mặt sau iPhone để gọi thao tác nhanh",
+  "description": "Gán chạm hai hoặc ba lần để chụp màn hình, mở Trung tâm điều khiển hay dùng trợ năng.",
+  "date": "2026-12-05",
+  "readTime": 2,
+  "image": "./assets/knowledge/iphone-back-tap.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về thao tác chạm mặt sau iPhone",
+  "tags": [
+    "iPhone",
+    "Back Tap",
+    "trợ năng"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Back Tap · 27/12/2023",
+      "url": "https://support.apple.com/en-us/111772"
+    }
+  ],
+  "body": "<h2>Thêm một cách gọi lệnh</h2><p>Theo Apple, Back Tap có từ iOS 14, dùng trên iPhone 8 trở lên. Chạm nhanh hai hoặc ba lần vào lưng máy có thể gọi thao tác đã chọn, chẳng hạn chụp màn hình hoặc mở Trung tâm điều khiển.</p><h2>Thiết lập</h2><p>Vào Cài đặt → Trợ năng → Cảm ứng → Chạm vào mặt sau. Chọn Chạm hai lần hoặc Chạm ba lần rồi gán hành động. Thử đúng số lần chạm để kiểm tra kết quả. Apple cũng hỗ trợ gọi Phím tắt trợ năng qua thao tác này.</p><h2>Chọn việc thường dùng</h2><p>MRSTUDY đề xuất bắt đầu với một lệnh dễ quan sát như chụp màn hình. Sau khi quen nhịp chạm, hãy chọn thao tác giúp bạn tiết kiệm công sức nhất. Người thường cần mở nhanh công cụ trợ năng có thể cân nhắc tính năng này.</p><p>Minh họa do MRSTUDY tự vẽ. Nội dung tham khảo ngày 05/12/2026.</p>"
+},
+{
+  "id": "ipad-safari-reader-doc-bai",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Đọc bài gọn hơn trên iPad với Reader trong Safari",
+  "description": "Mở chế độ đọc cho trang hỗ trợ và thiết lập tự động dùng với website thường đọc.",
+  "date": "2026-12-05",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-safari-reader.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về trang đọc trên iPad",
+  "tags": [
+    "iPad",
+    "Safari",
+    "Reader",
+    "đọc bài"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Reader trong Safari trên iPad · tài liệu không ghi ngày, đối chiếu 05/12/2026",
+      "url": "https://support.apple.com/en-ca/guide/ipad/ipad0669fc3c/27/ipados/27"
+    }
+  ],
+  "body": "<h2>Tập trung vào nội dung</h2><p>Theo hướng dẫn iPad của Apple, Reader trình bày phần chữ và ảnh liên quan của một trang, giúp giảm menu điều hướng và những thành phần gây phân tâm. Tùy chọn chỉ xuất hiện trên website được hỗ trợ.</p><h2>Mở chế độ đọc</h2><p>Trong Safari, mở bài rồi chạm nút Menu trang và chọn Hiển thị Trình đọc. Muốn trở lại website đầy đủ, mở menu đó và chọn Ẩn Trình đọc.</p><h2>Tự bật cho trang thường đọc</h2><p>Trên trang hỗ trợ, mở Menu trang → Cài đặt trang web, bật Tự động sử dụng Trình đọc rồi xác nhận. Để áp dụng cho mọi trang tương thích, vào Cài đặt → Ứng dụng → Safari → Trình đọc và bật Tất cả trang web.</p><p>MRSTUDY đề xuất thử trước với website bạn hay đọc để chọn cách hiển thị thuận tiện. Minh họa do MRSTUDY tự vẽ; tài liệu được đối chiếu ngày 05/12/2026.</p>"
+},
+{
   "id": "ipad-chu-lon-chu-dam-de-doc",
   "type": "knowledge",
   "category": "iPad",
