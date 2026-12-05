@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-20-pro-tin-don-giu-dynamic-island",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Tin đồn iPhone 20 Pro có thể giữ Dynamic Island nhỏ hơn",
+  "description": "Nguồn rò rỉ cho rằng chi phí và tỷ lệ linh kiện đạt chuẩn khiến thiết kế không viền khó sản xuất.",
+  "date": "2026-12-05",
+  "sourceDate": "2026-12-02",
+  "readTime": 1,
+  "image": "./assets/editorial/iphone-20-pro-mau-kinh-bao-ve-tin-don.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về mặt trước và mép màn hình iPhone",
+  "tags": [
+    "iPhone 20 Pro",
+    "Dynamic Island",
+    "tin đồn"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Hartley Charlton · 02/12/2026",
+      "url": "https://www.macrumors.com/2026/12/02/iphone-20-pro-redesign-less-radical-than-expected/"
+    }
+  ],
+  "body": "<p>Ngày 2/12, MacRumors dẫn một bài đăng trên Naver cho rằng iPhone kỷ niệm 20 năm có thể giữ Dynamic Island ở kích thước nhỏ hơn. Theo nguồn rò rỉ, chi phí và tỷ lệ linh kiện đạt chuẩn trong sản xuất đang cản trở phương án đưa camera xuống dưới màn hình.</p><p>Nguồn này vẫn dự đoán màn hình cong ở cả bốn cạnh. MacRumors nhắc lại một báo cáo riêng của Bloomberg về thiết kế dùng kính cong ở mặt trước và mặt sau, với dải kim loại mỏng ở giữa. Như vậy, thay đổi dễ thấy có thể nằm ở phần mép màn hình, trong khi vùng camera vẫn hiện trên mặt trước.</p><p>Apple chưa xác nhận thiết kế này. Hình minh họa của MRSTUDY chỉ thể hiện chủ đề màn hình cong.</p>"
+},
+{
   "id": "iphone-14-sac-duoc-may-tinh-khong-nhan",
   "type": "repair",
   "sourceSite": "Apple Support",

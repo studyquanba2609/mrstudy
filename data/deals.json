@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-02T07:05:33Z",
+  "updatedAt": "2026-12-05T07:05:46Z",
   "items": [
+    {
+      "id": "deal-1513271477-download",
+      "topicDate": "2026-12-05",
+      "name": "Revisits: Service Report JW",
+      "kind": "download",
+      "summary": "Ghi giờ, lên lịch thăm lại và theo dõi mục tiêu theo tháng. Phù hợp với người cần quản lý lịch thăm và báo cáo sinh hoạt tôn giáo. Tải miễn phí trên App Store Mỹ.",
+      "sourceUrl": "https://appdrop.rs/en/deal/revisits-service-report-jw-1513271477",
+      "checkedAt": "2026-12-05T07:05:46Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/revisits-service-report-jw/id1513271477?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-05T07:05:46Z"
+        }
+      ],
+      "icon": "./assets/deals/1513271477-icon.jpg",
+      "image": "./assets/deals/1513271477-screen.jpg"
+    },
     {
       "id": "deal-1574131062-download",
       "topicDate": "2026-11-02",
