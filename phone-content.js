@@ -1,6 +1,36 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-sac-duoc-may-tinh-khong-nhan",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Kết nối",
+  "title": "iPhone 14 vẫn sạc nhưng máy tính không nhận: kiểm tra trước khi sửa cổng",
+  "description": "Phân biệt lỗi cáp dữ liệu, quyền tin cậy và kết nối USB trước khi quyết định sửa phần cứng.",
+  "date": "2026-12-05",
+  "sourceDate": "2026-08-12",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-14-usb-data.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về kết nối iPhone với máy tính",
+  "tags": [
+    "iPhone 14",
+    "Lightning",
+    "USB",
+    "không nhận máy tính"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Máy tính không nhận iPhone · 12/08/2026",
+      "url": "https://support.apple.com/en-us/108643"
+    },
+    {
+      "title": "Apple Support · Tin cậy máy tính · 04/12/2025",
+      "url": "https://support.apple.com/en-us/109054"
+    }
+  ],
+  "body": "<h2>Ghi nhận đúng biểu hiện</h2><p>iPhone 14 có biểu tượng sạc khi cắm USB nhưng không xuất hiện trong Finder hoặc Apple Devices. MRSTUDY khuyến nghị ghi rõ cáp, máy tính và cổng USB đang dùng, cùng thời điểm lỗi xuất hiện. Việc có điện vào chưa đủ để kết luận đường truyền dữ liệu hoạt động.</p><h2>Thử kết nối bên ngoài</h2><p>Theo Apple, thử cáp hỗ trợ cả sạc và dữ liệu, đổi cổng USB hoặc máy tính. Kiểm tra cổng Lightning khi đã rút cáp. MRSTUDY đề nghị chỉ quan sát bên ngoài; gặp chân tiếp xúc biến dạng, dấu ẩm hoặc cổng lỏng thì chuyển kỹ thuật viên kiểm tra, tránh cạy bằng kim loại hay tự mở máy.</p><h2>Kiểm tra quyền truy cập</h2><p>Mở khóa iPhone bằng mật mã. Trên Mac, chấp nhận yêu cầu cho phép phụ kiện nếu xuất hiện. Xem iPhone trong thanh bên Finder; Windows dùng Apple Devices. Chỉ chọn Tin cậy trên máy tính mình kiểm soát vì máy được tin cậy có thể truy cập ảnh, danh bạ và dữ liệu khác.</p><p>Nếu lỡ chọn Không tin cậy hoặc hộp thoại không xuất hiện, Apple hướng dẫn ngắt rồi nối lại, khởi động lại thiết bị và máy tính. Có thể đặt lại Vị trí &amp; quyền riêng tư trong Cài đặt → Cài đặt chung → Chuyển hoặc đặt lại iPhone → Đặt lại. Thao tác này làm máy hỏi lại quyền tin cậy và các quyền riêng tư liên quan.</p><h2>Khi cần dịch vụ sửa chữa</h2><p>Apple đề nghị cập nhật phần mềm và tìm hỗ trợ dịch vụ nếu vẫn không nhận thiết bị. MRSTUDY khuyến nghị sao lưu qua phương án còn dùng được trước khi giao máy. Lỗi có thể nằm ở cáp, phần mềm, cổng hoặc phần cứng bên trong; cần đo kiểm trực tiếp trước khi quyết định thay linh kiện. Tránh tự tháo thử vì có thể làm hỏng pin, cáp và cụm Face ID. Không khôi phục xóa máy chỉ để thử khi chưa có bản sao lưu.</p><h2>Hậu kiểm</h2><p>Theo đề xuất thực hành MRSTUDY, xác nhận máy hiện ổn định trong Finder hoặc Apple Devices, thử sao lưu và kiểm tra sạc với cáp thường dùng. Nếu đã can thiệp phần cứng, kiểm tra thêm Face ID và thống nhất bảo hành với nơi sửa. Minh họa do MRSTUDY tự vẽ; bài tập trung khoanh vùng và tiếp nhận sửa chữa.</p>"
+},
+{
   "id": "iphone-14-liet-cam-ung-tung-vung-multi-touch",
   "type": "repair",
   "sourceSite": "Apple Support",
