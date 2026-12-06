@@ -1,6 +1,36 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-13-ho-man-hinh-nghi-pin-phong",
+  "type": "repair",
+  "sourceSite": "iFixit",
+  "category": "Sửa chữa · An toàn pin",
+  "title": "iPhone 13 hở mép màn hình: xử lý khi nghi pin phồng",
+  "description": "Nhận biết dấu hiệu bất thường, ngừng sạc đúng lúc và chuẩn bị bàn giao máy cho nơi sửa.",
+  "date": "2026-12-06",
+  "sourceDate": null,
+  "readTime": 3,
+  "image": "./assets/repair/iphone-13-swollen-battery.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về khe hở màn hình cần kiểm tra trên iPhone 13",
+  "tags": [
+    "iPhone 13",
+    "pin phồng",
+    "hở màn hình",
+    "an toàn pin"
+  ],
+  "sources": [
+    {
+      "title": "iFixit · What to do with a swollen battery · trang không ghi ngày, đối chiếu 06/12/2026",
+      "url": "https://www.ifixit.com/Wiki/What_to_do_with_a_swollen_battery"
+    },
+    {
+      "title": "Apple · Thông tin an toàn iPhone · tài liệu không ghi ngày, đối chiếu 06/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iph301fc905/27/ios/27"
+    }
+  ],
+  "body": "<h2>Dấu hiệu cần kiểm tra</h2><p>iPhone 13 xuất hiện khe hở mới ở mép màn hình, ốp khó ôm máy hoặc nút khó bấm cần được tiếp nhận kiểm tra. iFixit giải thích pin phồng có thể đẩy linh kiện lệch vị trí. MRSTUDY lưu ý khe hở cũng có thể liên quan đến khung hoặc keo màn; nhìn bên ngoài chưa đủ kết luận.</p><h2>Ngừng sử dụng khi nghi pin hỏng</h2><p>Apple yêu cầu ngừng dùng iPhone khi nghi thiết bị hoặc pin bị hư hỏng vì nguy cơ quá nhiệt và chấn thương. iFixit khuyến cáo không sạc pin nghi phồng, tắt máy và nhờ kỹ thuật viên nếu không thể xử lý an toàn. Nếu máy quá nóng, có mùi bất thường hoặc khói, tránh tiếp cận để tháo pin và tránh hít khói.</p><p>MRSTUDY khuyến nghị không ép màn trở lại, kẹp máy hoặc thử chọc pin. Ưu tiên an toàn thay vì tiếp tục bật máy để sao lưu. Báo tình trạng cho nơi sửa trước khi mang máy đến để được hướng dẫn bàn giao phù hợp.</p><h2>Nguyên nhân và phương án xử lý</h2><p>Theo iFixit, khí có thể hình thành trong pin do lão hóa, tổn thương bên trong hoặc nhiệt độ quá cao. Pin đã phồng cần được loại bỏ đúng cách; không thể phục hồi bằng cách sử dụng tiếp. Pin thải cần đến nơi thu gom phù hợp, tránh bỏ vào rác sinh hoạt.</p><p>MRSTUDY đề xuất kỹ thuật viên kiểm tra pin, màn hình, khung và cáp trước khi báo phương án thay linh kiện. Việc mở iPhone 13 cần bảo vệ cụm Face ID và pin. Thống nhất với khách về dữ liệu và phạm vi sửa trước can thiệp. Bài chỉ trình bày tiếp nhận và an toàn, không cung cấp quy trình tháo máy.</p><h2>Hậu kiểm khi nhận máy</h2><p>Theo đề xuất thực hành của MRSTUDY, kiểm tra mép màn đã khít, cảm ứng khắp bề mặt, Face ID và sạc. Theo dõi nhiệt độ bất thường, thông báo linh kiện và hiện tượng đội màn tái xuất hiện; liên hệ nơi sửa nếu gặp lại. Không suy ra khả năng kháng nước ban đầu chỉ từ việc màn hình đã khít. Minh họa do MRSTUDY tự vẽ.</p>"
+},
+{
   "id": "iphone-20-pro-tin-don-giu-dynamic-island",
   "type": "news",
   "sourceSite": "MacRumors",
