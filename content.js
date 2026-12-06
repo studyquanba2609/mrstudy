@@ -8,6 +8,58 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-quick-look-xem-nhanh-tep",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "Xem nhanh tệp trên MacBook bằng Quick Look",
+  "description": "Chọn tệp và nhấn phím cách để xem trước ảnh, PDF hoặc tài liệu trong Finder.",
+  "date": "2026-12-06",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-quick-look.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về xem trước tệp trên MacBook",
+  "tags": [
+    "MacBook",
+    "Finder",
+    "Quick Look",
+    "tệp"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Preview files on your Mac · tài liệu không ghi ngày, đối chiếu 06/12/2026",
+      "url": "https://support.apple.com/en-il/guide/mac-help/mchlgtd_prev01/27/mac/27"
+    }
+  ],
+  "body": "<h2>Xem nội dung từ Finder</h2><p>Theo Apple, Quick Look cho phép xem trước nhiều loại tệp, gồm ảnh, tài liệu, PDF và video. Trong Finder, bấm chọn tệp rồi nhấn phím cách. Nhấn phím cách lần nữa hoặc Escape để đóng cửa sổ xem trước.</p><h2>Kiểm tra nhiều tệp</h2><p>Chọn nhiều tệp trước khi nhấn phím cách. Dùng phím mũi tên hoặc các nút mũi tên trong cửa sổ Quick Look để chuyển giữa chúng. Khi cần làm việc tiếp, bấm nút mở bằng ứng dụng tương ứng trên thanh công cụ.</p><h2>Dùng trong việc hằng ngày</h2><p>MRSTUDY đề xuất dùng cách này khi tìm đúng ảnh để gửi khách hoặc kiểm tra nội dung PDF có tên gần giống nhau. Bắt đầu với một tệp quen thuộc để nhận biết cửa sổ xem trước. Những thao tác trên là chức năng Apple công bố; ví dụ sử dụng do MRSTUDY biên soạn. Minh họa gốc, đối chiếu tài liệu ngày 06/12/2026.</p>"
+},
+{
+  "id": "ipad-che-do-nguon-dien-thap",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Chế độ nguồn điện thấp trên iPad: bật khi cần dùng lâu hơn",
+  "description": "Cách bật tiết kiệm pin và nhận biết các giới hạn về hoạt động nền, hiệu năng và màn hình.",
+  "date": "2026-12-06",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-low-power.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về pin và Chế độ nguồn điện thấp trên iPad",
+  "tags": [
+    "iPad",
+    "pin",
+    "Low Power Mode",
+    "tiết kiệm pin"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Low Power Mode trên iPad · tài liệu không ghi ngày, đối chiếu 06/12/2026",
+      "url": "https://support.apple.com/guide/ipad/use-low-power-mode-to-save-battery-life-ipadbaefc31d/ipados"
+    },
+    {
+      "title": "Apple Support · Low Power Mode · 21/09/2026",
+      "url": "https://support.apple.com/en-us/101604"
+    }
+  ],
+  "body": "<h2>Bật khi cần kéo dài thời gian dùng</h2><p>Vào Cài đặt → Pin → Chế độ nguồn điện thấp để bật hoặc tắt. Bạn cũng có thể thêm nút này vào Trung tâm điều khiển. Theo Apple, chế độ giúp giảm mức tiêu thụ điện khi pin thấp; biểu tượng pin chuyển vàng khi hoạt động.</p><h2>Những thay đổi có thể thấy</h2><p>Apple cho biết chế độ hạn chế hoạt động nền, tạm dừng Ảnh iCloud, tải xuống tự động và làm mới ứng dụng nền. Một số tác vụ có thể chậm hơn. Trên iPad có ProMotion, tần số làm mới màn hình được giới hạn ở 60 khung hình/giây.</p><h2>Khi nào kiểm tra lại?</h2><p>Chế độ tự tắt khi iPad được sạc đến 80% trở lên. MRSTUDY đề xuất bật khi cần đọc tài liệu hoặc làm việc thêm trước lúc có chỗ sạc. Nếu bạn đang chờ ảnh đồng bộ hoặc cần hiệu năng cho tác vụ nặng, hãy kiểm tra trạng thái chế độ để chủ động lựa chọn. Minh họa do MRSTUDY tự vẽ; tài liệu được đối chiếu ngày 06/12/2026.</p>"
+},
+{
   "id": "iphone-cham-mat-sau-back-tap",
   "type": "knowledge",
   "category": "iPhone",
