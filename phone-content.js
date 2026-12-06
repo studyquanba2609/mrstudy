@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "apple-wallet-connecticut-du-kien-them-giay-to",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Kế hoạch đã công bố",
+  "title": "Connecticut đặt mục tiêu đưa giấy tờ số lên Apple Wallet năm 2027",
+  "description": "Bang đã phát hành ứng dụng giấy tờ số riêng và đặt mục tiêu tích hợp Apple Wallet vào tháng 8/2027.",
+  "date": "2026-12-06",
+  "sourceDate": "2026-12-05",
+  "readTime": 1,
+  "image": "./assets/news/apple-wallet-connecticut.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về thẻ danh tính số trên điện thoại",
+  "tags": [
+    "iPhone",
+    "Apple Wallet",
+    "Connecticut"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Joe Rossignol · 05/12/2026",
+      "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 5/12 cho biết Connecticut đặt mục tiêu cho phép cư dân thêm giấy phép lái xe hoặc thẻ căn cước của bang vào Apple Wallet trước hoặc trong tháng 8/2027. Bang đã phát hành ứng dụng giấy tờ số riêng. Đơn vị phát triển IDEMIA cho biết hỗ trợ các ví điện tử, gồm Apple Wallet, sẽ đến sau.</p><p>Đây là kế hoạch đã công bố. Người dùng iPhone tại Connecticut vẫn cần chờ tính năng được triển khai. Tại những nơi đã hỗ trợ, giấy tờ trong Wallet có thể dùng để xác minh danh tính hoặc độ tuổi ở một số điểm kiểm tra sân bay, cơ sở kinh doanh và ứng dụng. Phạm vi chấp nhận còn hạn chế.</p>"
+},
+{
   "id": "iphone-13-ho-man-hinh-nghi-pin-phong",
   "type": "repair",
   "sourceSite": "iFixit",
