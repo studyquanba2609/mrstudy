@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-05T07:05:46Z",
+  "updatedAt": "2026-12-07T03:06:40Z",
   "items": [
+    {
+      "id": "deal-1022762114-download",
+      "topicDate": "2026-12-07",
+      "name": "Crash the Comet",
+      "kind": "download",
+      "summary": "Trò chơi phản xạ trên iPhone và iPad. Bạn lái sao chổi qua đường gấp khúc trong khi tốc độ tăng dần. App Store Việt Nam và Mỹ đang cho tải miễn phí. Biểu tượng là minh họa của MRSTUDY.",
+      "sourceUrl": "https://appdrop.rs/en/deal/crash-the-comet-1022762114",
+      "checkedAt": "2026-12-07T03:06:40Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/crash-the-comet/id1022762114?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-07T03:06:40Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/crash-the-comet/id1022762114?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-07T03:06:40Z"
+        }
+      ],
+      "icon": "./assets/deals/1022762114-comet.png"
+    },
     {
       "id": "deal-1513271477-download",
       "topicDate": "2026-12-05",
