@@ -1,6 +1,40 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-13-luu-anh-bong-bieu-tuong",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Màn hình",
+  "title": "iPhone 13 còn bóng biểu tượng trên màn hình cần kiểm tra gì?",
+  "description": "Ghi nhận vệt hình, kiểm tra trong điều kiện sử dụng bình thường và đánh giá trước khi thay màn.",
+  "date": "2026-12-07",
+  "sourceDate": "2026-06-01",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-13-image-persistence.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về bóng biểu tượng trên màn hình iPhone 13",
+  "tags": [
+    "iPhone 13",
+    "lưu ảnh",
+    "OLED",
+    "màn hình"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Super Retina và Super Retina XDR · 01/06/2026",
+      "url": "https://support.apple.com/en-us/109039"
+    },
+    {
+      "title": "Apple Support · Màn hình iPhone chính hãng · 22/10/2026",
+      "url": "https://support.apple.com/en-us/103256"
+    },
+    {
+      "title": "Apple Support · Thông số iPhone 13 · đối chiếu 07/12/2026",
+      "url": "https://support.apple.com/en-us/111872"
+    }
+  ],
+  "body": "<h2>Nhận diện triệu chứng</h2><p>iPhone 13 dùng màn OLED Super Retina XDR. Nếu bóng bàn phím, thanh trạng thái hoặc biểu tượng vẫn mờ phía sau nội dung mới, hãy ghi lại vị trí và thời điểm xuất hiện. MRSTUDY đề nghị báo thêm máy đã từng thay màn chưa và vệt có xuất hiện trong nhiều ứng dụng hay không.</p><h2>Nguyên nhân khả dĩ</h2><p>Apple phân biệt lưu ảnh tạm thời, có thể mất sau vài phút sử dụng bình thường, với burn-in ở những tình huống nặng hơn. Hiển thị lâu một hình tương phản cao ở độ sáng lớn có thể gây burn-in. Hình ảnh nhìn nghiêng cũng có thể hơi đổi sắc do đặc tính OLED.</p><h2>Kiểm tra an toàn</h2><p>MRSTUDY đề xuất chuyển sang nội dung thông thường và quan sát ở độ sáng dễ chịu, nhìn thẳng màn hình. Ghi nhận vệt giảm hay vẫn giữ nguyên để nơi sửa có cơ sở kiểm tra. Tránh chạy video hoặc ứng dụng tự nhận sửa lưu ảnh ở độ sáng tối đa trong nhiều giờ.</p><p>Apple khuyến nghị cập nhật iOS, dùng Độ sáng tự động và chọn thời gian Tự động khóa ngắn hơn. Hạn chế để ảnh tĩnh ở độ sáng tối đa lâu. Đây là cách giảm tác động sử dụng lâu dài, không có cam kết xóa vệt đã tồn tại.</p><h2>Phương án sửa và giới hạn</h2><p>Nếu vệt kéo dài hoặc ảnh hưởng đọc nội dung, MRSTUDY khuyến nghị mang máy đi đánh giá trực tiếp. Thống nhất loại linh kiện, chi phí và bảo hành trước khi thay. Apple khuyến nghị kỹ thuật viên được đào tạo và màn chính hãng; màn thay không phù hợp có thể ảnh hưởng màu sắc, độ sáng, cảm ứng và True Tone.</p><p>Sao lưu dữ liệu trước khi giao máy. Việc mở máy cần bảo vệ pin, cáp và cụm Face ID. Bài không mô tả thao tác tháo lắp; chưa thể kết luận nguyên nhân chỉ qua ảnh chụp từ xa.</p><h2>Hậu kiểm</h2><p>Theo đề xuất thực hành MRSTUDY, xem lại vùng từng có bóng ở độ sáng sử dụng hằng ngày, kiểm tra cảm ứng các mép, True Tone, Face ID và thông báo linh kiện sau sửa. Yêu cầu nơi sửa giải thích nếu còn vệt hoặc hiển thị bất thường. Minh họa do MRSTUDY tự vẽ.</p>"
+},
+{
   "id": "apple-wallet-connecticut-du-kien-them-giay-to",
   "type": "news",
   "sourceSite": "MacRumors",
