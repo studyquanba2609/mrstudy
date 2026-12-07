@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-ban-phim-mot-tay",
+  "type": "knowledge",
+  "category": "iPhone",
+  "title": "Đưa bàn phím iPhone sang một bên để gõ bằng một tay",
+  "description": "Chọn bố cục trái hoặc phải để đưa phím gần ngón cái hơn, rồi trả lại bố cục giữa khi cần.",
+  "date": "2026-12-07",
+  "readTime": 2,
+  "image": "./assets/knowledge/iphone-one-hand-keyboard.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về bàn phím lệch phải trên iPhone",
+  "tags": [
+    "iPhone",
+    "bàn phím",
+    "một tay",
+    "iOS"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Bàn phím trên màn hình iPhone · tài liệu không ghi ngày, đối chiếu 07/12/2026",
+      "url": "https://support.apple.com/en-gb/guide/iphone/iph3c50f96e/ios"
+    }
+  ],
+  "body": "<h2>Đưa phím gần ngón cái</h2><p>Apple cho phép chuyển bố cục bàn phím iPhone sang trái hoặc phải để gõ thuận tiện hơn bằng một tay. Trong ứng dụng có ô nhập chữ, chạm ô đó để hiện bàn phím.</p><h2>Chọn bố cục phù hợp</h2><p>Chạm và giữ nút emoji hoặc nút chuyển bàn phím. Ở cuối menu, chọn biểu tượng bàn phím lệch trái hoặc lệch phải theo tay bạn đang cầm máy. Khi muốn đưa bàn phím trở lại giữa, chạm mép trái hoặc phải của bàn phím theo hướng dẫn Apple.</p><h2>Thử với một đoạn ngắn</h2><p>MRSTUDY đề xuất thử gõ vài dòng trong Ghi chú trước, rồi chọn bố cục giúp bạn chạm tới các phím thoải mái nhất. Cách này phù hợp khi cần trả lời nhanh bằng một tay. Nếu phải gõ lâu, bạn có thể đưa bàn phím về giữa để dùng hai tay.</p><p>Thao tác dựa trên hướng dẫn Apple; ví dụ sử dụng do MRSTUDY biên soạn. Minh họa gốc, tài liệu đối chiếu ngày 07/12/2026.</p>"
+},
+{
+  "id": "macbook-doi-ten-nhieu-tep-finder",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "Đổi tên nhiều tệp trên MacBook ngay trong Finder",
+  "description": "Dùng Thay thế văn bản, Thêm văn bản hoặc Định dạng để đặt tên đồng bộ cho một nhóm tệp.",
+  "date": "2026-12-07",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-batch-rename.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về một nhóm tài liệu được đặt tên đồng bộ",
+  "tags": [
+    "MacBook",
+    "Finder",
+    "đổi tên tệp",
+    "quản lý tệp"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Đổi tên tệp, thư mục và ổ đĩa trên Mac · tài liệu không ghi ngày, đối chiếu 07/12/2026",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp1144/27/mac/27"
+    }
+  ],
+  "body": "<h2>Chọn nhóm cần đổi tên</h2><p>Trong Finder, chọn các tệp rồi giữ Control và bấm một tệp trong nhóm. Chọn Đổi tên. Theo Apple, hộp thoại có ba cách xử lý tên.</p><h2>Chọn đúng cách</h2><p>Thay thế văn bản giúp đổi một phần tên hiện có bằng phần mới. Thêm văn bản chèn chữ vào trước hoặc sau tên. Định dạng tạo tên theo mẫu, kết hợp với chỉ mục, bộ đếm hoặc ngày; bạn chọn vị trí và số bắt đầu trước khi bấm Đổi tên.</p><h2>Ví dụ khi sắp xếp ảnh</h2><p>MRSTUDY đề xuất thử trên vài bản sao trước. Với một nhóm ảnh cùng buổi chụp, bạn có thể thêm tên buổi chụp vào trước tên gốc, hoặc dùng mẫu tên kèm số. Kiểm tra kết quả rồi mới áp dụng cho nhóm lớn.</p><p>Apple lưu ý đổi phần mở rộng có thể khiến tệp không mở được bằng ứng dụng đã tạo nó. Giữ nguyên phần đuôi khi chỉ cần sắp xếp tên. Minh họa do MRSTUDY tự vẽ, đối chiếu nguồn ngày 07/12/2026.</p>"
+},
+{
   "id": "macbook-quick-look-xem-nhanh-tep",
   "type": "knowledge",
   "category": "MacBook",
