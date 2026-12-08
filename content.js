@@ -8,6 +8,50 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-chup-toan-trang-safari",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Chụp toàn trang Safari trên iPad để lưu nội dung dài",
+  "description": "Chọn Toàn trang sau khi chụp màn hình và kiểm tra phần nội dung đã thu được.",
+  "date": "2026-12-08",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-chup-toan-trang-safari.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY cho Chụp toàn trang Safari trên iPad để lưu nội dung dài",
+  "tags": [
+    "iPad",
+    "mẹo sử dụng"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Chụp màn hình trên iPad · không ghi ngày, đối chiếu 08/12/2026",
+      "url": "https://support.apple.com/guide/ipad/take-a-screenshot-ipad08a40f3b/27/ipados/27"
+    }
+  ],
+  "body": "<h2>Khi nào dùng?</h2><p>Một trang hướng dẫn dài có thể vượt khỏi màn hình iPad. Theo Apple, tùy chọn Toàn trang cho phép thu nội dung dài hơn vùng đang nhìn thấy, chẳng hạn trang web trong Safari.</p><h2>Thao tác</h2><p>Nhấn rồi thả nhanh nút trên cùng và một nút âm lượng. Với iPad có nút Home, dùng nút Home cùng nút trên cùng. Mở bản xem trước ảnh chụp, chọn Toàn trang, rồi kéo trên phần xem trước bên phải để kiểm tra. Bạn có thể cắt vùng cần giữ hoặc dùng Đánh dấu để ghi chú. Chọn Xong để lưu theo tùy chọn máy hiển thị.</p><h2>Kiểm tra trước khi gửi</h2><p>MRSTUDY đề xuất thử trên một trang Safari trước, xem đủ phần đầu và cuối rồi mới chia sẻ. Nếu không thấy Toàn trang, kiểm tra ứng dụng và nội dung đang chụp. Tùy chọn này phụ thuộc ngữ cảnh, không nên suy ra máy lỗi chỉ từ một ứng dụng.</p><p>Biên soạn theo tài liệu Apple, đối chiếu ngày 08/12/2026. Minh họa gốc do MRSTUDY tự vẽ.</p>"
+},
+{
+  "id": "iphone-hoan-tac-chinh-anh-ban-goc",
+  "type": "knowledge",
+  "category": "iPhone",
+  "title": "Hoàn tác chỉnh ảnh trên iPhone và trở về bản gốc",
+  "description": "Phân biệt lùi một bước khi đang sửa với trở lại bản gốc sau khi lưu.",
+  "date": "2026-12-08",
+  "readTime": 2,
+  "image": "./assets/knowledge/iphone-hoan-tac-chinh-anh-ban-goc.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY cho Hoàn tác chỉnh ảnh trên iPhone và trở về bản gốc",
+  "tags": [
+    "iPhone",
+    "mẹo sử dụng"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Hoàn tác và khôi phục chỉnh sửa ảnh · không ghi ngày, đối chiếu 08/12/2026",
+      "url": "https://support.apple.com/en-qa/guide/iphone/iph2413db0ab/ios"
+    }
+  ],
+  "body": "<h2>Hai thời điểm khác nhau</h2><p>Trong ứng dụng Ảnh, Apple cho phép hoàn tác và làm lại các bước khi đang chỉnh ảnh hoặc video. Sau khi lưu, bạn vẫn có thể đưa mục đã chỉnh trở về bản gốc.</p><h2>Cách thực hiện</h2><p>Khi đang sửa, dùng nút Hoàn tác hoặc Làm lại để lùi hay tiến qua các thay đổi. Nếu đã lưu, mở ảnh hoặc video đã chỉnh trong Ảnh, mở menu Thêm rồi chọn Trở lại bản gốc theo hướng dẫn Apple. Hãy kiểm tra đúng mục trước khi xác nhận.</p><h2>Lưu ý khi dùng iCloud Photos</h2><p>Apple cho biết các chỉnh sửa được lưu trên những thiết bị dùng Ảnh iCloud. MRSTUDY đề xuất kiểm tra nhu cầu giữ phiên bản đã chỉnh trước khi khôi phục, nhất là ảnh đang dùng cho công việc. Hướng dẫn này áp dụng cho chỉnh sửa có thể khôi phục trong Ảnh. Một tệp đã được ứng dụng khác xuất ra có thể chỉ chứa phiên bản đã xử lý.</p><p>Biên soạn theo tài liệu Apple, đối chiếu ngày 08/12/2026. Minh họa gốc do MRSTUDY tự vẽ.</p>"
+},
+{
   "id": "iphone-ban-phim-mot-tay",
   "type": "knowledge",
   "category": "iPhone",
