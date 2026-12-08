@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-08T03:01:34Z",
+  "updatedAt": "2026-12-08T07:06:28Z",
   "items": [
+    {
+      "id": "deal-6815024469-download",
+      "topicDate": "2026-12-08",
+      "name": "ATMO Space",
+      "kind": "download",
+      "summary": "Phát âm thanh nền như mưa, sóng biển hoặc tiếng lửa để nghe khi đọc sách và làm việc. Biểu tượng do MRSTUDY minh họa.",
+      "sourceUrl": "https://appdrop.rs/en/deal/atmo-space-6815024469",
+      "checkedAt": "2026-12-08T07:06:28Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/atmo-space/id6815024469?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-08T07:06:28Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/atmo-space/id6815024469?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-08T07:06:28Z"
+        }
+      ],
+      "icon": "./assets/deals/6815024469-atmosphere.png"
+    },
     {
       "id": "deal-6612009856-download",
       "topicDate": "2026-12-08",
