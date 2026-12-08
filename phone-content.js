@@ -1,6 +1,54 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-3-release-candidate",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Beta",
+  "title": "Apple phát hành iOS 27.3 Release Candidate cho nhà phát triển",
+  "description": "Bản thử gần cuối đã có cho nhà phát triển.",
+  "date": "2026-12-08",
+  "sourceDate": "2026-12-07",
+  "readTime": 1,
+  "image": "./assets/news/ios-27-3-release-candidate.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Apple phát hành iOS 27.3 Release Candidate cho nhà phát triển",
+  "tags": [
+    "Beta",
+    "iOS 27.3"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 07/12/2026",
+      "url": "https://www.macrumors.com/2026/12/07/apple-seeds-ios-27-3-rc/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 07/12 đưa tin Apple đã gửi iOS 27.3 Release Candidate cho nhà phát triển, khoảng một tuần sau beta 3. Đây là bản thử gần cuối. Nếu quá trình kiểm tra phát hiện lỗi đáng kể, Apple vẫn có thể phát hành bản thử khác trước khi mở cập nhật rộng rãi. Người đã đăng ký beta nhà phát triển có thể kiểm tra mục Cập nhật phần mềm trong Cài đặt chung.</p><p>MacRumors ghi nhận đợt thử iOS 27.3 có bố cục tab dọc và chế độ tối thích ứng trong Safari. Với iPhone Duo, đợt thử còn bổ sung thao tác Tầm với và tùy chọn mở khóa bằng camera trước. Bài nguồn chưa công bố ngày phát hành rộng rãi.</p>"
+},
+{
+  "id": "iphone-20-pro-tin-don-khung-ben-hon",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Tin đồn iPhone 20 Pro có thể dùng kết cấu bền hơn",
+  "description": "Nguồn rò rỉ đề cập kết cấu mới và kỹ thuật in titan.",
+  "date": "2026-12-08",
+  "sourceDate": "2026-12-07",
+  "readTime": 1,
+  "image": "./assets/news/iphone-20-pro-tin-don-khung-ben-hon.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Tin đồn iPhone 20 Pro có thể dùng kết cấu bền hơn",
+  "tags": [
+    "Tin đồn",
+    "iPhone 20 Pro"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 07/12/2026",
+      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 07/12 dẫn lời tài khoản Fixed Focus Digital về khả năng Apple cải thiện độ bền kết cấu của dòng iPhone kỷ niệm. Nguồn này liên hệ thay đổi với tin đồn trước đó về việc dùng in 3D bằng laser cho các chi tiết khung giữa bằng titan. Thiết kế được đồn đoán có kính cong ở mặt trước và mặt sau, với một dải kim loại hẹp nằm giữa.</p><p>Apple từng áp dụng kỹ thuật in titan cho một số linh kiện của Apple Watch và iPhone Air, theo MacRumors. Việc áp dụng cho mẫu iPhone kỷ niệm, độ bền thực tế và tên thương mại vẫn chưa được Apple xác nhận.</p>"
+},
+{
   "id": "iphone-13-luu-anh-bong-bieu-tuong",
   "type": "repair",
   "sourceSite": "Apple Support",
