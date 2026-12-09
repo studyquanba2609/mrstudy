@@ -1,6 +1,36 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-canh-bao-phu-kien-khong-ho-tro",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Sạc và phụ kiện",
+  "title": "iPhone 14 báo phụ kiện không được hỗ trợ: kiểm tra trước khi sửa cổng",
+  "description": "Thử cáp và bộ sạc phù hợp, ghi nhận lúc cảnh báo xuất hiện và xác định khi nào cần kiểm tra phần cứng.",
+  "date": "2026-12-09",
+  "sourceDate": "2024-11-04",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-14-accessory-alert.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về cảnh báo phụ kiện trên iPhone 14",
+  "tags": [
+    "iPhone 14",
+    "Lightning",
+    "phụ kiện không hỗ trợ",
+    "sạc"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Phụ kiện không được hỗ trợ · 04/11/2024",
+      "url": "https://support.apple.com/en-us/101565"
+    },
+    {
+      "title": "Apple Support · iPhone không sạc được · 11/11/2026",
+      "url": "https://support.apple.com/en-us/108805"
+    }
+  ],
+  "body": "<h2>Triệu chứng và khả năng cần phân biệt</h2><p>iPhone 14 có thể hiện cảnh báo khi cắm cáp hoặc phụ kiện Lightning, kèm sạc chập chờn hoặc phụ kiện không hoạt động. Theo Apple, phụ kiện hỏng, chưa được chứng nhận, không tương thích hoặc cổng bẩn, hỏng đều có thể gây thông báo này. Một số phụ kiện còn yêu cầu iOS mới hơn.</p><h2>Kiểm tra bên ngoài</h2><p>Apple hướng dẫn ngắt rồi kết nối lại, kiểm tra khả năng tương thích với nhà sản xuất và quan sát đầu nối. Với phụ kiện sạc, nối máy trực tiếp vào bộ sạc, bỏ các thiết bị trung gian, khởi động lại và thử cáp hoặc bộ sạc khác. Ngừng dùng phụ kiện có dấu hiệu hỏng.</p><p>MRSTUDY đề xuất thử từng thành phần một trên máy còn hoạt động an toàn. Ghi lại cảnh báo chỉ xuất hiện với một cáp hay nhiều cáp, và có xuất hiện khi đã rút hết phụ kiện không. Nếu nhìn thấy dị vật sâu trong cổng, chân tiếp xúc biến dạng hoặc dấu ẩm, nên đưa máy kiểm tra. Tránh dùng kim, vật kim loại hoặc chất lỏng để tự xử lý trong khe cổng.</p><h2>Phương án xử lý và giới hạn chẩn đoán</h2><p>Nếu đổi phụ kiện phù hợp giúp máy ổn định, tiếp tục theo dõi bộ phụ kiện đó. Khi cảnh báo còn xuất hiện dù không cắm gì, Apple khuyến nghị xem xét bảo dưỡng. Nếu nhiều phụ kiện đã xác định tương thích vẫn lỗi, cần kỹ thuật viên đánh giá cổng và đường kết nối.</p><p>MRSTUDY lưu ý phép thử bên ngoài chưa xác định được lỗi nằm ở cụm cổng, cáp nối hay mạch bên trong. Yêu cầu cơ sở giải thích kết quả kiểm tra trước khi đồng ý thay linh kiện. Khi máy còn dùng an toàn, sao lưu dữ liệu trước khi giao sửa hoặc cập nhật phần mềm. Nếu pin phồng hay máy nóng bất thường, ngừng thử sạc và đưa kiểm tra.</p><h2>Hậu kiểm khi nhận máy</h2><p>MRSTUDY đề xuất thử lại đúng cáp hoặc phụ kiện từng gây cảnh báo, rồi đối chiếu một bộ phù hợp khác. Theo dõi máy có nhận kết nối ổn định, báo sạc và tăng mức pin hay không. Với phụ kiện có truyền dữ liệu, kiểm tra thêm chức năng đó. Ghi lại kết quả để cơ sở kiểm tra tiếp nếu lỗi tái diễn.</p><p>Nếu sửa phải mở máy, yêu cầu ghi rõ linh kiện đã can thiệp và cùng kiểm tra cảm ứng, camera, Face ID khi bàn giao. Tránh tự tháo máy hoặc tác động vào pin để thử kết nối. Minh họa do MRSTUDY tự vẽ. Hai tài liệu Apple được đối chiếu ngày 09/12/2026, ngày nguồn lần lượt là 04/11/2024 và 11/11/2026.</p>"
+},
+{
   "id": "ios-27-3-release-candidate",
   "type": "news",
   "sourceSite": "MacRumors",
