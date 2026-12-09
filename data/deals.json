@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-09T03:05:59Z",
+  "updatedAt": "2026-12-09T07:01:12Z",
   "items": [
+    {
+      "id": "deal-6812360078-download",
+      "topicDate": "2026-12-09",
+      "name": "7Player",
+      "kind": "download",
+      "summary": "Phát video và nhạc từ kho lưu trữ cá nhân, kể cả tệp trên NAS, trên iPhone và iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/7player-6812360078",
+      "checkedAt": "2026-12-09T07:01:12Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/7player/id6812360078?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-09T07:01:12Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/7player/id6812360078?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-09T07:01:12Z"
+        }
+      ],
+      "icon": "./assets/deals/6812360078-icon.jpg"
+    },
     {
       "id": "deal-6755433454-download",
       "topicDate": "2026-12-09",

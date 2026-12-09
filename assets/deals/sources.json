@@ -805,5 +805,16 @@
         512
       ]
     }
+  },
+  "6812360078": {
+    "icon": {
+      "path": "./assets/deals/6812360078-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/49/90/0e4990cb-b310-7d66-737d-8fc5361560c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "size": 32711,
+      "dimensions": [
+        512,
+        512
+      ]
+    }
   }
 }
