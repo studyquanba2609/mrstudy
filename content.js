@@ -8,6 +8,50 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-gan-the-tep-finder",
+  "type": "knowledge",
+  "category": "MacBook",
+  "title": "Gắn thẻ tệp trên MacBook để tìm theo công việc",
+  "description": "Dùng thẻ màu và tên thẻ trong Finder để gom các tệp liên quan khi cần tìm lại.",
+  "date": "2026-12-09",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-gan-the-tep-finder.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Gắn thẻ tệp trên MacBook để tìm theo công việc",
+  "tags": [
+    "MacBook",
+    "Finder"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Dùng thẻ để sắp xếp tệp trên Mac · không ghi ngày, đối chiếu 09/12/2026",
+      "url": "https://support.apple.com/en-vn/guide/mac-help/mchlp15236/mac"
+    }
+  ],
+  "body": "<h2>Thẻ giúp tìm lại theo ngữ cảnh</h2><p>Apple cho phép gắn nhiều thẻ cho một tệp hoặc thư mục, kể cả mục lưu trên Mac hay iCloud. Một tài liệu có thể mang cả thẻ dự án và thẻ trạng thái xử lý.</p><h2>Gắn và tìm thẻ</h2><p>Trong Finder, chọn tệp, mở menu Tệp để gắn thẻ. Bạn cũng có thể Control-bấm tệp rồi chọn thẻ màu. Để xem các mục cùng thẻ, bấm tên thẻ ở thanh bên Finder hoặc nhập tên, màu thẻ vào ô tìm kiếm và chọn gợi ý phù hợp.</p><p>Nếu thẻ cần dùng chưa hiện ở thanh bên, vào Finder → Cài đặt → Thẻ để chọn thẻ hiển thị. Khi muốn bỏ thẻ khỏi một tệp, chọn mục đó, mở Chỉnh sửa thẻ rồi xóa thẻ cần bỏ.</p><h2>Cách áp dụng</h2><p>MRSTUDY đề xuất bắt đầu với vài tên dễ hiểu như Cần xử lý, Đang làm và Hoàn tất. Thử trên một nhóm nhỏ trước, rồi tìm lại bằng thanh bên để kiểm tra cách phân loại có phù hợp không.</p><p>Biên soạn theo tài liệu Apple, đối chiếu ngày 09/12/2026. Minh họa do MRSTUDY tự vẽ.</p>"
+},
+{
+  "id": "ipad-quay-man-hinh-kem-mic",
+  "type": "knowledge",
+  "category": "iPad",
+  "title": "Quay màn hình iPad kèm giọng nói để gửi hướng dẫn",
+  "description": "Bật Ghi màn hình, chọn mic khi cần lời giải thích và kiểm tra bản ghi trong Ảnh.",
+  "date": "2026-12-09",
+  "readTime": 2,
+  "image": "./assets/knowledge/ipad-quay-man-hinh-kem-mic.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Quay màn hình iPad kèm giọng nói để gửi hướng dẫn",
+  "tags": [
+    "iPad",
+    "Ghi màn hình"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Quay màn hình trên iPad · không ghi ngày, đối chiếu 09/12/2026",
+      "url": "https://support.apple.com/en-in/guide/ipad/ipaddf78ce08/ipados"
+    }
+  ],
+  "body": "<h2>Bắt đầu một bản ghi</h2><p>Theo Apple, Ghi màn hình lưu thao tác trên iPad thành video. Vuốt từ góc trên bên phải để mở Trung tâm điều khiển. Thêm điều khiển Ghi màn hình nếu chưa có, bấm nút ghi rồi chờ đếm ngược ba giây. Đóng Trung tâm điều khiển và thực hiện thao tác cần minh họa.</p><h2>Thu thêm giọng nói</h2><p>Muốn giải thích bằng lời, nhấn giữ nút Ghi màn hình, bật Micrô rồi chọn Bắt đầu ghi. Khi xong, bấm nút ghi màu đỏ ở phía trên và chọn Dừng. Video được lưu vào thư viện Ảnh.</p><h2>Giới hạn và kiểm tra</h2><p>Apple lưu ý một số ứng dụng có thể hạn chế ghi nội dung. Ghi màn hình cũng không dùng đồng thời với phản chiếu màn hình. MRSTUDY đề xuất quay thử một đoạn ngắn, mở lại trong Ảnh để kiểm tra tiếng trước khi quay dài. Xem kỹ thông báo và dữ liệu cá nhân xuất hiện trong video trước khi gửi cho người khác.</p><p>Biên soạn theo tài liệu Apple, đối chiếu ngày 09/12/2026. Minh họa do MRSTUDY tự vẽ.</p>"
+},
+{
   "id": "ipad-chup-toan-trang-safari",
   "type": "knowledge",
   "category": "iPad",
