@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "mophie-juice-pack-extreme-iphone-18-pro",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "Mophie ra mắt ốp pin Juice Pack Extreme cho iPhone 18 Pro",
+  "description": "Ốp tích hợp pin và chân đỡ, có phiên bản cho Pro và Pro Max.",
+  "date": "2026-12-09",
+  "sourceDate": "2026-12-08",
+  "readTime": 1,
+  "image": "./assets/news/mophie-juice-pack-extreme.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về ốp tích hợp pin cho iPhone",
+  "tags": [
+    "iPhone 18 Pro",
+    "Mophie",
+    "ốp pin"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 08/12/2026",
+      "url": "https://www.macrumors.com/2026/12/08/mophie-juice-pack-extreme/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 08/12 đưa tin Mophie đã ra mắt Juice Pack Extreme cho iPhone 18 Pro và 18 Pro Max. Ốp có pin 3.800 mAh, phần đầu uốn được để tháo lắp và chân đỡ dùng theo cả chiều dọc lẫn chiều ngang. Khi cắm nguồn, ốp ưu tiên sạc đầy iPhone trước khi nạp lại pin của chính nó.</p><p>Theo MacRumors, phiên bản mới tương thích với iPhone 17 Pro và 17 Pro Max tương ứng. Mophie công bố ốp có thể bổ sung tối đa 50% pin. Mức bổ sung thực tế có thể thay đổi theo cách sử dụng. Giá công bố tại Mỹ là 99,95 USD cho mỗi phiên bản.</p>"
+},
+{
   "id": "iphone-14-canh-bao-phu-kien-khong-ho-tro",
   "type": "repair",
   "sourceSite": "Apple Support",

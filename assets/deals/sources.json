@@ -794,5 +794,16 @@
         500
       ]
     }
+  },
+  "6755433454": {
+    "icon": {
+      "path": "./assets/deals/6755433454-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/66/d7/eb66d71f-0fb8-faf8-20f7-2f2bcbe028cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "size": 15375,
+      "dimensions": [
+        512,
+        512
+      ]
+    }
   }
 }

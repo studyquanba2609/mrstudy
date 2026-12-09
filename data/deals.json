@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-08T07:06:28Z",
+  "updatedAt": "2026-12-09T03:05:59Z",
   "items": [
+    {
+      "id": "deal-6755433454-download",
+      "topicDate": "2026-12-09",
+      "name": "ScreenHound: OCR & Translation",
+      "kind": "download",
+      "summary": "Trích chữ từ ảnh chụp màn hình hoặc ảnh chụp tài liệu để sao chép và dịch trên iPhone hoặc iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/screenhound-ocr-translation-6755433454",
+      "checkedAt": "2026-12-09T03:05:59Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/screenhound-ocr-translation/id6755433454?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-09T03:05:59Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/screenhound-ocr-translation/id6755433454?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-09T03:05:59Z"
+        }
+      ],
+      "icon": "./assets/deals/6755433454-icon.jpg"
+    },
     {
       "id": "deal-6815024469-download",
       "topicDate": "2026-12-08",
