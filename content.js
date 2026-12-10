@@ -8,6 +8,58 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-tim-tep-tai-xuong-safari",
+  "category": "iPhone",
+  "title": "Tệp tải từ Safari trên iPhone nằm ở đâu?",
+  "description": "Tìm thư mục Tải về trong ứng dụng Tệp hoặc mở danh sách tải ngay từ Safari.",
+  "tags": [
+    "iPhone",
+    "Safari",
+    "Tải về",
+    "Tệp"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Tìm tệp tải xuống · 17/12/2025",
+      "url": "https://support.apple.com/en-us/102440"
+    }
+  ],
+  "body": "<h2>Tìm trong ứng dụng Tệp</h2><p>Theo Apple, tài liệu tải từ internet có thể tìm trong thư mục Downloads của ứng dụng Tệp. Mở Tệp, chọn Duyệt, vào iCloud Drive rồi mở Tải về. Nếu chưa thấy biểu tượng Tệp trên màn hình chính, vuốt xuống từ giữa màn hình và tìm tên ứng dụng.</p><h2>Vừa tải xong trong Safari</h2><p>Bấm nút tải xuống cạnh ô tìm kiếm của Safari, rồi mở danh sách Downloads. Cách này giúp truy cập lại tệp vừa tải mà không phải tự tìm thư mục từ đầu.</p><h2>Kiểm tra đúng tệp trước khi gửi</h2><p>MRSTUDY đề xuất mở thử tài liệu và đối chiếu tên, nội dung trước khi chia sẻ. Khi cần tìm lại, ghi nhớ thư mục đang lưu. Nếu danh sách có nhiều bản cùng tên, xem nội dung để chọn đúng bản cần dùng cho công việc.</p><p>Tài liệu Apple công bố ngày 17/12/2025, đối chiếu ngày 10/12/2026. Minh họa do MRSTUDY tự vẽ.</p>",
+  "type": "knowledge",
+  "date": "2026-12-10",
+  "readTime": 2,
+  "image": "./assets/knowledge/iphone-tim-tep-tai-xuong-safari.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Tệp tải từ Safari trên iPhone nằm ở đâu?"
+},
+{
+  "id": "macbook-thao-o-ngoai-eject",
+  "category": "MacBook",
+  "title": "Tháo ổ ngoài khỏi MacBook bằng Eject và xử lý khi bị báo đang dùng",
+  "description": "Dùng nút Eject trong Finder và chọn bước tiếp theo khi macOS chưa cho tháo ổ.",
+  "tags": [
+    "MacBook",
+    "ổ ngoài",
+    "Finder",
+    "Eject"
+  ],
+  "sources": [
+    {
+      "title": "Apple · Kết nối và dùng thiết bị lưu trữ · không ghi ngày, đối chiếu 10/12/2026",
+      "url": "https://support.apple.com/en-lamr/guide/mac-help/mchl027f1d66/mac"
+    },
+    {
+      "title": "Apple · Khi không thể đẩy ổ đĩa ra · không ghi ngày, đối chiếu 10/12/2026",
+      "url": "https://support.apple.com/en-lb/guide/mac-help/mchlp1285/mac"
+    }
+  ],
+  "body": "<h2>Thao tác trong Finder</h2><p>Theo Apple, bạn có thể bấm nút Eject cạnh tên ổ ở thanh bên Finder, hoặc chọn ổ rồi dùng Tệp → Đẩy ra. Nếu macOS báo chưa thể tháo, một ứng dụng hoặc người dùng khác có thể đang sử dụng tệp trên ổ.</p><h2>Khi máy chưa cho tháo ổ</h2><p>MRSTUDY đề xuất lưu công việc, đợi sao chép hoàn tất và đóng tài liệu đang mở từ ổ trước khi thử lại. Apple hướng dẫn đăng xuất rồi đăng nhập lại khi không thể đẩy ổ ngoài ra. Nếu vẫn gặp lỗi, tắt máy, ngắt ổ khỏi máy tính rồi khởi động Mac trở lại.</p><h2>Chuẩn bị cho lần dùng sau</h2><p>MRSTUDY đề xuất kiểm tra đã lưu đủ tệp cần thiết trước khi tháo và dành thời gian chờ hoàn tất các tác vụ đang chạy. Khi kết nối lại, mở thử một tài liệu vừa chép để kiểm tra bản lưu.</p><p>Hai tài liệu Apple không ghi ngày công bố, được đối chiếu ngày 10/12/2026. Minh họa do MRSTUDY tự vẽ.</p>",
+  "type": "knowledge",
+  "date": "2026-12-10",
+  "readTime": 2,
+  "image": "./assets/knowledge/macbook-thao-o-ngoai-eject.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Tháo ổ ngoài khỏi MacBook bằng Eject và xử lý khi bị báo đang dùng"
+},
+{
   "id": "macbook-gan-the-tep-finder",
   "type": "knowledge",
   "category": "MacBook",
