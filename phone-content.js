@@ -1,6 +1,40 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-13-loi-4013-khi-cap-nhat-khoi-phuc",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · iOS và kết nối",
+  "title": "iPhone 13 báo lỗi 4013 khi cập nhật hoặc khôi phục: kiểm tra từ đâu?",
+  "description": "Khoanh vùng cáp, máy tính và kết nối trước khi đánh giá phần cứng, kèm lưu ý về dữ liệu và hậu kiểm.",
+  "date": "2026-12-10",
+  "sourceDate": "2026-09-15",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-13-error-4013.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone 13 nối máy tính và mã lỗi 4013",
+  "tags": [
+    "iPhone 13",
+    "4013",
+    "khôi phục",
+    "iOS"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Lỗi 9, 4005, 4013, 4014 · 15/09/2026",
+      "url": "https://support.apple.com/en-us/102561"
+    },
+    {
+      "title": "Apple Support · Không thể cập nhật hoặc khôi phục iPhone · 03/12/2026",
+      "url": "https://support.apple.com/en-us/118106"
+    },
+    {
+      "title": "Apple Support · Khôi phục cài đặt gốc bằng máy tính · 05/10/2026",
+      "url": "https://support.apple.com/en-us/118107"
+    }
+  ],
+  "body": "<h2>Triệu chứng và nguyên nhân cần khoanh vùng</h2><p>Máy tính có thể báo không khôi phục được iPhone 13 cùng mã 4013. Apple cho biết nhóm lỗi 9, 4005, 4013 và 4014 có thể xuất hiện khi thiết bị bị ngắt kết nối lúc cập nhật hoặc máy tính mất kết nối trong quá trình khôi phục.</p><p>MRSTUDY đề xuất ghi lại mã lỗi, trạng thái màn hình, thời điểm kết nối bị ngắt và lịch sử rơi, vào nước hoặc sửa chữa. Một mã lỗi đơn lẻ chưa xác định được linh kiện nào cần thay.</p><h2>Kiểm tra an toàn trước khi thử lại</h2><p>Theo Apple, hãy cập nhật phần mềm máy tính, buộc khởi động lại iPhone rồi kết nối qua USB. Với iPhone 13, nhấn thả nhanh Tăng âm lượng, nhấn thả nhanh Giảm âm lượng và giữ nút sườn tới logo Apple. Khi được đề nghị Cập nhật hoặc Khôi phục ở bước này, Apple hướng dẫn thử Cập nhật để cài lại phần mềm và giữ dữ liệu cá nhân.</p><p>MRSTUDY khuyến nghị sao lưu nếu máy còn truy cập được an toàn. Kiểm tra cáp có hỏng, đầu cắm có lỏng hoặc cổng có dấu ẩm không. Nếu pin phồng hay máy nóng bất thường, ngừng thử và mang kiểm tra. Tránh tự cạy cổng hoặc mở máy để thử cáp bên trong.</p><h2>Phương án xử lý khi lỗi tiếp tục</h2><p>Apple hướng dẫn kiểm tra cập nhật máy tính, thử cáp USB khác và máy tính khác. Nếu thiết bị chuyển vào chế độ khôi phục trong lúc cập nhật, tài liệu lỗi của Apple hướng dẫn khôi phục rồi thiết lập từ bản sao lưu. Nếu lỗi vẫn lặp lại, liên hệ hỗ trợ.</p><p>MRSTUDY đề nghị thống nhất rõ nhu cầu giữ dữ liệu trước khi chọn Restore vì khôi phục cài đặt gốc xóa thông tin và cài đặt trên máy. Khi dữ liệu chưa có bản sao và rất quan trọng, hãy trao đổi với cơ sở về mục tiêu xử lý trước khi tiếp tục. Kết quả đổi cáp hoặc máy tính chỉ hỗ trợ khoanh vùng, chưa phân biệt được cổng, kết nối bên trong hay lỗi mạch.</p><h2>Hậu kiểm</h2><p>Sau xử lý, MRSTUDY đề xuất kiểm tra máy khởi động ổn định, máy tính nhận thiết bị và kết nối USB không tự mất. Nếu đã khôi phục, kiểm tra khả năng phục hồi dữ liệu từ bản sao lưu. Khi có can thiệp phần cứng, cùng cơ sở kiểm tra sạc, cảm ứng, camera và Face ID, ghi rõ linh kiện đã xử lý trước bàn giao.</p><p>Minh họa do MRSTUDY tự vẽ. Nguồn Apple công bố ngày 15/09/2026, 03/12/2026 và 05/10/2026, đối chiếu ngày 10/12/2026. Bài trình bày kiểm tra và tiếp nhận sửa chữa, các thao tác mở máy cần tài liệu kỹ thuật đúng model.</p>"
+},
+{
   "id": "mophie-juice-pack-extreme-iphone-18-pro",
   "type": "news",
   "sourceSite": "MacRumors",
