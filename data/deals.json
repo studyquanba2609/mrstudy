@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-10T03:07:52Z",
+  "updatedAt": "2026-12-10T07:05:34Z",
   "items": [
+    {
+      "id": "deal-6476245875-download",
+      "topicDate": "2026-12-10",
+      "name": "Pill Counter",
+      "kind": "download",
+      "summary": "Ghi lại số viên thuốc để theo dõi lượng còn lại trên iPhone.",
+      "sourceUrl": "https://appdrop.rs/en/deal/pill-counter-6476245875",
+      "checkedAt": "2026-12-10T07:05:34Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/pill-counter/id6476245875?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-10T07:05:34Z"
+        }
+      ],
+      "icon": "./assets/deals/6476245875-icon.jpg"
+    },
     {
       "id": "deal-1425979324-download",
       "topicDate": "2026-12-10",
