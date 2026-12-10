@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "apple-bang-sang-che-vo-kinh-iphone-2026",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Apple được cấp thêm bằng sáng chế về vỏ kính liền cho thiết bị",
+  "description": "Hồ sơ mô tả cách ghép kính quanh thiết bị và đặt khung đỡ kim loại bên trong.",
+  "date": "2026-12-10",
+  "sourceDate": "2026-12-09",
+  "readTime": 1,
+  "image": "./assets/news/iphone-vo-kinh-bang-sang-che.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về ý tưởng vỏ kính",
+  "tags": [
+    "iPhone",
+    "bằng sáng chế",
+    "thiết kế"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Tim Hardwick · 09/12/2026",
+      "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 09/12 đưa tin Apple được cấp thêm bằng sáng chế tại Mỹ về vỏ thiết bị bằng kính. Hồ sơ mô tả cách ghép nhiều mảnh kính rồi gia công để mặt trước, mặt sau và các cạnh trông liền nhau. Một phương án trong hồ sơ đặt khung đỡ kim loại bên trong và dùng tấm nền OLED dẻo uốn theo bề mặt kính.</p><p>Hồ sơ thuộc nhóm đơn có từ năm 2012, với Jony Ive đứng tên đồng sáng chế. MacRumors dẫn Bloomberg cho biết việc nối các tấm kính từng gây khó khăn trong sản xuất. Apple chưa xác nhận sẽ đưa thiết kế này lên iPhone thương mại. Kiểu dáng và vật liệu của mẫu iPhone kỷ niệm vẫn là thông tin chưa được hãng công bố.</p>"
+},
+{
   "id": "iphone-13-loi-4013-khi-cap-nhat-khoi-phuc",
   "type": "repair",
   "sourceSite": "Apple Support",

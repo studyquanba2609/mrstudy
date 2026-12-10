@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Minh họa gốc MRSTUDY về ý tưởng vỏ kính">
+<defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#b9f0ff"/><stop offset="1" stop-color="#4b69a9"/></linearGradient></defs>
+<rect width="960" height="540" fill="#14213b"/><g transform="translate(337 42) rotate(13 143 210)"><rect width="286" height="414" rx="55" fill="url(#glass)" stroke="#d9f8ff" stroke-width="5"/><rect x="27" y="27" width="232" height="360" rx="37" fill="#263c60" stroke="#a2d4ff" stroke-width="3"/><path d="M54 107l93-60m-93 101L204 48" stroke="#bedcff" stroke-width="7" opacity=".6"/></g><text x="480" y="515" text-anchor="middle" fill="#e0eeff" font-family="sans-serif" font-size="21">Minh họa gốc MRSTUDY · Ý tưởng vỏ kính</text>
+</svg>

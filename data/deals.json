@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-09T07:01:12Z",
+  "updatedAt": "2026-12-10T03:07:52Z",
   "items": [
+    {
+      "id": "deal-1425979324-download",
+      "topicDate": "2026-12-10",
+      "name": "Offline Quran Audio Reader 2",
+      "kind": "download",
+      "summary": "Đọc và nghe các chương kinh Quran ngoại tuyến trên iPhone và iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/offline-quran-audio-reader-2-1425979324",
+      "checkedAt": "2026-12-10T03:07:52Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/offline-quran-audio-reader-2/id1425979324?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-10T03:07:52Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/offline-quran-audio-reader-2/id1425979324?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-10T03:07:52Z"
+        }
+      ],
+      "icon": "./assets/deals/1425979324-icon.jpg"
+    },
+    {
+      "id": "deal-1566704584-download",
+      "topicDate": "2026-12-10",
+      "name": "SynthMaster 2",
+      "kind": "download",
+      "summary": "Tạo và chỉnh âm sắc tổng hợp trên iPad bằng bộ tổng hợp SynthMaster 2.",
+      "sourceUrl": "https://appdrop.rs/en/deal/synthmaster-2-1566704584",
+      "checkedAt": "2026-12-10T03:07:52Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/synthmaster-2/id1566704584?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-10T03:07:52Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/synthmaster-2/id1566704584?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-10T03:07:52Z"
+        }
+      ],
+      "icon": "./assets/deals/1566704584-icon.jpg"
+    },
     {
       "id": "deal-6812360078-download",
       "topicDate": "2026-12-09",
