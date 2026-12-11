@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-10T07:05:34Z",
+  "updatedAt": "2026-12-11T03:01:11Z",
   "items": [
+    {
+      "id": "deal-6825000420-download",
+      "topicDate": "2026-12-11",
+      "name": "Lumora",
+      "kind": "download",
+      "summary": "Biến ảnh trong thư viện thành cảnh 3D để xem trên iPhone hoặc iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/lumora-camera-roll-feed-6825000420",
+      "checkedAt": "2026-12-11T03:01:11Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/lumora-camera-roll-feed/id6825000420?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-11T03:01:11Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/lumora-3d-photo-feed-cards/id6825000420?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-11T03:01:11Z"
+        }
+      ],
+      "icon": "./assets/deals/6825000420-icon.jpg"
+    },
     {
       "id": "deal-6476245875-download",
       "topicDate": "2026-12-10",

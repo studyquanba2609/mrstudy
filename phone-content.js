@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-pro-2027-tin-don-hai-kieu-man-hinh",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Tin đồn iPhone Pro 2027 có thể có cả màn hình cong và phẳng",
+  "description": "Nguồn tin trong ngành đề cập bốn mẫu cao cấp với hai kiểu màn hình.",
+  "date": "2026-12-11",
+  "sourceDate": "2026-12-10",
+  "readTime": 1,
+  "image": "./assets/news/iphone-pro-2027-flat-curved.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY so sánh hai kiểu viền màn hình",
+  "tags": [
+    "iPhone",
+    "OLED",
+    "tin đồn"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Tim Hardwick · 10/12/2026",
+      "url": "https://www.macrumors.com/2026/12/10/apple-both-curved-flat-iphone-pro-models-2027/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 10/12 dẫn ETNews cho biết Apple có thể chuẩn bị bốn mẫu iPhone cao cấp cho nửa cuối năm 2027. Hai mẫu được cho là dùng màn hình cong ở cả bốn cạnh, tạo cảm giác viền mỏng hơn. Hai mẫu còn lại có thể giữ màn hình phẳng, với một cỡ Pro và một cỡ Pro Max ở mỗi kiểu thiết kế.</p><p>Theo nguồn tin, Samsung Display và LG Display đang phát triển công nghệ OLED cong cho dự án. Nếu kế hoạch thành hiện thực, người mua có thể chọn kiểu màn hình ngay trong cùng thế hệ. Thông tin hiện đến từ nguồn trong ngành. Apple chưa công bố số mẫu, kiểu màn hình hay thời điểm bán.</p>"
+},
+{
   "id": "apple-bang-sang-che-vo-kinh-iphone-2026",
   "type": "news",
   "sourceSite": "MacRumors",

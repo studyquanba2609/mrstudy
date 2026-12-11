@@ -816,5 +816,16 @@
         512
       ]
     }
+  },
+  "6825000420": {
+    "icon": {
+      "path": "./assets/deals/6825000420-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/98/997998a8-2efb-db3f-1651-f35fafe80e41/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "size": 3510,
+      "dimensions": [
+        100,
+        100
+      ]
+    }
   }
 }
