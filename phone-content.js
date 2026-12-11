@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "youtube-nhan-video-khong-gian-iphone",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "YouTube hỗ trợ tải video không gian quay bằng iPhone",
+  "description": "YouTube nhận video MV-HEVC. Hiệu ứng chiều sâu khi phát phụ thuộc thiết bị xem.",
+  "date": "2026-12-11",
+  "sourceDate": "2026-12-10",
+  "readTime": 1,
+  "image": "./assets/news/youtube-spatial-iphone.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về hai lớp hình tạo chiều sâu trong video",
+  "tags": [
+    "iPhone",
+    "YouTube",
+    "video không gian"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Tim Hardwick · 10/12/2026",
+      "url": "https://www.macrumors.com/2026/12/10/youtube-adds-support-iphone-apple-vision-pro/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 10/12 đưa tin YouTube đã hỗ trợ tải lên video không gian quay bằng iPhone hoặc Apple Vision Pro. Tài liệu trợ giúp của YouTube xác nhận nền tảng nhận video mã hóa MV-HEVC trong tệp MOV hoặc MP4. Định dạng này lưu các góc nhìn để tạo chiều sâu trong khung hình chữ nhật. Video 360 độ vẫn là một định dạng riêng.</p><p>Người quay bằng iPhone có thể dùng YouTube để chia sẻ clip đã ghi ở chế độ không gian. Theo MacRumors, ứng dụng YouTube chính thức trên Apple Vision Pro phát được bản có chiều sâu. Người xem bằng iPhone, iPad, Mac hoặc Apple TV sẽ thấy bản 2D. Giới hạn tải lên vẫn là 8K.</p>"
+},
+{
   "id": "iphone-pro-2027-tin-don-hai-kieu-man-hinh",
   "type": "news",
   "sourceSite": "MacRumors",
