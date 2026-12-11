@@ -2128,32 +2128,32 @@ window.MRSTUDY_DATA.articles.unshift({"id": "ios-27-3-kiem-tra-link-icloud-cong-
 // Hướng dẫn chẩn đoán MRSTUDY · 05/11/2026
 window.MRSTUDY_DATA.articles.unshift(...[
   {
-    "id": "iphone-canh-bao-chat-long-xu-ly-an-toan",
-    "title": "iPhone báo phát hiện chất lỏng: cách xử lý để tránh hỏng cổng sạc",
-    "description": "Phân biệt cổng ẩm và phụ kiện lỗi, làm khô đúng cách và biết khi nào cần kiểm tra phần cứng.",
-    "sourceDate": "2024-10-30",
-    "image": "./assets/editorial/iphone-battery.svg?v=b9de2fb119",
-    "imageAlt": "Minh họa pin và nguồn điện iPhone của MRSTUDY",
-    "tags": [
-      "iPhone",
-      "chất lỏng",
-      "cổng sạc",
-      "Lightning",
-      "USB-C"
-    ],
-    "sources": [
-      {
-        "title": "Apple Support · Cảnh báo chất lỏng · 30/10/2024",
-        "url": "https://support.apple.com/en-us/102643"
-      }
-    ],
-    "body": "<h2>Cảnh báo này có nghĩa gì?</h2><p>Trên iPhone XS, XR và các đời mới hơn, máy có thể phát hiện chất lỏng ở cổng hoặc đầu nối phụ kiện và tạm chặn kết nối. Đây là tín hiệu bảo vệ, chưa phải kết luận pin hay chân sạc đã hỏng. Tiếp tục cắm khi còn ẩm có thể làm chân tiếp xúc ăn mòn.</p><h2>Xử lý theo thứ tự</h2><ol><li>Rút cáp khỏi máy và bộ nguồn.</li><li>Giữ cổng hướng xuống, vỗ nhẹ máy vào lòng bàn tay để nước thừa thoát ra.</li><li>Để máy ở nơi khô, thoáng khí. Sau ít nhất 30 phút mới thử lại.</li><li>Nếu cảnh báo còn xuất hiện, tiếp tục để khô; quá trình có thể cần tới 24 giờ.</li></ol><h2>Những cách cần tránh</h2><p>Không sấy nóng, thổi khí nén, nhét giấy hay tăm bông vào cổng hoặc vùi máy trong gạo. Không dùng tùy chọn bỏ qua cảnh báo để thử sạc liên tục. Nếu dùng sạc không dây, mặt lưng phải khô trước khi đặt lên bộ sạc Qi.</p><h2>Khi nào cần kiểm tra?</h2><p>Nếu chỉ một cáp gây lỗi, phụ kiện có thể hỏng. Nếu cáp Apple cũng luôn báo khi máy đã khô, nên kiểm tra thiết bị. Ghi lại cáp đã thử và thời điểm cảnh báo để hỗ trợ chẩn đoán.</p>",
-    "type": "repair",
-    "sourceSite": "Apple Support",
-    "category": "Hướng dẫn chẩn đoán iPhone",
-    "date": "2026-11-05",
-    "readTime": 4
-  },
+  "id": "iphone-canh-bao-chat-long-xu-ly-an-toan",
+  "title": "iPhone 13/14 báo chất lỏng ở cổng Lightning: xử lý và hậu kiểm",
+  "description": "Làm khô đúng cách, phân biệt cáp gây cảnh báo và tình trạng cần kiểm tra phần cứng, kèm lưu ý dữ liệu sau khi máy bị ướt.",
+  "sourceDate": "2024-10-30",
+  "image": "./assets/repair/iphone-lightning-liquid.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone 13/14 và cảnh báo chất lỏng ở cổng Lightning",
+  "tags": [
+    "iPhone 13",
+    "iPhone 14",
+    "chất lỏng",
+    "Lightning",
+    "cổng sạc"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Cảnh báo chất lỏng · 30/10/2024",
+      "url": "https://support.apple.com/en-us/102643"
+    }
+  ],
+  "body": "<h2>Triệu chứng trên iPhone 13 và iPhone 14</h2><p>Hai model này dùng cổng Lightning. Khi kết nối cáp hoặc phụ kiện, máy có thể báo phát hiện chất lỏng và chặn sạc hoặc kết nối. Apple cho biết chất lỏng có thể nằm ở cổng máy, đầu cáp hoặc phụ kiện. Cảnh báo chưa xác định được linh kiện nào hỏng. Sạc khi đầu nối còn ướt có thể gây ăn mòn chân tiếp xúc.</p><h2>Xử lý theo hướng dẫn Apple</h2><p>Rút cáp khỏi máy và bộ nguồn. Giữ cổng hướng xuống, vỗ nhẹ vào lòng bàn tay rồi để máy nơi khô, có luồng không khí. Sau ít nhất 30 phút mới thử kết nối lại. Nếu còn báo, tiếp tục để khô, có thể cần tới 24 giờ. Không sấy nóng, thổi khí nén, nhét giấy hoặc tăm bông vào cổng hay vùi máy trong gạo.</p><p>Nếu máy đã khô mà vẫn không sạc, Apple hướng dẫn ngắt cáp khỏi bộ nguồn, rút bộ nguồn khỏi ổ điện rồi nối lại. Sạc Qi có thể dùng khi mặt lưng đã khô. MRSTUDY khuyến nghị ngừng thử nếu máy nóng bất thường, pin phồng hoặc có dấu hiệu hư hỏng. Tùy chọn bỏ qua phát hiện chất lỏng chỉ dành cho tình huống khẩn cấp theo Apple, tránh dùng nó làm phép thử cổng sạc.</p><h2>Khoanh vùng và phương án xử lý</h2><p>Theo Apple, nếu chỉ một cáp hoặc phụ kiện luôn gây cảnh báo, phụ kiện đó có thể hỏng. Nếu cáp Apple cũng luôn báo, thiết bị có thể cần dịch vụ. MRSTUDY đề xuất ghi thời điểm bị ướt, loại chất lỏng, cáp đã thử và tình trạng sạc trước đó để cơ sở tiếp nhận. Kết quả này chỉ hỗ trợ khoanh vùng. Cần kiểm tra thực tế để đánh giá đầu nối, ăn mòn hoặc hư hỏng bên trong trước khi đề xuất thay linh kiện.</p><h2>Dữ liệu và hậu kiểm</h2><p>MRSTUDY đề xuất sao lưu qua Wi-Fi khi máy đã khô, hoạt động ổn định và an toàn. Nếu dữ liệu quan trọng chưa có bản sao, trao đổi mục tiêu giữ dữ liệu với cơ sở trước khi xử lý. Sau xử lý, thử lại bằng cáp tốt, kiểm tra sạc ổn định và kết nối máy tính khi cần. Ghi nhận cảnh báo có trở lại khi dùng phụ kiện cũ hay không.</p><p>Nếu phải mở máy, yêu cầu cơ sở ghi rõ linh kiện đã can thiệp và kiểm tra cảm ứng, camera, Face ID trước bàn giao. Hết cảnh báo chưa chứng minh toàn bộ bên trong đã khô hoặc không còn ăn mòn. Bài chỉ hướng dẫn kiểm tra bên ngoài, việc tháo máy và xử lý pin cần kỹ thuật viên cùng tài liệu đúng model.</p><p>Nguồn Apple công bố ngày 30/10/2024, đối chiếu và nâng cấp bài ngày 11/12/2026. Các bước làm khô được dẫn từ Apple. Phần tiếp nhận, sao lưu và hậu kiểm là đề xuất biên tập MRSTUDY. Minh họa do MRSTUDY tự vẽ.</p>",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Hướng dẫn chẩn đoán iPhone",
+  "date": "2026-11-05",
+  "readTime": 4
+},
   {
     "id": "iphone-mat-song-khong-co-dich-vu-chan-doan",
     "title": "iPhone mất sóng, Không có dịch vụ: kiểm tra trước khi sửa phần cứng",
