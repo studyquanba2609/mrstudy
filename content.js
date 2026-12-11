@@ -8,6 +8,52 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-ban-phim-noi-thu-nho",
+  "title": "Thu nhỏ và đưa bàn phím nổi trên iPad về kích thước đầy đủ",
+  "description": "Đổi kích thước bàn phím iPadOS bằng hai ngón tay và di chuyển bàn phím khi cần gõ một tay.",
+  "category": "Mẹo iPad",
+  "tags": [
+    "iPad",
+    "iPadOS",
+    "bàn phím"
+  ],
+  "image": "./assets/knowledge/ipad-floating-keyboard.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về bàn phím nổi trên iPad",
+  "sources": [
+    {
+      "title": "Apple · Di chuyển bàn phím trên iPad · không ghi ngày, đối chiếu 11/12/2026",
+      "url": "https://support.apple.com/en-ie/guide/ipad/ipad02663f08/ipados"
+    }
+  ],
+  "body": "<h2>Chuyển sang bàn phím nổi</h2><p>Apple cho phép thu nhỏ bàn phím trên màn hình thành một khối có thể di chuyển. Chạm vào ô nhập chữ để mở bàn phím. Chạm giữ phím ẩn bàn phím, trượt tới Floating rồi thả tay. Bạn cũng có thể dùng hai ngón tay chụm vào bàn phím để thu nhỏ theo hướng dẫn Apple.</p><h2>Di chuyển và mở rộng lại</h2><p>Giữ nút More ở bàn phím nổi rồi kéo tới vị trí phù hợp. Khi cần bàn phím đầy chiều ngang, đặt hai ngón tay lên bàn phím nổi và tách chúng ra. Cách khác là chạm More rồi chọn Full. Các thao tác này dùng với bàn phím trên màn hình của iPadOS.</p><h2>Chọn cách dùng thuận tay</h2><p>Apple cho biết bàn phím nổi hỗ trợ gõ bằng cách lướt qua các chữ cái ở những ngôn ngữ được hỗ trợ. Khả năng này phụ thuộc ngôn ngữ bàn phím đang chọn. MRSTUDY gợi ý thử trong Ghi chú trước, đưa bàn phím sang bên tay thuận khi cầm máy và mở rộng lại khi soạn đoạn dài. Đây là gợi ý sử dụng, chưa phải kết quả thử nghiệm tốc độ gõ.</p><p>Thao tác được biên soạn theo tài liệu Apple, đối chiếu ngày 11/12/2026. Minh họa gốc MRSTUDY mô tả bố cục khái quát.</p>",
+  "type": "knowledge",
+  "date": "2026-12-11",
+  "readTime": 2
+},
+{
+  "id": "macbook-finder-thanh-ben-thu-muc",
+  "title": "Thêm thư mục thường dùng vào thanh bên Finder trên MacBook",
+  "description": "Mở nhanh thư mục công việc từ Favorites và hiểu việc bỏ mục khỏi thanh bên.",
+  "category": "Mẹo MacBook",
+  "tags": [
+    "MacBook",
+    "macOS",
+    "Finder"
+  ],
+  "image": "./assets/knowledge/macbook-finder-sidebar.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về thư mục trong thanh bên Finder",
+  "sources": [
+    {
+      "title": "Apple · Tùy chỉnh thanh bên Finder · không ghi ngày, đối chiếu 11/12/2026",
+      "url": "https://support.apple.com/en-qa/guide/mac-help/mchl83c9e8b8/mac"
+    }
+  ],
+  "body": "<h2>Đưa thư mục vào Favorites</h2><p>Mở Finder bằng biểu tượng trên Dock. Kéo thư mục cần dùng vào phần Favorites trong thanh bên. Nếu chưa thấy phần này, chọn Finder → Settings → Sidebar rồi đánh dấu ít nhất một mục trong Favorites. Tài liệu Apple cũng cho phép đưa ổ đĩa vào khu vực này.</p><h2>Thêm tệp và bỏ mục đã ghim</h2><p>Với một tệp, giữ phím Command khi kéo tệp vào Favorites. Khi muốn bỏ một mục, kéo biểu tượng của nó ra ngoài thanh bên cho tới khi thấy dấu Remove. Theo Apple, các mục thanh bên là bí danh dẫn tới thư mục, ổ đĩa hoặc tệp. Thêm hoặc bỏ mục ở đây giữ nguyên vị trí của dữ liệu gốc.</p><h2>Sắp xếp theo việc đang làm</h2><p>MRSTUDY gợi ý ghim thư mục dự án hiện tại và nơi nhận tài liệu để giảm số lần mở nhiều tầng thư mục. Sau khi thêm, bấm thử mục trong thanh bên để chắc chắn mở đúng nơi cần dùng. Đây là gợi ý tổ chức công việc của MRSTUDY. Những thao tác kéo và bỏ mục được dẫn từ Apple.</p><p>Đối chiếu tài liệu ngày 11/12/2026. Apple không ghi ngày công bố trên trang hướng dẫn này. Minh họa gốc MRSTUDY thể hiện thanh bên và thư mục ở mức khái quát.</p>",
+  "type": "knowledge",
+  "date": "2026-12-11",
+  "readTime": 2
+},
+{
   "id": "iphone-tim-tep-tai-xuong-safari",
   "category": "iPhone",
   "title": "Tệp tải từ Safari trên iPhone nằm ở đâu?",
