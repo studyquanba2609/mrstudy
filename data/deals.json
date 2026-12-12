@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-12T03:01:15Z",
+  "updatedAt": "2026-12-12T07:01:00Z",
   "items": [
+    {
+      "id": "deal-737479996-download",
+      "topicDate": "2026-12-12",
+      "name": "Jingle+",
+      "kind": "download",
+      "summary": "Lắc iPhone hoặc iPad để tạo nhịp bằng âm thanh nhạc cụ gõ.",
+      "sourceUrl": "https://appdrop.rs/en/deal/jingle-737479996",
+      "checkedAt": "2026-12-12T07:01:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/jingle/id737479996?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-12T07:01:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/jingle/id737479996?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-12T07:01:00Z"
+        }
+      ],
+      "icon": "./assets/deals/737479996-icon.jpg"
+    },
     {
       "id": "deal-6758276161-download",
       "topicDate": "2026-12-12",

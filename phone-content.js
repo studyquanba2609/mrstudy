@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-managed-financing-gioi-han-ung-dung",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "iPhone mua qua Managed Financing có thể bị giới hạn ứng dụng khi chậm trả",
+  "description": "Chương trình bắt đầu tại Nam Phi và áp dụng ở các nhà bán lẻ tham gia.",
+  "date": "2026-12-12",
+  "sourceDate": "2026-12-10",
+  "readTime": 1,
+  "image": "./assets/news/iphone-financing-app-limit.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về các ứng dụng bị giới hạn trên iPhone",
+  "tags": [
+    "iPhone",
+    "iOS",
+    "Managed Financing"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Joe Rossignol · 10/12/2026",
+      "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 10/12 cho biết Apple đã công bố Managed Financing, hình thức mua iPhone qua nhà bán lẻ tham gia và bên cho vay được chấp thuận. Chương trình khởi đầu tại Nam Phi. Nếu người mua chậm thanh toán, bên cho vay có thể bật Restricted Mode, làm mờ biểu tượng và giới hạn một số ứng dụng. Điện thoại, Tin nhắn và Cài đặt vẫn dùng được.</p><p>Theo tài liệu Apple được MacRumors dẫn, chương trình áp dụng từ iPhone 15 chạy iOS 27.2 trở lên. Thiết bị vẫn thuộc chương trình nếu khôi phục cài đặt gốc trong thời hạn hợp đồng. Khi hợp đồng kết thúc, bên cho vay gỡ thiết bị khỏi chương trình và người dùng nhận thông báo. Apple chưa nêu các thị trường tiếp theo.</p>"
+},
+{
   "id": "iphone-duo-quang-cao-tu-the-gap",
   "type": "news",
   "sourceSite": "MacRumors",

@@ -849,5 +849,16 @@
         100
       ]
     }
+  },
+  "737479996": {
+    "icon": {
+      "path": "./assets/deals/737479996-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/9e/19/579e1997-f453-b8da-c041-ee07de3c84dc/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "size": 3576,
+      "dimensions": [
+        100,
+        100
+      ]
+    }
   }
 }
