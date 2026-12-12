@@ -8,6 +8,52 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-giu-phim-cach-di-chuyen-con-tro",
+  "title": "Giữ phím cách trên iPhone để đặt con trỏ đúng chỗ cần sửa",
+  "description": "Dùng bàn phím trên màn hình như trackpad khi sửa một ký tự hoặc chọn đoạn văn.",
+  "category": "Mẹo iPhone",
+  "tags": [
+    "iPhone",
+    "iOS",
+    "bàn phím"
+  ],
+  "image": "./assets/knowledge/iphone-cursor-space.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về con trỏ văn bản và phím cách",
+  "sources": [
+    {
+      "title": "Apple · Chọn, sửa và di chuyển văn bản trên iPhone · không ghi ngày, đối chiếu 12/12/2026",
+      "url": "https://support.apple.com/guide/iphone/select-edit-and-move-text-iph1a9cae52c/ios"
+    }
+  ],
+  "body": "<h2>Đưa con trỏ vào giữa một từ</h2><p>Khi cần sửa một ký tự trong tin nhắn hoặc ghi chú, Apple cho phép biến bàn phím trên màn hình thành vùng điều khiển con trỏ. Chạm giữ phím cách bằng một ngón tay tới khi các chữ trên phím biến mất và bàn phím chuyển xám nhạt. Giữ tay trên màn hình rồi trượt ngón tay quanh vùng bàn phím để đưa con trỏ tới vị trí cần sửa.</p><h2>Chọn một đoạn văn</h2><p>Trong chế độ này, chạm giữ bàn phím bằng ngón tay thứ hai. Sau đó di chuyển ngón tay đầu tiên để điều chỉnh vùng chọn theo hướng dẫn Apple. Quan sát phần văn bản được tô trước khi gõ thay thế hoặc xóa. Bạn cũng có thể chạm giữ ngay trên đoạn văn để phóng to vị trí con trỏ rồi kéo nó.</p><h2>Thử trước với đoạn ngắn</h2><p>MRSTUDY gợi ý mở Ghi chú, nhập một câu thử và tập đưa con trỏ vào giữa một từ. Khi đã quen, dùng thao tác này để sửa số điện thoại hoặc tên trong nội dung đang soạn. Kiểm tra lại ký tự sau khi chỉnh, nhất là với dãy số. Đây là gợi ý thực hành của MRSTUDY, các thao tác con trỏ được dẫn từ Apple.</p><p>Đối chiếu tài liệu ngày 12/12/2026. Trang hướng dẫn Apple không ghi ngày công bố. Minh họa gốc MRSTUDY thể hiện thao tác ở mức khái quát.</p>",
+  "type": "knowledge",
+  "date": "2026-12-12",
+  "readTime": 2
+},
+{
+  "id": "ipad-tim-chu-trong-mot-ghi-chu",
+  "title": "Tìm một từ trong ghi chú dài trên iPad",
+  "description": "Mở Find in Note và chọn tìm cả tệp đính kèm khi cần tra lại nội dung.",
+  "category": "Mẹo iPad",
+  "tags": [
+    "iPad",
+    "Ghi chú",
+    "tìm kiếm"
+  ],
+  "image": "./assets/knowledge/ipad-find-note.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tìm chữ trong ghi chú trên iPad",
+  "sources": [
+    {
+      "title": "Apple · Tìm kiếm ghi chú trên iPad · không ghi ngày, đối chiếu 12/12/2026",
+      "url": "https://support.apple.com/en-gb/guide/ipad/ipad64863a98/ipados"
+    }
+  ],
+  "body": "<h2>Mở tìm kiếm trong ghi chú đang đọc</h2><p>Khi ghi chú có nhiều đoạn, bạn có thể tìm trực tiếp một từ hoặc cụm từ. Theo Apple, mở ứng dụng Ghi chú trên iPad rồi mở ghi chú cần tra. Chạm nút tác vụ của ghi chú, chọn Find in Note, sau đó nhập nội dung vào ô tìm kiếm.</p><h2>Chọn phạm vi cần tìm</h2><p>Apple hướng dẫn chạm nút tìm kiếm để xem các tùy chọn. Nếu cần tìm trong PDF hoặc những tệp đính kèm khác của ghi chú, chọn Include Attachments. Tài liệu mô tả khả năng tìm chữ đánh máy và chữ viết tay trong ghi chú hoặc tệp đính kèm.</p><h2>Chọn từ khóa dễ đối chiếu</h2><p>MRSTUDY gợi ý bắt đầu bằng một từ đặc trưng, chẳng hạn tên người, mã công việc hoặc tên thiết bị đã ghi. Nếu chưa thấy nội dung cần tìm, thử một phần ngắn hơn của cụm từ và kiểm tra lại phạm vi đính kèm. Đọc cả câu quanh kết quả trước khi dùng thông tin, vì một từ có thể xuất hiện ở nhiều đoạn với ý nghĩa khác nhau.</p><p>Phần chọn từ khóa là gợi ý biên tập MRSTUDY. Các bước mở Find in Note và Include Attachments được dẫn từ Apple, đối chiếu ngày 12/12/2026. Trang nguồn không ghi ngày công bố. Minh họa do MRSTUDY tự vẽ.</p>",
+  "type": "knowledge",
+  "date": "2026-12-12",
+  "readTime": 2
+},
+{
   "id": "ipad-ban-phim-noi-thu-nho",
   "title": "Thu nhỏ và đưa bàn phím nổi trên iPad về kích thước đầy đủ",
   "description": "Đổi kích thước bàn phím iPadOS bằng hai ngón tay và di chuyển bàn phím khi cần gõ một tay.",
