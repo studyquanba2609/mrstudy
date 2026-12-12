@@ -827,5 +827,27 @@
         100
       ]
     }
+  },
+  "1095142462": {
+    "icon": {
+      "path": "./assets/deals/1095142462-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/4c/e5/444ce5c8-7e27-fc00-3858-59a201c19f6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "size": 3083,
+      "dimensions": [
+        100,
+        100
+      ]
+    }
+  },
+  "6758276161": {
+    "icon": {
+      "path": "./assets/deals/6758276161-icon.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/5a/bc/ed5abc1e-b472-05da-6ad1-2bc41e29ae0b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "size": 3107,
+      "dimensions": [
+        100,
+        100
+      ]
+    }
   }
 }

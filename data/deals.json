@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-11T03:01:11Z",
+  "updatedAt": "2026-12-12T03:01:15Z",
   "items": [
+    {
+      "id": "deal-6758276161-download",
+      "topicDate": "2026-12-12",
+      "name": "Yoga Yogi",
+      "kind": "download",
+      "summary": "Xem nội dung hướng dẫn các tư thế yoga trên iPhone hoặc iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/yoga-yogi-6758276161",
+      "checkedAt": "2026-12-12T03:01:15Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/yoga-yogi/id6758276161?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-12T03:01:15Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/yoga-yogi/id6758276161?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-12T03:01:15Z"
+        }
+      ],
+      "icon": "./assets/deals/6758276161-icon.jpg"
+    },
+    {
+      "id": "deal-1095142462-download",
+      "topicDate": "2026-12-12",
+      "name": "File Explorer & Player [Pro]",
+      "kind": "download",
+      "summary": "Duyệt tệp và phát nội dung đa phương tiện trên iPhone hoặc iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/file-explorer-player-pro-1095142462",
+      "checkedAt": "2026-12-12T03:01:15Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/file-explorer-player-pro/id1095142462?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-12T03:01:15Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/file-explorer-player-pro/id1095142462?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-12T03:01:15Z"
+        }
+      ],
+      "icon": "./assets/deals/1095142462-icon.jpg"
+    },
     {
       "id": "deal-6825000420-download",
       "topicDate": "2026-12-11",

@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-duo-quang-cao-tu-the-gap",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "Apple đăng quảng cáo mới về các tư thế gập của iPhone Duo",
+  "description": "Video giới thiệu cách dùng màn hình trong và tư thế dựng máy khi gọi FaceTime.",
+  "date": "2026-12-12",
+  "sourceDate": "2026-12-10",
+  "readTime": 1,
+  "image": "./assets/news/iphone-duo-fold-poses.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tư thế dựng của thiết bị gập",
+  "tags": [
+    "iPhone Duo",
+    "Apple",
+    "điện thoại gập"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 10/12/2026",
+      "url": "https://www.macrumors.com/2026/12/10/apple-iphone-duo-ad/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 10/12 đưa tin Apple đã đăng video quảng cáo mới cho iPhone Duo. Video minh họa cách sử dụng chiếc iPhone gập đầu tiên của hãng khi đóng, khi mở, khi xoay ngang và khi dựng ở tư thế chữ A. Apple giới thiệu các tình huống như mở hai ứng dụng cạnh nhau trên màn hình trong và gọi FaceTime rảnh tay khi máy tự đứng.</p><p>Cùng ngày, MacRumors ghi nhận cửa hàng trực tuyến Apple tại Mỹ hiển thị ngày giao 22/12 cho đơn đặt lúc bài nguồn được đăng. Một số đơn đặt trước vốn dự kiến giao vào tháng Một cũng được đẩy sớm. Mốc này phản ánh tình trạng tại Mỹ ngày 10/12.</p>"
+},
+{
   "id": "youtube-nhan-video-khong-gian-iphone",
   "type": "news",
   "sourceSite": "MacRumors",
