@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-spotlight-tinh-doi-don-vi",
+  "title": "Tính nhanh và đổi đơn vị trên MacBook bằng Spotlight",
+  "description": "Mở Spotlight để tính một biểu thức hoặc đổi đơn vị ngay từ bàn phím.",
+  "category": "Mẹo MacBook",
+  "tags": [
+    "MacBook",
+    "macOS",
+    "Spotlight"
+  ],
+  "image": "./assets/knowledge/macbook-spotlight-calculate.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tính toán trong Spotlight",
+  "sources": [
+    {
+      "title": "Apple · Tính toán và chuyển đổi trong Spotlight · không ghi ngày, đối chiếu 13/12/2026",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mchldd6ba066/mac"
+    }
+  ],
+  "body": "<h2>Mở Spotlight và nhập phép tính</h2><p>Apple cho phép nhập biểu thức toán học ngay trong Spotlight và xem kết quả tại đó. Trên MacBook, nhấn Command cùng phím cách để mở ô tìm kiếm. Gõ phép tính, dùng dấu * cho phép nhân hoặc / cho phép chia. Bạn có thể thử 125*8 hoặc 2400/6 để làm quen với cách nhập.</p><h2>Ghi rõ đơn vị cần chuyển</h2><p>Tài liệu Apple nêu Spotlight có thể đổi nhiệt độ, đơn vị đo lường và tiền tệ. Với đơn vị đo, nhập cả số và đơn vị, chẳng hạn 25 lbs hoặc 32 ft to metres. Với nhiệt độ, có thể nhập 98.8F hoặc 32C. Kiểm tra tên đơn vị ở kết quả để chắc chắn phép chuyển đúng nhu cầu.</p><h2>Dùng cho việc tính nhẩm hằng ngày</h2><p>MRSTUDY gợi ý dùng Spotlight khi cần tính tổng số lượng, chia đều một khoản hoặc đối chiếu nhanh hai đơn vị trong tài liệu đang đọc. Nếu biểu thức có nhiều bước, hãy kiểm tra thứ tự phép tính và các con số đã nhập trước khi lấy kết quả. Các ví dụ 125*8 và 2400/6 do MRSTUDY chọn để thực hành.</p><p>Khả năng tính và chuyển đổi được dẫn từ Apple, đối chiếu ngày 13/12/2026. Trang nguồn không ghi ngày công bố. Minh họa do MRSTUDY tự vẽ.</p>",
+  "type": "knowledge",
+  "date": "2026-12-13",
+  "readTime": 2
+},
+{
+  "id": "iphone-quet-qr-camera-trung-tam-dieu-khien",
+  "title": "Quét mã QR trên iPhone bằng Camera hoặc Trung tâm điều khiển",
+  "description": "Mở nội dung từ mã QR và thêm nút Quét mã để truy cập nhanh.",
+  "category": "Mẹo iPhone",
+  "tags": [
+    "iPhone",
+    "iOS",
+    "QR",
+    "Camera"
+  ],
+  "image": "./assets/knowledge/iphone-qr-scan.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về khung quét mã QR trên iPhone",
+  "sources": [
+    {
+      "title": "Apple Support · Quét QR trên iPhone hoặc iPad · 14/09/2026",
+      "url": "https://support.apple.com/en-us/102680"
+    }
+  ],
+  "sourceDate": "2026-09-14",
+  "body": "<h2>Quét bằng Camera</h2><p>Apple hỗ trợ dùng Camera hoặc bộ Quét mã để mở trang web, ứng dụng, vé và nội dung từ QR. Mở Camera trên iPhone, hướng máy để mã xuất hiện trong khung hình rồi chạm liên kết hiện ra. Bạn có thể mở Camera từ Màn hình chính, Màn hình khóa hoặc Trung tâm điều khiển.</p><h2>Thêm nút Quét mã</h2><p>Nếu thường xuyên quét QR, mở Trung tâm điều khiển, chạm giữ nền màn hình rồi chọn Thêm điều khiển. Trong thư viện điều khiển, chọn Quét mã. Chạm ra vùng khác để trở về Trung tâm điều khiển. Những lần sau, mở khu vực này và chạm nút Quét mã, đưa mã vào màn hình rồi mở liên kết nội dung.</p><h2>Chuẩn bị mã để thử thao tác</h2><p>MRSTUDY gợi ý bắt đầu với mã của một trang web bạn biết để làm quen với vị trí liên kết xuất hiện. Giữ máy ổn định và để toàn bộ mã trong khung hình khi thử. Nếu mã được hiển thị trên thiết bị khác, chỉnh vị trí để giảm vùng phản chiếu che lên mã. Đây là gợi ý sử dụng của MRSTUDY.</p><p>Hướng dẫn thao tác được biên soạn theo Apple Support, công bố ngày 14/09/2026, đối chiếu ngày 13/12/2026. Minh họa gốc MRSTUDY chỉ biểu diễn khung quét và các ô hình học.</p>",
+  "type": "knowledge",
+  "date": "2026-12-13",
+  "readTime": 2
+},
+{
   "id": "iphone-giu-phim-cach-di-chuyen-con-tro",
   "title": "Giữ phím cách trên iPhone để đặt con trỏ đúng chỗ cần sửa",
   "description": "Dùng bàn phím trên màn hình như trackpad khi sửa một ký tự hoặc chọn đoạn văn.",
