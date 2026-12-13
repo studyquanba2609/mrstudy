@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-12T07:01:00Z",
+  "updatedAt": "2026-12-13T03:05:21Z",
   "items": [
+    {
+      "id": "deal-6781721738-download",
+      "topicDate": "2026-12-13",
+      "name": "Focus Dim",
+      "kind": "download",
+      "summary": "Làm tối các cửa sổ phía sau trên Mac để làm nổi bật cửa sổ đang dùng.",
+      "sourceUrl": "https://appdrop.rs/en/deal/focus-dim-6781721738",
+      "checkedAt": "2026-12-13T03:05:21Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/focus-dim/id6781721738?mt=12&uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-13T03:05:21Z"
+        }
+      ],
+      "icon": "./assets/deals/6781721738-icon.jpg"
+    },
     {
       "id": "deal-737479996-download",
       "topicDate": "2026-12-12",
