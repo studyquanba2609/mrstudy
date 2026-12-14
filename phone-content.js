@@ -2284,32 +2284,40 @@ window.MRSTUDY_DATA.articles.unshift(...[
   "readTime": 4
 },
   {
-    "id": "iphone-mat-song-khong-co-dich-vu-chan-doan",
-    "title": "iPhone mất sóng, Không có dịch vụ: kiểm tra trước khi sửa phần cứng",
-    "description": "Khoanh vùng lỗi mạng, tài khoản và thiết bị trước khi kết luận hỏng SIM hoặc mạch sóng.",
-    "sourceDate": "2026-07-06",
-    "image": "./assets/editorial/iphone-settings.svg",
-    "imageAlt": "Minh họa cài đặt và chẩn đoán iPhone của MRSTUDY",
-    "tags": [
-      "iPhone",
-      "SIM",
-      "sóng",
-      "Không có dịch vụ",
-      "chẩn đoán"
-    ],
-    "sources": [
-      {
-        "title": "Apple Support · SOS, No Service hoặc Searching · 06/07/2026",
-        "url": "https://support.apple.com/en-in/120000"
-      }
-    ],
-    "body": "<h2>Đọc đúng triệu chứng</h2><p>Thông báo Không có dịch vụ hoặc Đang tìm kiếm nghĩa là thiết bị chưa kết nối được mạng di động. Chỉ từ thông báo này chưa thể xác định linh kiện cần thay. Nên xử lý theo từng nhóm nguyên nhân để tránh sửa nhầm.</p><h2>Thử kết nối lại</h2><ol><li>Bật Chế độ máy bay trong ít nhất 15 giây rồi tắt.</li><li>Khởi động lại iPhone và kiểm tra lại kết nối.</li><li>Nếu vẫn mất dịch vụ, liên hệ nhà mạng để xác nhận vùng phủ sóng, sự cố khu vực và trạng thái tài khoản.</li></ol><h2>Hỏi nhà mạng những gì?</h2><p>Nhờ kiểm tra thuê bao còn hoạt động, gói cước phù hợp và thiết bị có bị chặn dịch vụ hay không. Với máy mua từ quốc gia khác, hỏi yêu cầu đăng ký IMEI tại nơi sử dụng nếu có. Nhà mạng mới có quyền truy cập đầy đủ thông tin tài khoản thuê bao.</p><h2>Công cụ và thời điểm mang máy đi kiểm tra</h2><p>Trên iPhone chạy iOS 18 trở lên, ứng dụng Apple Support có thể cung cấp chẩn đoán bổ sung. Nếu nhà mạng xác nhận tài khoản và mạng bình thường mà lỗi vẫn còn, cần kiểm tra thiết bị. Ghi rõ máy mất sóng ở đâu và thao tác nào đã thử để kỹ thuật viên tiếp nhận dễ hơn. Bài này hướng dẫn khoanh vùng trước sửa chữa, không thay thế quy trình đo kiểm hoặc tháo máy.</p>",
-    "type": "repair",
-    "sourceSite": "Apple Support",
-    "category": "Hướng dẫn chẩn đoán iPhone",
-    "date": "2026-11-05",
-    "readTime": 4
-  }
+  "id": "iphone-mat-song-khong-co-dich-vu-chan-doan",
+  "title": "iPhone 13/14 mất sóng, Không có dịch vụ: khoanh vùng trước khi sửa",
+  "description": "Kiểm tra thuê bao, đường SIM và cài đặt nhà mạng; phân biệt cảnh báo Cellular Issue trước khi can thiệp phần cứng.",
+  "sourceDate": "2026-11-18",
+  "image": "./assets/editorial/iphone-settings.svg",
+  "imageAlt": "Minh họa cài đặt và chẩn đoán iPhone của MRSTUDY",
+  "tags": [
+    "iPhone 13",
+    "iPhone 14",
+    "SIM",
+    "Không có dịch vụ",
+    "Chẩn đoán"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · SOS, No Service hoặc Searching · 23/06/2026",
+      "url": "https://support.apple.com/en-us/120000"
+    },
+    {
+      "title": "Apple Support · Cập nhật cài đặt nhà mạng · 18/11/2026",
+      "url": "https://support.apple.com/en-us/109324"
+    },
+    {
+      "title": "Apple Support · Cảnh báo Cellular Issue · 14/09/2026",
+      "url": "https://support.apple.com/en-us/101582"
+    }
+  ],
+  "body": "<p><strong>Bổ sung ngày 14/12/2026.</strong> Trên iPhone 13/14, “Không có dịch vụ” hoặc “Đang tìm kiếm” cho biết máy chưa kết nối mạng di động. Biểu hiện này chưa xác định được pin, anten hay mạch nào hỏng. Cần tách lỗi thuê bao, vùng phủ sóng và thiết bị trước khi mở máy.</p>\n<h2>Kiểm tra an toàn, từ bên ngoài</h2><p>Bật Chế độ máy bay ít nhất 15 giây rồi tắt, sau đó khởi động lại iPhone. Hỏi nhà mạng về vùng phủ sóng, sự cố khu vực, trạng thái thuê bao và việc thiết bị có bị chặn dịch vụ hay không. Với hai SIM, vào Cài đặt → Di động, chọn đường cần dùng và kiểm tra đường đó đã bật. Nếu đường SIM biến mất, liên hệ nhà mạng để kiểm tra SIM/eSIM; không mặc định đây là lỗi phần cứng.</p>\n<h2>Cài đặt nhà mạng khác với bản cập nhật iOS</h2><p>Kết nối Wi-Fi, mở Cài đặt → Cài đặt chung → Giới thiệu và làm theo thông báo cập nhật nhà mạng nếu có. Apple cho biết gói cài đặt này có thể cải thiện kết nối và bổ sung hỗ trợ tính năng mạng; khi đổi SIM hoặc thiết lập eSIM mới cũng có thể cần gói tương ứng. Ghi lại phiên bản ở mục Nhà cung cấp trước và sau khi cập nhật. Muốn xác nhận phiên bản mới nhất, hỏi chính nhà mạng. Bản cập nhật này không phải bằng chứng máy đã được sửa phần cứng.</p>\n<h2>Nếu xuất hiện cảnh báo “Cellular Issue”</h2><p>Đây là cảnh báo riêng do chẩn đoán của iOS phát hiện, cần ghi lại nguyên văn để tránh nhầm với mất sóng thông thường. Theo Apple, iPhone chạy iOS 18 trở lên có thể kết nối Wi-Fi, mở ứng dụng Apple Support bản mới, chọn Cellular service → Run Diagnostics và làm theo khuyến nghị hiển thị. Kết quả hỗ trợ khoanh vùng; không tự suy ra phải thay IC. Nếu không thấy công cụ, liên hệ Apple hoặc đơn vị dịch vụ để được hướng dẫn phù hợp.</p>\n<h2>Phương án xử lý và giới hạn kỹ thuật</h2><p>Nếu nhà mạng xác nhận mạng và tài khoản bình thường nhưng lỗi vẫn lặp lại, chuyển máy đi chẩn đoán. MRSTUDY đề xuất ghi thời điểm, địa điểm, đường SIM bị ảnh hưởng, lịch sử rơi hoặc vào nước và các bước đã thử. Sao lưu dữ liệu khi máy còn sử dụng được. Không tự xóa eSIM, khôi phục máy hoặc mở máy chỉ để thử vận may; thống nhất trước các thao tác có thể ảnh hưởng dữ liệu.</p>\n<p>Bài không cung cấp quy trình tháo lắp hay phép đo bo mạch. Nếu cần mở máy, kỹ thuật viên phải theo tài liệu đúng model, bảo đảm an toàn pin và bảo vệ cáp, linh kiện Face ID; không thay cụm linh kiện khi chưa có kết luận chẩn đoán.</p>\n<h2>Hậu kiểm trước khi nhận máy</h2><p>MRSTUDY đề xuất thử cuộc gọi đi và đến bằng số thông thường, tắt Wi-Fi để thử dữ liệu di động, rồi kiểm tra riêng từng đường SIM đang sử dụng. Ghi lại nếu lỗi chỉ tái diễn tại một vị trí hoặc một đường thuê bao. Không dùng cuộc gọi khẩn cấp để thử sóng. Đây là đề xuất tiếp nhận và hậu kiểm, không phải kết quả kiểm nghiệm tại cửa hàng hay cam kết hết lỗi.</p>\n<p>Minh họa gốc do MRSTUDY thực hiện; không phải ảnh tháo máy. Các ngày dưới đây là ngày công bố của nguồn Apple đã đối chiếu.</p>",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Hướng dẫn chẩn đoán iPhone",
+  "date": "2026-11-05",
+  "readTime": 4
+}
 ]);
 
 window.MRSTUDY_DATA.articles.unshift({"id": "app-store-thong-diep-khi-huy-thue-bao", "type": "news", "sourceSite": "MacRumors", "category": "Tin iPhone", "title": "App Store cho phép hiện ưu đãi khi người dùng hủy thuê bao", "description": "Thông điệp có thể gồm văn bản, ảnh hoặc đề nghị đặc biệt trong luồng hủy đăng ký.", "date": "2026-11-04", "sourceDate": "2026-11-04", "readTime": 2, "image": "./assets/editorial/iphone-apps.svg?v=d1956e8f49", "imageAlt": "Minh họa ứng dụng iPhone do MRSTUDY biên soạn", "tags": ["iPhone", "App Store", "thuê bao"], "body": "<p>Apple bổ sung thông điệp giữ thuê bao trong quy trình hủy đăng ký App Store, theo MacRumors ngày 4/11. Người dùng iPhone có thể thấy lời nhắc về giá trị dịch vụ hoặc ưu đãi trước khi hoàn tất việc hủy. Thông điệp hỗ trợ văn bản, hình ảnh và đề nghị đặc biệt.</p><p>Nhà phát triển cấu hình tính năng cho thuê bao tự động gia hạn qua App Store Connect, chọn nhóm người đủ điều kiện và khoảng chờ giữa các thông điệp. Retention Messaging API cho phép chọn nội dung dựa trên chi tiết thuê bao của từng người; quyền truy cập API cần được yêu cầu riêng với Apple.</p><p>Đây là công cụ dành cho nhà phát triển, không phải thông báo mọi ứng dụng đều có giảm giá.</p>", "sources": [{"title": "MacRumors · Juli Clover · 04/11/2026", "url": "https://www.macrumors.com/2026/11/04/app-store-subscription-retention/"}, {"title": "Apple Developer · 04/11/2026", "url": "https://developer.apple.com/news/?id=fk9ps3gv"}]});
