@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-13T07:01:08Z",
+  "updatedAt": "2026-12-14T03:05:53Z",
   "items": [
+    {
+      "id": "deal-1504150811-download",
+      "topicDate": "2026-12-14",
+      "name": "Ghost SLS",
+      "kind": "download",
+      "summary": "Ứng dụng giải trí mô phỏng hiệu ứng nhận diện hình người trên camera.",
+      "sourceUrl": "https://appdrop.rs/en/deal/ghost-sls-1504150811",
+      "checkedAt": "2026-12-14T03:05:53Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/ghost-sls/id1504150811?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-14T03:05:53Z"
+        }
+      ],
+      "icon": "./assets/deals/ghost-sls-illustration.svg"
+    },
     {
       "id": "deal-6778126949-download",
       "topicDate": "2026-12-13",

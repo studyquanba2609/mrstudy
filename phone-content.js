@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-28-tin-don-doi-da-nhiem-iphone",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Tin đồn iOS 28 sẽ đổi cách đa nhiệm trên iPhone màn hình lớn",
+  "description": "MacRumors dẫn Bloomberg về hướng thiết kế lại đa nhiệm. Chi tiết và thiết bị hỗ trợ chưa được công bố.",
+  "date": "2026-12-14",
+  "sourceDate": "2026-12-13",
+  "readTime": 1,
+  "image": "./assets/news/ios-28-multitasking.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về đa nhiệm, không phải giao diện iOS 28",
+  "tags": [
+    "iOS 28",
+    "iPhone",
+    "Đa nhiệm"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Joe Rossignol · 13/12/2026",
+      "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 13/12/2026 dẫn bản tin Power On của Mark Gurman (Bloomberg), cho biết Apple đang xem xét thiết kế lại cách dùng nhiều ứng dụng trên iPhone trong iOS 28. Báo cáo nhắc đến các mẫu có màn hình lớn như iPhone Duo và dòng iPhone 20 Pro màn kính cong đang được đồn đoán.</p><p>Gurman chưa mô tả giao diện hay thao tác cụ thể. Vì vậy, hiện chưa thể biết thay đổi sẽ nằm ở cách chuyển ứng dụng hay cách hiển thị chúng cùng lúc. Danh sách thiết bị hỗ trợ cũng chưa được công bố. Đây là tin đồn về hướng phát triển phần mềm. Apple chưa xác nhận tính năng hoặc thời điểm phát hành.</p>"
+},
+{
   "id": "iphone-duo-cnet-mot-trieu-lan-gap",
   "type": "news",
   "sourceSite": "MacRumors",
