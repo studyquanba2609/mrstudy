@@ -8,6 +8,53 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-safari-mo-lai-tab-vua-dong",
+  "title": "Mở lại tab Safari vừa đóng trên iPad",
+  "description": "Chạm giữ nút Tab mới để tìm lại trang vừa đóng, hoặc xem lịch sử của tab đang mở.",
+  "category": "Mẹo iPad",
+  "tags": [
+    "iPad",
+    "Safari",
+    "Tab"
+  ],
+  "image": "./assets/knowledge/ipad-safari-reopen-tab.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY: tab Safari và thao tác mở lại trên iPad; không phải ảnh chụp giao diện",
+  "sources": [
+    {
+      "title": "Apple · Open and close tabs in Safari on iPad · không ghi ngày công bố, đối chiếu 14/12/2026",
+      "url": "https://support.apple.com/guide/ipad/open-and-close-tabs-ipada3308ec5/ipados"
+    }
+  ],
+  "body": "<h2>Tìm lại trang vừa đóng</h2><p>Đang đọc tài liệu rồi lỡ đóng tab, bạn có thể thử danh sách tab vừa đóng của Safari. Theo hướng dẫn Apple, mở Safari trên iPad, chạm giữ nút Tab mới có dấu cộng, rồi chọn trang cần mở lại trong danh sách hiện ra. Chạm nhanh dấu cộng chỉ mở tab mới; thao tác cần dùng ở đây là chạm giữ.</p><h2>Phân biệt với lịch sử của một tab</h2><p>Nếu tab vẫn còn nhưng bạn đã chuyển sang trang khác, Apple hướng dẫn chạm giữ nút Quay lại hoặc Tiến tới để xem các trang đã truy cập trong tab đó. Đây là cách khác với danh sách tab vừa đóng. Apple cũng lưu ý bố cục thanh tab thu gọn có thể làm vị trí menu và các mục khác khác với hình hướng dẫn.</p><h2>Thực hành với một trang không quan trọng</h2><p>MRSTUDY gợi ý mở một bài đọc công khai, ghi nhớ tiêu đề, đóng riêng tab ấy rồi thử mở lại. Cách tập này giúp nhận biết đúng nút trước khi thao tác với nhiều trang công việc. Đừng chọn lệnh đóng tất cả tab chỉ để thử tính năng. Nếu trang cần tìm không có trong danh sách, bài này không cam kết khôi phục được; nên tìm lại bằng địa chỉ hoặc từ khóa bạn đã lưu riêng.</p><p>Phần thao tác dựa trên tài liệu Apple, đối chiếu ngày 14/12/2026; trang nguồn không ghi ngày công bố. Bài tập là đề xuất MRSTUDY, không phải kết quả thử nghiệm trên mọi đời iPad. Minh họa gốc MRSTUDY.</p>",
+  "type": "knowledge",
+  "date": "2026-12-14",
+  "readTime": 2
+},
+{
+  "id": "macbook-finder-xem-sao-chep-duong-dan",
+  "title": "Xem và sao chép đường dẫn thư mục trên MacBook bằng Finder",
+  "description": "Bật thanh đường dẫn để biết thư mục đang nằm ở đâu, rồi sao chép vị trí dưới dạng văn bản.",
+  "category": "Mẹo MacBook",
+  "tags": [
+    "MacBook",
+    "Finder",
+    "macOS",
+    "Thư mục"
+  ],
+  "image": "./assets/knowledge/macbook-finder-path.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY: các cấp thư mục trong Finder; không phải ảnh chụp giao diện",
+  "sources": [
+    {
+      "title": "Apple · Get file, folder, and disk information on Mac · không ghi ngày công bố, đối chiếu 14/12/2026",
+      "url": "https://support.apple.com/en-mo/guide/mac-help/mchlp1774/mac"
+    }
+  ],
+  "body": "<h2>Biết thư mục đang nằm ở đâu</h2><p>Hai thư mục có thể trùng tên nhưng nằm ở hai vị trí khác nhau. Trên MacBook, mở một cửa sổ Finder, chọn View → Show Path Bar. Theo Apple, vị trí và các thư mục lồng nhau sẽ xuất hiện gần đáy cửa sổ. Thanh này giúp bạn nhìn lại các cấp chứa mục đang xem thay vì chỉ dựa vào tên.</p><h2>Mở cấp thư mục và lấy đường dẫn</h2><p>Apple hướng dẫn bấm một thư mục trong thanh đường dẫn để xem các thư mục con của nó. Muốn lấy vị trí dưới dạng chữ, giữ Control rồi bấm thư mục trên thanh ấy, chọn Copy “tên thư mục” as Pathname. Sau đó dán vào nơi bạn cần ghi chú. Lệnh sao chép đường dẫn lấy thông tin vị trí; nó không gửi nội dung thư mục cho người khác.</p><h2>Một bài tập để tránh chọn nhầm</h2><p>MRSTUDY gợi ý dùng thư mục thử có tên “Anh”, đặt bên trong thư mục “Cong-viec”. Bật thanh đường dẫn, quan sát hai cấp này rồi sao chép đường dẫn vào ghi chú. Ví dụ do MRSTUDY đặt, không yêu cầu bạn đổi tên hay di chuyển thư mục thật. Khi gửi vị trí để nhờ hỗ trợ, đọc lại đoạn văn bản vì tên tài khoản và tên thư mục có thể chứa thông tin riêng. Đừng mặc định người nhận sẽ có đúng cấu trúc thư mục như máy bạn.</p><p>Hướng dẫn thao tác được đối chiếu với Apple ngày 14/12/2026. Nguồn không ghi ngày công bố; ví dụ thực hành và lưu ý chia sẻ do MRSTUDY đề xuất. Minh họa gốc MRSTUDY.</p>",
+  "type": "knowledge",
+  "date": "2026-12-14",
+  "readTime": 2
+},
+{
   "id": "macbook-spotlight-tinh-doi-don-vi",
   "title": "Tính nhanh và đổi đơn vị trên MacBook bằng Spotlight",
   "description": "Mở Spotlight để tính một biểu thức hoặc đổi đơn vị ngay từ bàn phím.",
