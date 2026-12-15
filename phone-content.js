@@ -1,6 +1,36 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-13-nut-suon-khong-phan-hoi",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Nút bấm",
+  "title": "iPhone 13 nút sườn không phản hồi: kiểm tra trước khi thay cáp",
+  "description": "Loại trừ ốp cản nút, ghi nhận lỗi chập chờn và chuẩn bị dữ liệu trước khi giao sửa.",
+  "date": "2026-12-15",
+  "sourceDate": "2026-01-28",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-13-side-button.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về vị trí nút sườn iPhone 13, không phải ảnh tháo máy",
+  "tags": [
+    "iPhone 13",
+    "Nút sườn",
+    "Nút nguồn",
+    "Chẩn đoán"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Nút sườn hoặc nút khác không hoạt động · 28/01/2026",
+      "url": "https://support.apple.com/en-us/102327"
+    },
+    {
+      "title": "Apple Support · AssistiveTouch · 27/12/2023",
+      "url": "https://support.apple.com/en-us/111794"
+    }
+  ],
+  "body": "<h2>Nhận diện triệu chứng</h2><p>Bài dành cho iPhone 13 đang hoạt động nhưng nút sườn không khóa màn hình, cần bấm nhiều lần mới nhận hoặc có cảm giác kẹt. Khi tiếp nhận, MRSTUDY đề xuất ghi rõ nút mất phản hồi liên tục hay từng lúc, thời điểm bắt đầu và lịch sử rơi hoặc vào nước. Một biểu hiện ở nút chưa đủ để quyết định thay cáp hay sửa bo mạch.</p><h2>Loại trừ cản trở bên ngoài</h2><p>Apple hướng dẫn tháo ốp và miếng bảo vệ có thể chắn nút, kiểm tra bụi bẩn quanh nút rồi lau bằng khăn mềm. Sau bước này, thử thao tác khóa màn hình thông thường và ghi lại phản hồi. Nếu nút hỏng, vẫn không hoạt động hoặc tiếp tục chập chờn, Apple khuyến nghị đặt lịch sửa chữa.</p><h2>Hướng nguyên nhân và phương án xử lý</h2><p>Ốp cản hành trình hoặc bụi quanh nút là những yếu tố bên ngoài cần loại trừ trước. Nếu tình trạng còn, cơ sở sửa chữa cần kiểm tra nút và đường kết nối theo đúng tài liệu iPhone 13. Đây là hướng chẩn đoán MRSTUDY đề xuất, chưa chỉ định linh kiện cụ thể. Không cố bấm mạnh hoặc cạy nút để thử giải quyết tình trạng kẹt.</p><h2>Thao tác tạm khi màn hình còn dùng được</h2><p>Vào Cài đặt → Trợ năng → Cảm ứng → AssistiveTouch để bật nút hỗ trợ trên màn hình. Tài liệu Apple cho biết menu này hỗ trợ khóa màn hình, gọi Siri, khởi động lại và chụp ảnh màn hình. MRSTUDY gợi ý dùng thao tác khóa màn hình trong lúc chuẩn bị giao máy. Việc thao tác được qua menu chỉ ghi nhận chức năng đó còn truy cập được, chưa xác định nguyên nhân nút vật lý mất phản hồi.</p><h2>Dữ liệu, an toàn và hậu kiểm</h2><p>Sao lưu khi máy còn hoạt động ổn định và thống nhất nhu cầu giữ dữ liệu trước sửa. Bài chỉ hướng dẫn kiểm tra bên ngoài. Can thiệp bên trong cần kỹ thuật viên, tài liệu đúng model và quy trình bảo vệ pin, cáp cùng cụm Face ID. Nếu máy có dấu hiệu pin phồng hoặc hư hỏng vật lý, dừng tự thao tác và chuyển cơ sở phù hợp.</p><p>MRSTUDY đề xuất hậu kiểm bằng cách khóa và đánh thức màn hình bằng nút sườn, thử lại với ốp thường dùng, ghi nhận mọi lần bấm không nhận. Sau can thiệp bên trong, yêu cầu kiểm tra thêm cảm ứng và Face ID. Đây là danh sách hậu kiểm đề xuất, không phải kết quả kiểm nghiệm thực tế của một máy.</p><p>Đối chiếu nguồn ngày 15/12/2026. Ngày công bố của từng tài liệu được ghi ở phần nguồn. Minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "ios-28-tin-don-doi-da-nhiem-iphone",
   "type": "news",
   "sourceSite": "MacRumors",
