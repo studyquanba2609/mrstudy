@@ -8,6 +8,57 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-hen-gio-dung-phat-am-thanh",
+  "title": "Hẹn giờ dừng phát âm thanh hoặc video trên iPhone",
+  "description": "Dùng mục Dừng phát trong Đồng hồ và kiểm tra lại âm báo cho lần hẹn giờ tiếp theo.",
+  "category": "Mẹo iPhone",
+  "tags": [
+    "iPhone",
+    "Đồng hồ",
+    "Hẹn giờ"
+  ],
+  "image": "./assets/knowledge/iphone-stop-playing.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về đồng hồ đếm ngược và dừng phát",
+  "sources": [
+    {
+      "title": "Apple · Set timers in Clock on iPhone · không ghi ngày công bố, đối chiếu 15/12/2026",
+      "url": "https://support.apple.com/guide/iphone/set-timers-iph8241d6b2a/27/ios/27"
+    },
+    {
+      "title": "Apple · Ambient Music, mục hẹn giờ dừng phát · không ghi ngày công bố, đối chiếu 15/12/2026",
+      "url": "https://support.apple.com/en-by/guide/shazam/dev3dfeb8345/1.0/web/1.0"
+    }
+  ],
+  "body": "<h2>Chọn thời gian nghe</h2><p>Khi muốn nghe một lúc rồi để máy dừng phát, mở Đồng hồ trên iPhone, chọn Hẹn giờ và đặt khoảng thời gian. Chạm Khi hẹn giờ kết thúc, kéo xuống cuối danh sách âm thanh rồi chọn Dừng phát (Stop Playing). Chạm Đặt, sau đó Bắt đầu. Apple hướng dẫn dùng lựa chọn này cho âm thanh hoặc video, chẳng hạn khi nghe trước lúc ngủ.</p><h2>Kiểm tra lần hẹn giờ tiếp theo</h2><p>Apple lưu ý lựa chọn Dừng phát tiếp tục áp dụng cho các hẹn giờ sau. Nếu lần tới bạn cần tiếng báo, hãy mở lại Khi hẹn giờ kết thúc và chọn một âm thanh phù hợp trước khi bắt đầu. Đồng hồ vẫn đếm ngược khi chuyển sang ứng dụng khác hoặc khi iPhone ngủ.</p><h2>Thử trước với nội dung đang dùng</h2><p>MRSTUDY gợi ý đặt một phút, mở nội dung bạn thường nghe rồi quan sát lúc hết giờ. Sau khi làm quen mới đổi sang thời lượng mong muốn. Bài tập này giúp bạn kiểm tra thao tác trên chính ứng dụng và phiên bản máy đang sử dụng. Khi dùng hẹn giờ cho nấu ăn hoặc nhắc việc, đọc lại lựa chọn âm thanh để tránh bỏ lỡ tiếng báo.</p><p>Hướng dẫn được đối chiếu với Apple ngày 15/12/2026. Hai trang nguồn không ghi ngày công bố. Ví dụ thực hành do MRSTUDY đề xuất, minh họa gốc MRSTUDY.</p>",
+  "type": "knowledge",
+  "date": "2026-12-15",
+  "readTime": 2
+},
+{
+  "id": "ipad-ghim-ghi-chu-thuong-dung",
+  "title": "Ghim ghi chú thường dùng trên iPad để tìm nhanh hơn",
+  "description": "Ghim từ danh sách hoặc ngay trong ghi chú, phù hợp với nội dung cần mở nhiều lần.",
+  "category": "Mẹo iPad",
+  "tags": [
+    "iPad",
+    "Ghi chú",
+    "Sắp xếp"
+  ],
+  "image": "./assets/knowledge/ipad-pin-note.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về ghi chú được ghim trên iPad",
+  "sourceDate": "2026-09-14",
+  "sources": [
+    {
+      "title": "Apple Support · Use Notes on your iPhone, iPad, and iPod touch · 14/09/2026",
+      "url": "https://support.apple.com/en-us/118442"
+    }
+  ],
+  "body": "<h2>Ghim từ danh sách ghi chú</h2><p>Với ghi chú cần mở nhiều lần, Apple hỗ trợ ghim để dễ tìm. Trên iPad, mở Ghi chú và đến danh sách chứa ghi chú cần dùng. Vuốt sang phải trên dòng ghi chú, sau đó chạm nút Ghim. Chọn đúng dòng trước khi vuốt để thao tác vào nội dung bạn muốn giữ dễ truy cập.</p><h2>Ghim ngay khi đang đọc</h2><p>Nếu đang mở ghi chú, chạm nút Thêm có biểu tượng ba chấm rồi chọn Ghim. Apple lưu ý nhiều tính năng Ghi chú cần ghi chú lưu trên thiết bị hoặc sử dụng iCloud. Một số tính năng có thể không hoạt động với nhà cung cấp email khác. Khi thiếu tùy chọn, hãy xem ghi chú đang thuộc tài khoản nào trước khi thay đổi cách lưu.</p><h2>Chọn ít nội dung thực sự cần</h2><p>MRSTUDY gợi ý bắt đầu bằng một ghi chú như danh sách việc đầu ngày hoặc các kích thước thường tra cứu. Đặt tiêu đề dễ nhận biết, ghim rồi quay lại danh sách để thử tìm. Ví dụ này giúp bạn làm quen với tính năng mà không cần sắp xếp lại toàn bộ kho ghi chú. Chỉ ghim những nội dung đang dùng thường xuyên để việc lựa chọn vẫn nhanh và rõ ràng.</p><p>Thao tác dựa trên tài liệu Apple Support công bố ngày 14/09/2026, đối chiếu ngày 15/12/2026. Cách chọn nội dung ghim là đề xuất MRSTUDY. Minh họa gốc MRSTUDY.</p>",
+  "type": "knowledge",
+  "date": "2026-12-15",
+  "readTime": 2
+},
+{
   "id": "ipad-safari-mo-lai-tab-vua-dong",
   "title": "Mở lại tab Safari vừa đóng trên iPad",
   "description": "Chạm giữ nút Tab mới để tìm lại trang vừa đóng, hoặc xem lịch sử của tab đang mở.",
