@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-3-safari-global-privacy-control",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "Safari trên iOS 27.3 gửi yêu cầu không bán dữ liệu",
+  "description": "Global Privacy Control gửi lựa chọn quyền riêng tư đến các trang web khi người dùng bật tính năng.",
+  "date": "2026-12-15",
+  "sourceDate": "2026-12-14",
+  "readTime": 1,
+  "image": "./assets/news/safari-global-privacy-control.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tín hiệu quyền riêng tư từ trình duyệt",
+  "tags": [
+    "iOS 27.3",
+    "Safari",
+    "Quyền riêng tư"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 14/12/2026",
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 14/12/2026 ghi nhận Apple bổ sung Global Privacy Control vào Safari trên iOS 27.3. Khi người dùng bật tùy chọn này, trình duyệt gửi tín hiệu đến các trang họ truy cập, thể hiện yêu cầu không bán hoặc chia sẻ dữ liệu cá nhân. Nhờ đó, người dùng có thể gửi cùng một lựa chọn qua Safari thay vì tìm mục từ chối ở từng trang.</p><p>Apple cho biết cách xử lý tín hiệu do từng website quyết định và nghĩa vụ của doanh nghiệp phụ thuộc quy định tại nơi áp dụng. Vì thế, việc bật tùy chọn chưa cho biết trang cụ thể đã thực hiện yêu cầu. Tính năng này đã có trong bản iOS 27.3 chính thức.</p>"
+},
+{
   "id": "ios-27-3-phat-hanh-chinh-thuc",
   "type": "news",
   "sourceSite": "MacRumors",
