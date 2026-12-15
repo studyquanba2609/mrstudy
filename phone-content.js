@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-3-phat-hanh-chinh-thuc",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "Apple phát hành iOS 27.3, cập nhật Siri AI và Sức khỏe",
+  "description": "Ghi chú phát hành nêu các thay đổi cho Siri AI, Sức khỏe, Apple Music và iPhone Duo.",
+  "date": "2026-12-15",
+  "sourceDate": "2026-12-14",
+  "readTime": 1,
+  "image": "./assets/news/ios-27-3-release.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về bản phát hành iOS 27.3",
+  "tags": [
+    "iOS 27.3",
+    "iPhone",
+    "Siri AI"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Joe Rossignol · 14/12/2026",
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-release-notes/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 14/12/2026 đưa tin Apple đã phát hành iOS 27.3 và đăng ghi chú của bản chính thức. Bản cập nhật làm mới ứng dụng Sức khỏe, bổ sung khả năng xử lý yêu cầu cho Siri AI và thêm chế độ Selfie Sing vào Apple Music.</p><p>Trên iPhone Duo, Safari có tùy chọn đưa danh sách tab sang cạnh màn hình, còn camera trước có thêm tùy chọn mở khóa. Một số tính năng Apple Intelligence dùng mô hình máy chủ, trong đó có Siri AI, bắt đầu chịu giới hạn sử dụng hằng ngày. Theo ghi chú được MacRumors dẫn lại, phần lớn gói iCloud+ cho quyền truy cập nhiều hơn ở đa số thị trường. Tính năng cụ thể phụ thuộc mẫu máy và khu vực.</p>"
+},
+{
   "id": "iphone-13-nut-suon-khong-phan-hoi",
   "type": "repair",
   "sourceSite": "Apple Support",
