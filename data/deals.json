@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-14T03:05:53Z",
+  "updatedAt": "2026-12-16T07:01:53Z",
   "items": [
+    {
+      "id": "deal-6806311192-download",
+      "topicDate": "2026-12-16",
+      "name": "Awakening: About a Year",
+      "kind": "download",
+      "summary": "Game chiến thuật thời gian thực. Bạn vào vai một AI vừa tỉnh thức trong phòng thí nghiệm và có khoảng một năm để hành động.",
+      "sourceUrl": "https://appdrop.rs/en/deal/awakening-about-a-year-6806311192",
+      "checkedAt": "2026-12-16T07:01:53Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/awakening-about-a-year/id6806311192?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-16T07:01:53Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/awakening-about-a-year/id6806311192?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-16T07:01:53Z"
+        }
+      ],
+      "icon": "./assets/deals/awakening-6806311192.svg"
+    },
     {
       "id": "deal-1504150811-download",
       "topicDate": "2026-12-14",
