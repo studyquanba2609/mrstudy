@@ -1052,36 +1052,37 @@ window.MRSTUDY_DATA.articles.unshift(...[
   "body": "<p>Ngày 24/11, MacRumors dẫn thông tin từ Engadget về bản vẽ thiết kế được cho là của iPhone 18e. Bản vẽ mô tả một cụm nhô lên ở mặt lưng, đặt camera, đèn flash và micrô chung một chỗ. Cách bố trí này gợi đến cụm camera trên iPad Pro M5. Trên iPhone 17e, đèn flash và micrô nằm ngoài phần viền tròn của camera.</p><p>Theo mô tả của Engadget, bản vẽ vẫn chỉ thể hiện một camera sau. Kích thước cụm lớn hơn chưa cho biết cảm biến hay ống kính có được nâng cấp hay không. Đây là thông tin từ nguồn chuỗi cung ứng. Apple chưa xác nhận thiết kế, cấu hình hoặc ngày ra mắt iPhone 18e.</p>"
 },
   {
-    "id": "iphone-13-wifi-khong-ket-noi-chan-doan",
-    "type": "repair",
-    "sourceSite": "Apple Support",
-    "category": "Sửa chữa · Kết nối",
-    "title": "iPhone 13 lỗi Wi-Fi: khoanh vùng trước khi sửa phần cứng",
-    "description": "Phân biệt mất Internet, lỗi riêng một mạng và Wi-Fi bị mờ; kiểm tra an toàn trước khi giao máy chẩn đoán.",
-    "date": "2026-11-25",
-    "sourceDate": "2026-10-05",
-    "readTime": 3,
-    "image": "./assets/repair/iphone-13-wifi.svg",
-    "imageAlt": "Minh họa gốc MRSTUDY: iPhone 13 và các bước khoanh vùng lỗi Wi-Fi",
-    "tags": [
-      "iPhone 13",
-      "Wi-Fi",
-      "mất kết nối",
-      "chẩn đoán",
-      "sửa chữa"
-    ],
-    "sources": [
-      {
-        "title": "Apple Support · Không kết nối được Wi-Fi · 05/10/2026",
-        "url": "https://support.apple.com/en-us/111786"
-      },
-      {
-        "title": "Apple · An toàn iPhone · không ghi ngày, truy cập 25/11/2026",
-        "url": "https://support.apple.com/en-asia/guide/iphone/iph301fc905/27/ios/27"
-      }
-    ],
-    "body": "<h2>Nhận diện đúng lỗi</h2><p>Với iPhone 13, MRSTUDY đề nghị ghi riêng ba biểu hiện: không thấy tên mạng, đã kết nối nhưng không vào Internet, hoặc nút Wi-Fi bị mờ. Ghi thêm thời điểm xuất hiện, phiên bản iOS và việc máy từng rơi hay vào nước để kỹ thuật viên có căn cứ tiếp nhận.</p><h2>Nguyên nhân khả dĩ và kiểm tra</h2><p>Theo Apple, cần kiểm tra mạng, bộ định tuyến và phần mềm VPN/bảo mật trước. Bật Wi-Fi trong Cài đặt, tắt chế độ máy bay; nếu nút Wi-Fi bị mờ, khởi động lại máy.</p><p>Thử thiết bị khác trên cùng mạng, rồi thử iPhone ở một mạng khác. Nếu nhiều thiết bị cùng mất Internet, liên hệ nhà mạng. Nếu chỉ lỗi tại một mạng, kiểm tra bộ định tuyến thay vì vội sửa điện thoại.</p><p>Apple hướng dẫn gỡ VPN/phần mềm bảo mật rồi thử lại. Máy công ty, trường học cần hỏi quản trị viên.</p><h2>Đặt lại mạng và lựa chọn xử lý</h2><p>Bước cuối là Cài đặt → Cài đặt chung → Chuyển hoặc đặt lại iPhone → Đặt lại → Đặt lại cài đặt mạng. <strong>Mạng/mật khẩu Wi-Fi, cấu hình di động, VPN, APN bị đặt lại.</strong> Không kết nối được mạng nào thì liên hệ Apple.</p><p>MRSTUDY đề nghị sao lưu trước khi bàn giao máy. Nút Wi-Fi mờ hoặc mất kết nối chưa đủ để kết luận hỏng IC hay chỉ định thay linh kiện. Cần chẩn đoán trực tiếp; bài này không hướng dẫn khò, đóng chip hoặc tháo máy.</p><h2>An toàn và hậu kiểm</h2><p>Apple khuyến cáo ngừng dùng khi nghi máy hoặc pin bị hư hỏng. Sửa chữa cần kỹ thuật viên được đào tạo; tháo máy có thể gây thương tích và làm mất khả năng kháng nước. Linh kiện không phù hợp có thể ảnh hưởng an toàn và hoạt động.</p><p>Sau xử lý, MRSTUDY đề nghị thử lại hai mạng độc lập, mở trang web, khóa/mở màn hình rồi kết nối lại và ghi nhận lỗi tái diễn. Đây là danh sách hậu kiểm đề xuất, không phải kết quả thử nghiệm thực tế. Minh họa do MRSTUDY tự vẽ.</p><a class=\"button button-dark\" href=\"https://support.apple.com/en-us/111786\" target=\"_blank\" rel=\"noopener noreferrer\">Xem hướng dẫn đầy đủ của Apple ↗</a>"
-  },
+  "id": "iphone-13-wifi-khong-ket-noi-chan-doan",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Kết nối",
+  "title": "iPhone 13 lỗi Wi-Fi: khoanh vùng trước khi sửa phần cứng",
+  "description": "Ghi kết quả thử hai mạng, kiểm tra trước khi đặt lại cài đặt mạng và hậu kiểm lỗi chập chờn trên iPhone 13.",
+  "date": "2026-11-25",
+  "sourceDate": "2026-10-05",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-13-wifi.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY: iPhone 13 và các bước khoanh vùng lỗi Wi-Fi",
+  "tags": [
+    "iPhone 13",
+    "Wi-Fi",
+    "mất kết nối",
+    "chẩn đoán",
+    "sửa chữa"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Không kết nối được Wi-Fi · 05/10/2026",
+      "url": "https://support.apple.com/en-us/111786"
+    },
+    {
+      "title": "Apple · An toàn iPhone · không ghi ngày, truy cập 25/11/2026",
+      "url": "https://support.apple.com/en-asia/guide/iphone/iph301fc905/27/ios/27"
+    }
+  ],
+  "body": "<h2>Nhận diện đúng lỗi</h2><p>Với iPhone 13, MRSTUDY đề nghị ghi riêng ba biểu hiện: không thấy tên mạng, đã kết nối nhưng không vào Internet, hoặc nút Wi-Fi bị mờ. Ghi thêm thời điểm xuất hiện, phiên bản iOS và việc máy từng rơi hay vào nước để kỹ thuật viên có căn cứ tiếp nhận.</p><h2>Nguyên nhân khả dĩ và kiểm tra</h2><p>Theo Apple, cần kiểm tra mạng, bộ định tuyến và phần mềm VPN/bảo mật trước. Bật Wi-Fi trong Cài đặt, tắt chế độ máy bay; nếu nút Wi-Fi bị mờ, khởi động lại máy.</p><p>Thử thiết bị khác trên cùng mạng, rồi thử iPhone ở một mạng khác. Nếu nhiều thiết bị cùng mất Internet, liên hệ nhà mạng. Nếu chỉ lỗi tại một mạng, kiểm tra bộ định tuyến thay vì vội sửa điện thoại.</p><p>Apple hướng dẫn gỡ VPN/phần mềm bảo mật rồi thử lại. Máy công ty, trường học cần hỏi quản trị viên.</p><h2>Đặt lại mạng và lựa chọn xử lý</h2><p>Bước cuối là Cài đặt → Cài đặt chung → Chuyển hoặc đặt lại iPhone → Đặt lại → Đặt lại cài đặt mạng. <strong>Mạng/mật khẩu Wi-Fi, cấu hình di động, VPN, APN bị đặt lại.</strong> Không kết nối được mạng nào thì liên hệ Apple.</p><p>MRSTUDY đề nghị sao lưu trước khi bàn giao máy. Nút Wi-Fi mờ hoặc mất kết nối chưa đủ để kết luận hỏng IC hay chỉ định thay linh kiện. Cần chẩn đoán trực tiếp; bài này không hướng dẫn khò, đóng chip hoặc tháo máy.</p><h2>An toàn và hậu kiểm</h2><p>Apple khuyến cáo ngừng dùng khi nghi máy hoặc pin bị hư hỏng. Sửa chữa cần kỹ thuật viên được đào tạo; tháo máy có thể gây thương tích và làm mất khả năng kháng nước. Linh kiện không phù hợp có thể ảnh hưởng an toàn và hoạt động.</p><p>Sau xử lý, MRSTUDY đề nghị thử lại hai mạng độc lập, mở trang web, khóa/mở màn hình rồi kết nối lại và ghi nhận lỗi tái diễn. Đây là danh sách hậu kiểm đề xuất, không phải kết quả thử nghiệm thực tế. Minh họa do MRSTUDY tự vẽ.</p><a class=\"button button-dark\" href=\"https://support.apple.com/en-us/111786\" target=\"_blank\" rel=\"noopener noreferrer\">Xem hướng dẫn đầy đủ của Apple ↗</a><h2>Bổ sung ngày 16/12/2026: ghi kết quả trước khi đặt lại mạng</h2><p>MRSTUDY đề xuất dùng một mạng Wi-Fi khác đang hoạt động để thử iPhone 13, đồng thời dùng một thiết bị khác thử mạng ban đầu. Ghi tên mạng, vị trí thử, thông báo lỗi và kết quả mở trang web. Tránh chỉ ghi “đã có biểu tượng Wi-Fi” vì dấu kết nối chưa mô tả được khả năng truy cập Internet.</p><ul><li>Nếu nhiều thiết bị đều không vào Internet tại mạng ban đầu, ưu tiên kiểm tra đường truyền với nhà cung cấp dịch vụ.</li><li>Nếu iPhone 13 dùng được mạng khác, chuyển kết quả cho người quản lý mạng ban đầu để kiểm tra cấu hình.</li><li>Nếu máy không kết nối được mạng nào, chuyển Apple hoặc cơ sở sửa chữa chẩn đoán thiết bị sau khi hoàn tất các bước phù hợp.</li></ul><p>Đây là cách ghi nhận MRSTUDY đề xuất dựa trên hướng khoanh vùng của Apple. Mỗi kết quả là dữ kiện tiếp nhận, chưa chỉ định thay anten hoặc IC Wi-Fi.</p><h2>Chuẩn bị và thống nhất trước bước đặt lại</h2><p>Apple yêu cầu chỉ đặt lại cài đặt mạng khi các cách khác thất bại. Với máy do công ty hoặc trường học cấu hình, hỏi quản trị viên trước. MRSTUDY đề xuất chuẩn bị mật khẩu Wi-Fi và thông tin cấu hình cần dùng lại, đồng thời thống nhất với khách trước khi thực hiện. Ghi chính xác mục “Đặt lại cài đặt mạng” trên phiếu xử lý để tránh chọn nhầm thao tác.</p><h2>Hậu kiểm lỗi tái diễn</h2><p>Sau xử lý, MRSTUDY đề xuất thử lại các mạng đã ghi, kiểm tra truy cập Internet khi tắt dữ liệu di động, khóa rồi mở màn hình và quan sát kết nối. Ghi nhận thời điểm mất mạng trở lại để bàn giao chẩn đoán tiếp. Nếu có mở máy, yêu cầu cơ sở kiểm tra thêm cảm ứng và Face ID, bảo vệ pin và cáp theo tài liệu đúng iPhone 13. Sao lưu khi máy còn hoạt động an toàn trước khi giao sửa.</p><p>Nguồn Apple về Wi-Fi công bố ngày 05/10/2026, đối chiếu ngày 16/12/2026. Giữ ngày xuất bản ban đầu của bài. Các đề xuất tiếp nhận và hậu kiểm ở phần bổ sung do MRSTUDY biên soạn.</p>",
+  "archived": false
+},
   {
     "id": "iphone-13-treo-logo-che-do-khoi-phuc",
     "type": "repair",
