@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-4-beta-1-safari-tim-anh",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Beta",
+  "title": "iOS 27.4 beta 1 thêm tìm kiếm bằng hình ảnh trong Safari",
+  "description": "Bản thử nghiệm cho nhà phát triển cũng cập nhật một số giọng Siri AI và hình nền iPhone Duo.",
+  "date": "2026-12-16",
+  "sourceDate": "2026-12-15",
+  "readTime": 1,
+  "image": "./assets/news/ios-27-4-beta-image-search.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tìm kiếm bằng hình ảnh",
+  "tags": [
+    "iOS 27.4",
+    "Safari",
+    "Beta"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 15/12/2026",
+      "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 15/12/2026 ghi nhận iOS 27.4 beta 1 dành cho nhà phát triển đã bổ sung tìm kiếm bằng hình ảnh trong Safari. Trình duyệt có thể gửi ảnh hoặc tệp tới công cụ tìm kiếm người dùng chọn. Bản thử nghiệm cũng cho phép chụp ảnh ngay từ giao diện tìm kiếm.</p><p>Một số giọng Siri AI tiếng Anh có thêm tùy chỉnh tốc độ và độ biểu cảm. Hình nền iPhone Duo có thể tự đổi sáng tối theo giao diện hệ thống. MacRumors còn tìm thấy dấu vết tìm kiếm hội thoại cho Apple Music và App Store trong mã, nhưng hai tính năng chưa được phát hành. Các thay đổi quan sát được thuộc bản beta và có thể khác khi bản chính thức ra mắt.</p>"
+},
+{
   "id": "ios-27-3-safari-global-privacy-control",
   "type": "news",
   "sourceSite": "MacRumors",
