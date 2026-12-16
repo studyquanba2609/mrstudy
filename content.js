@@ -8,6 +8,53 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-desktop-stacks-gom-tep",
+  "title": "Gom tệp trên màn hình MacBook bằng Stacks",
+  "description": "Bật Stacks và chọn nhóm theo loại, ngày hoặc thẻ để màn hình nền dễ quan sát hơn.",
+  "category": "Mẹo MacBook",
+  "tags": [
+    "MacBook",
+    "macOS",
+    "Stacks",
+    "Sắp xếp tệp"
+  ],
+  "image": "./assets/knowledge/macbook-desktop-stacks.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về các chồng tệp trên màn hình MacBook",
+  "sources": [
+    {
+      "title": "Apple · Use desktop stacks on Mac · không ghi ngày công bố, đối chiếu 16/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mh35846/mac"
+    }
+  ],
+  "body": "<h2>Bật Stacks trên màn hình nền</h2><p>Khi màn hình MacBook có nhiều tệp, Stacks giúp gom chúng thành các nhóm. Bấm vào vùng màn hình nền, chọn View → Use Stacks. Apple cũng hỗ trợ giữ Control rồi bấm màn hình nền và chọn Use Stacks. Các tệp mới lưu ra màn hình nền sẽ được đưa vào chồng phù hợp.</p><h2>Chọn kiểu nhóm và mở tệp</h2><p>Bấm màn hình nền, vào View → Group Stacks By rồi chọn theo loại tệp, ngày hoặc thẻ Finder. Bấm một chồng để mở rộng, sau đó bấm đúp tệp cần xem. Để thu gọn, bấm biểu tượng mũi tên xuống của chồng. Bạn cũng có thể vuốt hai ngón sang trái hoặc phải trên chồng bằng trackpad để duyệt các tệp trong đó.</p><h2>Thử với cách lưu tài liệu hằng ngày</h2><p>MRSTUDY gợi ý bắt đầu bằng nhóm theo loại nếu bạn thường lưu lẫn ảnh, PDF và bài trình bày trên màn hình nền. Mở thử một chồng, chọn tệp có tên quen thuộc rồi thu gọn để làm quen. Nếu công việc cần tra cứu theo mốc thời gian, thử tiêu chí ngày và quan sát cách nhóm thay đổi. Đây là gợi ý tổ chức của MRSTUDY, bạn chọn cách phù hợp với thói quen tìm tài liệu.</p><p>Thao tác được đối chiếu với tài liệu Apple ngày 16/12/2026. Trang nguồn không ghi ngày công bố. Minh họa gốc MRSTUDY.</p>",
+  "type": "knowledge",
+  "date": "2026-12-16",
+  "readTime": 2
+},
+{
+  "id": "iphone-safari-tim-tu-trong-trang",
+  "title": "Tìm một từ trong trang web Safari trên iPhone",
+  "description": "Dùng công cụ tìm trong trang và chuyển qua từng kết quả khi đọc nội dung dài.",
+  "category": "Mẹo iPhone",
+  "tags": [
+    "iPhone",
+    "Safari",
+    "Tìm trong trang"
+  ],
+  "image": "./assets/knowledge/iphone-safari-find-text.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tìm từ trong một trang web trên iPhone",
+  "sources": [
+    {
+      "title": "Apple · Search for websites in Safari on iPhone · không ghi ngày công bố, đối chiếu 16/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iph6297b394b/ios"
+    }
+  ],
+  "body": "<h2>Mở công cụ tìm trong trang</h2><p>Với một bài đọc dài trong Safari, bạn có thể tìm thẳng từ hoặc cụm từ cần xem. Mở trang trên iPhone, chạm nút Menu trang (Page Menu), rồi chạm nút tìm trong tài liệu (Search Document). Nhập từ hoặc cụm từ vào ô tìm kiếm. Đây là đường thao tác Apple mô tả trong hướng dẫn Safari hiện hành.</p><h2>Đi qua các kết quả</h2><p>Chạm nút Kết quả tiếp theo (Next Result) để chuyển đến lần xuất hiện khác của từ đang tìm. Khi từ lặp lại ở nhiều đoạn, lần lượt xem từng kết quả giúp bạn chọn đúng ngữ cảnh. Apple mô tả tính năng này cho việc tìm một từ hoặc cụm từ trong trang đang xem.</p><h2>Chọn từ khóa dễ nhận biết</h2><p>MRSTUDY gợi ý mở một bài công khai có nội dung quen thuộc rồi thử từ đang xuất hiện trong tiêu đề phụ. Khi đã quen thao tác, dùng một từ đặc trưng của đoạn bạn cần tra cứu. Nếu chưa thấy kết quả mong muốn, kiểm tra lại chữ đã gõ và thử cụm ngắn hơn. Đọc cả câu xung quanh kết quả trước khi lấy thông tin, nhất là khi trang có nhiều model hoặc điều kiện khác nhau.</p><p>Phần thao tác dựa trên tài liệu Apple, đối chiếu ngày 16/12/2026. Nguồn không ghi ngày công bố. Cách chọn từ khóa là đề xuất MRSTUDY, minh họa gốc MRSTUDY.</p>",
+  "type": "knowledge",
+  "date": "2026-12-16",
+  "readTime": 2
+},
+{
   "id": "iphone-hen-gio-dung-phat-am-thanh",
   "title": "Hẹn giờ dừng phát âm thanh hoặc video trên iPhone",
   "description": "Dùng mục Dừng phát trong Đồng hồ và kiểm tra lại âm báo cho lần hẹn giờ tiếp theo.",
