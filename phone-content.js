@@ -1617,34 +1617,39 @@ window.MRSTUDY_DATA.articles.unshift(...[
     ]
   },
   {
-    "id": "iphone-13-loa-ngoai-re-mat-tieng",
-    "type": "repair",
-    "sourceSite": "iFixit",
-    "category": "Hướng dẫn sửa chữa iPhone",
-    "title": "Loa ngoài iPhone 13 bị rè hoặc mất tiếng: kiểm tra trước khi thay",
-    "description": "Dùng nhạc chuông, âm thanh lưu trên máy và cuộc gọi loa ngoài để khoanh vùng lỗi trên iPhone 13.",
-    "date": "2026-11-16",
-    "sourceDate": "2023-05-16",
-    "readTime": 3,
-    "image": "./assets/editorial/iphone-13-loa-ngoai-re-mat-tieng.svg",
-    "imageAlt": "Sơ đồ gốc MRSTUDY minh họa cách thử loa ngoài iPhone 13",
-    "tags": [
-      "iPhone 13",
-      "loa ngoài",
-      "âm thanh"
-    ],
-    "body": "<p>Trên iPhone 13 bản thường, tiếng rè khi mở video, nhạc chuông hoặc bật loa ngoài có thể do ốp che khe loa, bụi bám hoặc hỏng cụm loa dưới. Nếu chỉ rè trong cuộc gọi, chất lượng đường truyền cũng là một nguyên nhân cần loại trừ.</p>\n<h2>Thử khi máy còn nguyên</h2>\n<p>Tháo ốp, ngắt phụ kiện âm thanh và chọn iPhone làm đầu ra. Nếu khe loa bám bụi, quét nhẹ bên ngoài bằng bàn chải lông mềm, sạch và khô. Tránh chọc vật nhọn hoặc nhỏ dung dịch vào khe. Tắt chế độ Im lặng khi thử chuông.</p>\n<p>Trong Cài đặt → Âm thanh &amp; Cảm ứng, kéo thanh Nhạc chuông và cảnh báo để thử. Sau đó phát một video đã lưu trên máy ở mức âm lượng vừa phải rồi gọi thử, chuyển giữa áp tai và loa ngoài. Nếu âm thanh lưu trên máy vẫn rõ mà cuộc gọi bị rè, hãy gọi lại ở nơi sóng tốt. Nếu nhiều nội dung cùng rè khi phát qua loa ngoài, kể cả khi đã tháo ốp, nên mang máy đi kiểm tra.</p>\n<h2>Khi nào nên thay cụm loa?</h2>\n<p>Nhờ kỹ thuật viên kiểm tra khe thoát âm, cụm loa dưới và tiếp xúc điện trước khi quyết định thay. Sao lưu dữ liệu và xác nhận linh kiện dành cho đúng model. Theo iFixit, trước khi mở máy cần hạ pin xuống dưới 25% và tắt nguồn vì pin lithium-ion có thể cháy nếu bị đâm thủng. Nếu nghi pin phồng hoặc máy nóng bất thường, hãy dừng và mang máy đi kiểm tra. Quy trình mở qua màn hình, cần bảo vệ cáp màn và cụm cảm biến trước liên quan đến Face ID, đồng thời chuẩn bị keo viền mới.</p>\n<h2>Kiểm tra khi nhận máy</h2>\n<p>Thử lại đúng đoạn âm thanh từng bị rè, nhạc chuông và cuộc gọi loa ngoài. Kiểm tra thêm loa thoại, cảm ứng và Face ID vì quá trình sửa có thao tác quanh màn hình và cáp cảm biến. Nếu thay loa mà lỗi còn nguyên, cần chẩn đoán tiếp đường âm thanh. Sau khi mở máy, khả năng kháng nước có thể suy giảm, kể cả khi đã thay keo viền.</p>\n<a class=\"button button-dark\" href=\"https://www.ifixit.com/Guide/iPhone+13+Loudspeaker+Replacement/146277\" target=\"_blank\" rel=\"noopener noreferrer\">Xem quy trình đầy đủ trên iFixit ↗</a>",
-    "sources": [
-      {
-        "title": "iFixit · Thay loa ngoài iPhone 13 · cập nhật 16/05/2023",
-        "url": "https://www.ifixit.com/Guide/iPhone+13+Loudspeaker+Replacement/146277"
-      },
-      {
-        "title": "Apple Support · Loa mất tiếng hoặc âm thanh bị méo · 30/03/2026",
-        "url": "https://support.apple.com/vi-vn/118432"
-      }
-    ]
-  },
+  "id": "iphone-13-loa-ngoai-re-mat-tieng",
+  "type": "repair",
+  "sourceSite": "Apple Support / iFixit",
+  "category": "Hướng dẫn sửa chữa iPhone",
+  "title": "Loa ngoài iPhone 13 rè hoặc mất tiếng: phân biệt lỗi loa và cuộc gọi",
+  "description": "Đối chiếu nhạc chuông, video lưu trong máy và cuộc gọi để chọn hướng xử lý, kèm hậu kiểm sau sửa.",
+  "date": "2026-12-17",
+  "sourceDate": "2026-03-16",
+  "readTime": 3,
+  "image": "./assets/editorial/iphone-13-loa-ngoai-re-mat-tieng.svg",
+  "imageAlt": "Sơ đồ gốc MRSTUDY minh họa cách thử loa ngoài iPhone 13",
+  "tags": [
+    "iPhone 13",
+    "loa ngoài",
+    "âm thanh"
+  ],
+  "body": "<p>Bài áp dụng cho iPhone 13 bản thường. Tiếng lạo xạo khi gọi, nhạc chuông nhỏ và video mất tiếng là các biểu hiện cần thử riêng. Vật che khe loa, cài đặt âm thanh hoặc đường truyền có thể gây triệu chứng tương tự lỗi linh kiện. Chỉ nghe một cuộc gọi rè chưa đủ căn cứ thay loa.</p><h2>Kiểm tra an toàn theo Apple</h2><p>Tháo ốp hoặc miếng dán che khe âm thanh. Kiểm tra công tắc Chuông/Im lặng của iPhone 13 và tắt Không làm phiền khi thử chuông. Nếu khe loa bẩn, chỉ quét nhẹ bên ngoài bằng bàn chải nhỏ, mềm, sạch và khô. Không dùng khí nén, chọc sâu hay nhỏ dung dịch vào khe. Khi vệ sinh thân máy, rút cáp và tắt nguồn, tránh để ẩm lọt vào các lỗ mở.</p><p>Apple hướng dẫn kéo thanh Nhạc chuông và cảnh báo trong Cài đặt → Âm thanh &amp; Cảm ứng. Nếu không phát tiếng hoặc biểu tượng loa tại thanh này bị mờ, cần xem xét dịch vụ kiểm tra. Khi chuông vẫn rõ nhưng cuộc gọi lạo xạo, thử gọi lại ở nơi khác để loại trừ chất lượng sóng.</p><h2>Đối chiếu thêm trước khi giao sửa</h2><p>MRSTUDY đề xuất phát một video đã lưu trên máy, ở âm lượng vừa và cùng một đoạn mỗi lần thử. Ngắt phụ kiện âm thanh, chọn đầu ra iPhone, sau đó so sánh cuộc gọi áp tai với loa ngoài. Đây là cách ghi nhận triệu chứng, chưa phải phép đo xác nhận cụm loa hỏng. Nếu chỉ một ứng dụng bị mất tiếng, kiểm tra lại ứng dụng đó trước. Nếu chuông và video đều rè, ghi rõ tình trạng sau rơi, vào nước hoặc sau lần sửa trước để kỹ thuật viên chẩn đoán.</p><h2>Phương án xử lý và giới hạn kỹ thuật</h2><p>Nếu loại bỏ vật che và vệ sinh ngoài chưa khắc phục, cần kiểm tra cụm loa, tiếp xúc và đường âm thanh trước khi chọn linh kiện thay. Hướng dẫn iFixit được dẫn cho đúng iPhone 13 bản thường. Bài này không cung cấp trình tự tháo máy hay suy ra sơ đồ cho bản Pro và Pro Max. Thay loa chỉ phù hợp khi chẩn đoán xác nhận lỗi ở cụm đó, không bảo đảm xử lý mọi nguyên nhân mất tiếng.</p><p>Sao lưu dữ liệu trước khi giao máy và thống nhất loại linh kiện, phạm vi sửa. Nếu pin phồng, màn bị đội hoặc máy nóng bất thường, dừng thử và giao người có chuyên môn xử lý. Khi mở máy, kỹ thuật viên cần bảo vệ pin, cáp màn hình và cụm cảm biến liên quan Face ID. Khả năng kháng nước có thể suy giảm sau can thiệp.</p><h2>Hậu kiểm khi nhận máy</h2><p>Phát lại đoạn video đã ghi nhận lỗi, thử nhạc chuông và cuộc gọi loa ngoài ở mức âm lượng tương đương trước sửa. Kiểm tra thêm loa thoại, mic, cảm ứng và Face ID. Ghi lại nếu tiếng rè chỉ xuất hiện trong cuộc gọi hoặc khi tăng âm lượng. Nếu lỗi còn sau thay linh kiện, cần chẩn đoán tiếp, tránh tiếp tục đổi linh kiện chỉ dựa vào triệu chứng.</p><p>Nội dung nâng cấp ngày 17/12/2026. Các bước Apple và tài liệu iFixit có URL bên dưới. Phần đối chiếu bổ sung và hậu kiểm là đề xuất biên tập của MRSTUDY, không phải kết quả thử nghiệm thực tế của cửa hàng.</p>",
+  "sources": [
+    {
+      "title": "Apple Support · Âm thanh loa bị méo hoặc mất tiếng · công bố 16/03/2026 · đối chiếu 17/12/2026",
+      "url": "https://support.apple.com/en-us/118432"
+    },
+    {
+      "title": "Apple Support · Vệ sinh iPhone · truy cập 17/12/2026",
+      "url": "https://support.apple.com/en-us/108765"
+    },
+    {
+      "title": "iFixit · iPhone 13 Loudspeaker Replacement · truy cập 17/12/2026",
+      "url": "https://www.ifixit.com/Guide/iPhone+13+Loudspeaker+Replacement/146277"
+    }
+  ],
+  "archived": false
+},
   {
     "id": "iphone-14-loa-thoai-nghe-nho-re",
     "type": "repair",
