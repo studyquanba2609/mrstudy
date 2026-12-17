@@ -8,6 +8,54 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-tep-thu-muc-yeu-thich",
+  "title": "Thêm thư mục yêu thích trong Tệp trên iPad",
+  "description": "Tạo lối vào nhanh cho thư mục thường dùng và hiểu vì sao đánh dấu yêu thích không thay cho sao lưu.",
+  "category": "Mẹo iPad",
+  "tags": [
+    "iPad",
+    "Tệp",
+    "Thư mục",
+    "Lưu trữ"
+  ],
+  "image": "./assets/knowledge/ipad-files-favorite.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về thư mục có dấu sao trong ứng dụng Tệp",
+  "sources": [
+    {
+      "title": "Apple · Organize files and folders in Files on iPad · không ghi ngày công bố, đối chiếu 17/12/2026",
+      "url": "https://support.apple.com/en-lamr/guide/ipad/ipadeb120505/ipados"
+    }
+  ],
+  "body": "<p>Nếu thường xuyên mở một thư mục chứa tài liệu học hoặc hồ sơ công việc trên iPad, bạn có thể đánh dấu thư mục đó là mục yêu thích trong ứng dụng Tệp. Cách này giúp tạo lối truy cập quen thuộc cho công việc hằng ngày.</p><h2>Thêm thư mục vào mục yêu thích</h2><p>Mở Tệp, vào vị trí lưu trữ rồi tìm thư mục cần dùng. Chạm và giữ thư mục, chọn Yêu thích (Favorite). Mở thanh bên của Tệp để tìm mục yêu thích và truy cập lại thư mục. Tên lệnh và cách mở thanh bên có thể khác theo ngôn ngữ hoặc phiên bản iPadOS.</p><h2>Chọn đúng thư mục trước khi đánh dấu</h2><p>MRSTUDY đề xuất mở thư mục trước, xem một tệp bên trong để xác nhận đúng nơi làm việc. Hai thư mục cùng tên nhưng nằm ở vị trí lưu khác nhau có thể khiến bạn mở nhầm hồ sơ. Chỉ đánh dấu vài thư mục đang dùng để danh sách dễ quan sát.</p><h2>Hiểu giới hạn của lối truy cập nhanh</h2><p>Đánh dấu yêu thích không phải thao tác sao chép hay một lần sao lưu dữ liệu. Đừng coi việc thư mục xuất hiện trong danh sách này là bằng chứng đã có bản dự phòng. Khi cần làm việc ngoại tuyến hoặc bảo vệ tài liệu quan trọng, hãy kiểm tra riêng khả năng mở tệp và phương án sao lưu của nơi lưu trữ.</p><p>Thao tác Favorite được đối chiếu theo tài liệu Apple ngày 17/12/2026. Cách chọn thư mục và kiểm tra trước khi làm việc là gợi ý biên tập của MRSTUDY, chưa phải kết quả kiểm nghiệm trên từng dịch vụ lưu trữ.</p>",
+  "type": "knowledge",
+  "date": "2026-12-17",
+  "readTime": 3
+},
+{
+  "id": "macbook-finder-mo-thu-muc-tab",
+  "title": "Mở thư mục bằng tab trong Finder trên MacBook",
+  "description": "Chỉnh Finder để mở thư mục ở tab mới khi giữ Command, tiện chuyển giữa các vị trí đang làm việc.",
+  "category": "Mẹo MacBook",
+  "tags": [
+    "MacBook",
+    "Finder",
+    "macOS",
+    "Tab"
+  ],
+  "image": "./assets/knowledge/macbook-finder-tabs.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về các tab thư mục trong một cửa sổ Finder",
+  "sources": [
+    {
+      "title": "Apple · Change how folders open in the Finder on Mac · không ghi ngày công bố, đối chiếu 17/12/2026",
+      "url": "https://support.apple.com/guide/mac-help/mchlp1032/mac"
+    }
+  ],
+  "body": "<p>Khi mở thư mục trong Finder, nội dung thường thay thế vị trí đang xem ở cửa sổ hiện tại. Nếu muốn giữ nhiều vị trí để chuyển qua lại, bạn có thể chọn mở thư mục trong tab mới.</p><h2>Chỉnh tùy chọn trong Finder</h2><p>Bấm Finder để ứng dụng này hoạt động, chọn Finder → Cài đặt (Settings) trên thanh menu rồi mở Cài đặt chung (General). Bật tùy chọn mở thư mục trong tab thay cho cửa sổ mới, có tên tiếng Anh là Open folders in tabs instead of new windows.</p><h2>Mở và kiểm tra một tab</h2><p>Giữ phím Command trong lúc bấm đúp thư mục. Theo Apple, thao tác này mở thư mục thành tab hoặc cửa sổ tùy cài đặt Finder. Khi đã bật tùy chọn trên, hãy quan sát tab mới rồi bấm giữa các tab để đổi vị trí đang xem. Bấm đúp thông thường không có Command vẫn có thể thay nội dung cửa sổ hiện tại.</p><h2>Khi thư mục vẫn mở thành cửa sổ riêng</h2><p>Kiểm tra lại tùy chọn trong Finder và bảo đảm đang giữ Command khi bấm đúp. Apple cũng lưu ý rằng khi thanh công cụ và thanh bên Finder đều bị ẩn, bấm đúp thư mục không giữ Command có thể mở cửa sổ mới.</p><h2>Dùng tab trong công việc</h2><p>MRSTUDY gợi ý mở một tab hồ sơ đang làm và một tab thư mục tham khảo, rồi kiểm tra tên vị trí trước mỗi thao tác. Việc mở tab chỉ giúp điều hướng, chưa thực hiện sao chép hay di chuyển tệp. Cách tổ chức này là gợi ý sử dụng, không phải kết quả đo hiệu năng. Nguồn Apple được đối chiếu ngày 17/12/2026, không ghi ngày công bố.</p>",
+  "type": "knowledge",
+  "date": "2026-12-17",
+  "readTime": 3
+},
+{
   "id": "macbook-desktop-stacks-gom-tep",
   "title": "Gom tệp trên màn hình MacBook bằng Stacks",
   "description": "Bật Stacks và chọn nhóm theo loại, ngày hoặc thẻ để màn hình nền dễ quan sát hơn.",
