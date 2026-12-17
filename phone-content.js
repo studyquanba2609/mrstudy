@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "youtube-iphone-bieu-tuong-tv-co",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "YouTube đưa biểu tượng TV cổ trở lại iPhone cho thuê bao Premium",
+  "description": "YouTube đang triển khai bảy mẫu biểu tượng thay thế, trong đó có mẫu gợi nhớ iPhone đời đầu.",
+  "date": "2026-12-17",
+  "sourceDate": "2026-12-16",
+  "readTime": 1,
+  "image": "./assets/news/youtube-retro-iphone.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về chiếc TV cổ có nút phát",
+  "tags": [
+    "iPhone",
+    "YouTube",
+    "Premium"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Hartley Charlton · 16/12/2026",
+      "url": "https://www.macrumors.com/2026/12/16/classic-youtube-app-icon-returns/"
+    }
+  ],
+  "body": "<p>Người dùng YouTube Premium trên iPhone có thể chọn biểu tượng hình chiếc TV cổ, gợi lại ứng dụng YouTube từng xuất hiện trên iPhone đời đầu năm 2007. Theo MacRumors ngày 16/12/2026, YouTube đã xác nhận đang triển khai tính năng này trên cả iOS và Android. Trong số bảy mẫu thay thế còn có logo YouTube cũ và các phiên bản nút phát với hiệu ứng kim loại hoặc đồ họa điểm ảnh. Để xem các lựa chọn, người dùng mở thẻ Bạn, vào Cài đặt, chọn Chung rồi tìm mục Premium app icon. Khi gói Premium hết hạn, ứng dụng tự chuyển về biểu tượng mặc định.</p>"
+},
+{
   "id": "ios-27-4-beta-1-safari-tim-anh",
   "type": "news",
   "sourceSite": "MacRumors",
