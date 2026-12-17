@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:00:00Z",
+  "updatedAt": "2026-12-17T07:04:13Z",
   "items": [
     {
       "name": "Duo 256G Night VN - Full VAT",
@@ -49,11 +49,11 @@
     {
       "name": "Duo 256G White LL",
       "category": "phone",
-      "price": 56200000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "Duo 256G White LL",
@@ -76,11 +76,11 @@
     {
       "name": "Duo 512G Night VN Full VAT",
       "category": "phone",
-      "price": 69700000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "VN",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "Duo 512G White VN Full VAT",
@@ -94,11 +94,11 @@
     {
       "name": "Duo 512G Night VN",
       "category": "phone",
-      "price": 69700000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "VN",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "Duo 512G White VN",
@@ -130,7 +130,7 @@
     {
       "name": "Duo 512G White VN",
       "category": "phone",
-      "price": 68500000,
+      "price": 68200000,
       "status": "EK => h nay",
       "sim": "E sim",
       "origin": "VN",
@@ -139,7 +139,7 @@
     {
       "name": "Duo 512G White VN",
       "category": "phone",
-      "price": 65200000,
+      "price": 64700000,
       "status": "Actived 14/12",
       "sim": "E sim",
       "origin": "VN",
@@ -166,7 +166,7 @@
     {
       "name": "Duo 512G Night KH",
       "category": "phone",
-      "price": 65200000,
+      "price": 64700000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "HÀN",
@@ -202,7 +202,7 @@
     {
       "name": "iPhone Duo 1TB White VN Full VAT",
       "category": "phone",
-      "price": 82700000,
+      "price": 82200000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "VN",
@@ -211,7 +211,7 @@
     {
       "name": "iPhone Duo 1TB Night VN",
       "category": "phone",
-      "price": 81400000,
+      "price": 81200000,
       "status": "EK => h nay",
       "sim": "E sim",
       "origin": "VN",
@@ -229,7 +229,7 @@
     {
       "name": "iPhone Duo 1TB White XA",
       "category": "phone",
-      "price": 78700000,
+      "price": 77700000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "ÚC",
@@ -265,7 +265,7 @@
     {
       "name": "iPhone Duo 2TB Night VN",
       "category": "phone",
-      "price": 100200000,
+      "price": 99700000,
       "status": "EK H nay",
       "sim": "E sim",
       "origin": "VN",
@@ -274,8 +274,8 @@
     {
       "name": "iPhone Duo 2TB White VN",
       "category": "phone",
-      "price": 97200000,
-      "status": "Actived 16/11",
+      "price": 100200000,
+      "status": "EK H nay",
       "sim": "E sim",
       "origin": "VN",
       "availability": "priced"
@@ -283,7 +283,7 @@
     {
       "name": "iPhone Duo 2TB Night LL",
       "category": "phone",
-      "price": 97700000,
+      "price": 96700000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
@@ -292,7 +292,7 @@
     {
       "name": "iPhone Duo 2TB White LL",
       "category": "phone",
-      "price": 102700000,
+      "price": 100700000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
@@ -382,11 +382,11 @@
     {
       "name": "18 PM - 256G Silver X/A (VN)",
       "category": "phone",
-      "price": 38100000,
+      "price": null,
       "status": "Actived 16/12",
       "sim": "1 sim",
       "origin": "VN",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "18 PM - 256G BLUE X/A (VN)",
@@ -418,11 +418,11 @@
     {
       "name": "18 PM - 256G RED X/A (VN)",
       "category": "phone",
-      "price": 38100000,
+      "price": null,
       "status": "Actived 16/12",
       "sim": "1 sim",
       "origin": "VN",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "18 PM - 256G Black LL (MỸ )",
@@ -456,15 +456,6 @@
       "category": "phone",
       "price": 37900000,
       "status": "Chưa Active",
-      "sim": "E sim",
-      "origin": "USA",
-      "availability": "priced"
-    },
-    {
-      "name": "18 PM - 256G RED LL (MỸ )",
-      "category": "phone",
-      "price": 37100000,
-      "status": "Actived 15/12",
       "sim": "E sim",
       "origin": "USA",
       "availability": "priced"
@@ -706,7 +697,7 @@
     {
       "name": "18 PM - 1TB RED X/A (SG)",
       "category": "phone",
-      "price": 54700000,
+      "price": 54200000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "SING",
@@ -760,11 +751,11 @@
     {
       "name": "18 PM - 1TB Black LL",
       "category": "phone",
-      "price": null,
+      "price": 53500000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "18 PM - 1TB Silver LL",
@@ -778,20 +769,20 @@
     {
       "name": "18 PM - 1TB Blue LL",
       "category": "phone",
-      "price": 53300000,
-      "status": "Chưa Active",
-      "sim": "E sim",
-      "origin": "USA",
-      "availability": "priced"
-    },
-    {
-      "name": "18 PM - 1TB RED LL",
-      "category": "phone",
       "price": null,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
       "availability": "unavailable"
+    },
+    {
+      "name": "18 PM - 1TB RED LL",
+      "category": "phone",
+      "price": 53500000,
+      "status": "Chưa Active",
+      "sim": "E sim",
+      "origin": "USA",
+      "availability": "priced"
     },
     {
       "name": "18 PM - 1TB Blue LL",
@@ -841,7 +832,7 @@
     {
       "name": "18 PM - 2TB Black X/A (VN)",
       "category": "phone",
-      "price": 76700000,
+      "price": 76200000,
       "status": "EK => H nay",
       "sim": "1 sim",
       "origin": "VN",
@@ -850,7 +841,7 @@
     {
       "name": "18 PM - 2TB Silver X/A (VN)",
       "category": "phone",
-      "price": 76700000,
+      "price": 76200000,
       "status": "EK => H nay",
       "sim": "1 sim",
       "origin": "VN",
@@ -868,7 +859,7 @@
     {
       "name": "18 PM - 2TB RED X/A (VN)",
       "category": "phone",
-      "price": 76700000,
+      "price": 76200000,
       "status": "EK => H nay",
       "sim": "1 sim",
       "origin": "VN",
@@ -913,7 +904,7 @@
     {
       "name": "18 PM - 2TB Blue LL",
       "category": "phone",
-      "price": 61100000,
+      "price": 61200000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
@@ -1174,11 +1165,11 @@
     {
       "name": "18 Pro - 512G RED LL",
       "category": "phone",
-      "price": 40500000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "18 Pro - 1TB Black X/A (VN) - Full VAT",
@@ -1381,7 +1372,7 @@
     {
       "name": "17 PM - 256G Silver ZP (VN)",
       "category": "phone",
-      "price": 33000000,
+      "price": 32900000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
@@ -1552,11 +1543,11 @@
     {
       "name": "17 PM - 512G Cam LL",
       "category": "phone",
-      "price": null,
+      "price": 36300000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "USA",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "17 PM - 1TB Silver ZP (VN)",
@@ -1678,11 +1669,11 @@
     {
       "name": "17 Pro - 256G Cam VN",
       "category": "phone",
-      "price": null,
+      "price": 30300000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "V.N",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "17 Pro - 256G Blue VN",
@@ -1883,22 +1874,13 @@
       "availability": "unavailable"
     },
     {
-      "name": "17E - 256G BLACK LL",
+      "name": "17E - 256G WHITE VN",
       "category": "phone",
-      "price": null,
+      "price": 19000000,
       "status": "Chưa Active",
-      "sim": "E sim",
-      "origin": "USA",
-      "availability": "unavailable"
-    },
-    {
-      "name": "17E - 256G WHITE LL",
-      "category": "phone",
-      "price": null,
-      "status": "Chưa Active",
-      "sim": "E sim",
-      "origin": "USA",
-      "availability": "unavailable"
+      "sim": "1 sim",
+      "origin": "V.N",
+      "availability": "priced"
     },
     {
       "name": "17e - 256G PINK LL",
@@ -1984,11 +1966,11 @@
     {
       "name": "17 - 256G Black ZP (VN)",
       "category": "phone",
-      "price": null,
+      "price": 25500000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "V.N",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "17 - 256G WHITE ZP (VN)",

@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-16T07:01:53Z",
+  "updatedAt": "2026-12-17T07:04:13Z",
   "items": [
+    {
+      "id": "deal-6760106574-download",
+      "topicDate": "2026-12-17",
+      "name": "Anniversary · Countdown",
+      "kind": "download",
+      "summary": "Đếm ngược đến sinh nhật, ngày kỷ niệm và các dịp lễ sắp tới.",
+      "sourceUrl": "https://appdrop.rs/en/deal/anniversary-countdown-6760106574",
+      "checkedAt": "2026-12-17T07:04:13Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/anniversary-countdown/id6760106574?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-17T07:04:13Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/anniversary-countdown/id6760106574?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-17T07:04:13Z"
+        }
+      ],
+      "icon": "./assets/deals/anniversary-6760106574.svg"
+    },
     {
       "id": "deal-6806311192-download",
       "topicDate": "2026-12-16",
