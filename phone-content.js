@@ -1,6 +1,30 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-4-public-beta-1",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Beta",
+  "title": "Apple mở bản beta công khai đầu tiên của iOS 27.4",
+  "description": "Người dùng iPhone tham gia chương trình beta có thể thử tính năng tìm kiếm ảnh trong Safari.",
+  "date": "2026-12-18",
+  "sourceDate": "2026-12-17",
+  "readTime": 1,
+  "image": "./assets/news/274public.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iOS 27.4 beta công khai",
+  "tags": [
+    "iOS 27.4",
+    "Beta"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 17/12/2026",
+      "url": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/"
+    }
+  ],
+  "body": "<p>Theo MacRumors ngày 17/12/2026, Apple đã mở bản thử nghiệm công khai đầu tiên của iOS 27.4 cho người dùng iPhone, hai ngày sau khi phát hành bản dành cho nhà phát triển. Người tham gia chương trình thử nghiệm của Apple có thể tìm bản cập nhật trong mục Cập nhật phần mềm của ứng dụng Cài đặt.</p><p>Trên Safari, người dùng có thể chọn ảnh hoặc tệp ngay tại giao diện tìm kiếm rồi gửi đến Google hoặc công cụ tìm kiếm đã chọn. Với Siri, Apple bổ sung tùy chọn chỉnh tốc độ và mức độ biểu cảm cho các giọng tiếng Anh Ireland, Nam Phi và Australia. Đây vẫn là bản beta, các tính năng có thể thay đổi trước khi phát hành chính thức.</p>"
+},
+{
   "id": "iphone-18e-man-hinh-63",
   "type": "news",
   "sourceSite": "MacRumors",
