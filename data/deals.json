@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-17T07:04:13Z",
+  "updatedAt": "2026-12-18T03:06:51Z",
   "items": [
+    {
+      "id": "deal-6832136677-download",
+      "topicDate": "2026-12-18",
+      "name": "Remind & Record",
+      "kind": "download",
+      "summary": "Nhắc việc định kỳ và ghi lại lần hoàn thành để bạn dễ kiểm tra mình đã làm việc đó chưa. Miễn phí tải tại Mỹ.",
+      "sourceUrl": "https://appdrop.rs/en/deal/remind-record-6832136677",
+      "checkedAt": "2026-12-18T03:06:51Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/remind-record/id6832136677?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-18T03:06:51Z"
+        }
+      ],
+      "icon": "./assets/deals/remind6832136677.svg"
+    },
     {
       "id": "deal-6760106574-download",
       "topicDate": "2026-12-17",

@@ -1,6 +1,30 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-18e-man-hinh-63",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Mô hình iPhone 18e hé lộ màn hình 6,3 inch và Dynamic Island",
+  "description": "Ảnh rò rỉ còn cho thấy nút Điều khiển camera ở cạnh máy.",
+  "date": "2026-12-18",
+  "sourceDate": "2026-12-17",
+  "readTime": 1,
+  "image": "./assets/news/18e-63.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tin đồn màn hình iPhone 18e",
+  "tags": [
+    "iPhone 18e",
+    "Dynamic Island"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Juli Clover · 17/12/2026",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/"
+    }
+  ],
+  "body": "<p>Ảnh mô hình do Vadim Yuryev của kênh Max Tech chia sẻ cho thấy iPhone 18e có thể chuyển từ màn hình 6,1 inch của iPhone 17e sang kích thước 6,3 inch. Theo MacRumors ngày 17/12/2026, phần khuyết trên màn hình cũng có thể nhường chỗ cho Dynamic Island. Cạnh máy còn xuất hiện nút Điều khiển camera, chi tiết vắng mặt trên iPhone 17e.</p><p>Điểm chưa rõ là liệu iPhone 18e và iPhone 18 có dùng chung tấm nền như Yuryev dự đoán hay không. Hai máy có cùng kích thước màn hình vẫn có thể khác nhau về tần số quét. Ảnh mô hình không cho biết màn hình có hỗ trợ ProMotion hay không. Apple chưa xác nhận các thông tin này.</p>"
+},
+{
   "id": "youtube-iphone-bieu-tuong-tv-co",
   "type": "news",
   "sourceSite": "MacRumors",
