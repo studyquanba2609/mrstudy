@@ -8,6 +8,56 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-den-man-hinh-nhay-thong-bao",
+  "title": "Bật đèn hoặc màn hình nháy khi iPhone có thông báo",
+  "description": "Chọn tín hiệu nhìn thấy được cho cuộc gọi và thông báo, rồi kiểm tra khi máy khóa và ở chế độ im lặng.",
+  "category": "Mẹo iPhone",
+  "tags": [
+    "iPhone",
+    "Trợ năng",
+    "Thông báo"
+  ],
+  "image": "./assets/knowledge/iphone-flash-alerts.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về ánh sáng báo thông báo trên iPhone",
+  "sources": [
+    {
+      "title": "Apple · Flash the iPhone screen or indicator light for notifications · hướng dẫn iOS 27, không ghi ngày công bố · đối chiếu 18/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iph79ced06b1/27/ios/27"
+    }
+  ],
+  "body": "<p>Khi dễ bỏ lỡ tiếng chuông ở môi trường ồn, bạn có thể bổ sung tín hiệu nháy nhìn thấy được. Hướng dẫn iOS 27 của Apple cho phép chọn đèn LED phía sau, màn hình hoặc cả hai khi iPhone nhận thông báo.</p><h2>Tìm mục Nháy sáng để cảnh báo</h2><p>Vào Cài đặt → Trợ năng → Âm thanh &amp; Hình ảnh → Nháy sáng để cảnh báo (Flash for Alerts), rồi bật tính năng. Chọn LED Flash, Screen hoặc Both tùy nhu cầu. Đèn LED nằm phía sau, gần camera. Tên dịch và các lựa chọn có thể khác trên phiên bản iOS cũ hơn.</p><h2>Kiểm tra hai tùy chọn bổ sung</h2><p>Apple cho phép bật hoặc tắt Flash While Unlocked để đèn vẫn nháy lúc mở khóa, và Flash in Silent Mode để đèn nháy khi máy ở chế độ im lặng. Đọc từng lựa chọn đang hiện trên máy trước khi đổi. Hướng dẫn này dựa trên iOS 27, không mặc định mọi phiên bản đều có lựa chọn nháy màn hình.</p><h2>Thử ở cách đặt máy thường dùng</h2><p>MRSTUDY gợi ý nhờ người quen gửi một thông báo thử, quan sát lúc máy khóa rồi mở khóa. Đặt máy như khi làm việc thực tế để xem tín hiệu có nằm trong tầm nhìn hay bị mặt bàn che. Chọn chế độ ánh sáng phù hợp với mình và người cùng phòng.</p><p>Đường dẫn cài đặt được đối chiếu Apple ngày 18/12/2026. Cách thử theo vị trí đặt máy là gợi ý biên tập, chưa phải kết quả kiểm nghiệm tại cửa hàng.</p>",
+  "type": "knowledge",
+  "date": "2026-12-18",
+  "readTime": 3
+},
+{
+  "id": "ipad-ghi-chu-checklist-viec-can-lam",
+  "title": "Tạo checklist việc cần làm trong Ghi chú trên iPad",
+  "description": "Thêm mục có vòng tròn đánh dấu, sắp xếp công việc và kiểm tra tài khoản khi thiếu tùy chọn.",
+  "category": "Mẹo iPad",
+  "tags": [
+    "iPad",
+    "Ghi chú",
+    "Checklist"
+  ],
+  "image": "./assets/knowledge/ipad-notes-checklist.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về các mục công việc được đánh dấu trên iPad",
+  "sources": [
+    {
+      "title": "Apple · Create a checklist with Notes · công bố 11/02/2025 · đối chiếu 18/12/2026",
+      "url": "https://support.apple.com/en-us/102296"
+    },
+    {
+      "title": "Apple · Create and format notes on iPad · không ghi ngày công bố · đối chiếu 18/12/2026",
+      "url": "https://support.apple.com/guide/ipad/create-and-format-notes-ipad99e3f0bb/27/ipados/27"
+    }
+  ],
+  "body": "<p>Checklist trong Ghi chú phù hợp cho danh sách đồ cần mang, việc chuẩn bị trước một buổi học hoặc các mục cần rà lại trong ngày. Mỗi dòng có vòng tròn để đánh dấu hoàn tất, giúp bạn theo dõi phần còn lại ngay trong ghi chú.</p><h2>Tạo danh sách đầu tiên</h2><p>Mở Ghi chú và tạo ghi chú mới. Gõ tiêu đề, nhấn Return xuống dòng rồi chạm nút Checklist trên thanh công cụ. Nhập việc đầu tiên. Mỗi lần nhấn Return, ứng dụng thêm một mục tiếp theo. Chạm vòng tròn rỗng cạnh dòng để đánh dấu đã xong. Với ghi chú có sẵn, đặt con trỏ ở nơi muốn thêm danh sách rồi chọn Checklist.</p><h2>Sắp xếp lại khi cần</h2><p>Theo Apple, có thể kéo thả các mục để đổi thứ tự, vuốt phải để thụt dòng và vuốt trái để đưa trở lại. Trong Cài đặt → Ứng dụng → Ghi chú, mục Sort Checked Items cho phép chọn sắp xếp mục đã đánh dấu theo cách thủ công hoặc tự động. Tên menu tùy ngôn ngữ và phiên bản iPadOS.</p><h2>Nếu thiếu nút hoặc tính năng</h2><p>Kiểm tra ghi chú đang được lưu trong tài khoản nào. Apple lưu ý nhiều tính năng không hoạt động với nhà cung cấp email khác. Ghi chú lưu trên thiết bị hoặc trong iCloud hỗ trợ các tính năng mới khi thiết bị dùng phần mềm phù hợp.</p><h2>Viết từng việc có thể đánh dấu rõ ràng</h2><p>MRSTUDY gợi ý dùng các dòng cụ thể như “kiểm tra cáp”, “mang tài liệu” hoặc “xác nhận giờ hẹn”. Một dòng quá chung sẽ khó biết lúc nào nên đánh dấu hoàn tất. Đây là gợi ý tổ chức công việc, không phải kết quả kiểm nghiệm tại cửa hàng. Các thao tác được đối chiếu tài liệu Apple ngày 18/12/2026.</p>",
+  "type": "knowledge",
+  "date": "2026-12-18",
+  "readTime": 3
+},
+{
   "id": "ipad-tep-thu-muc-yeu-thich",
   "title": "Thêm thư mục yêu thích trong Tệp trên iPad",
   "description": "Tạo lối vào nhanh cho thư mục thường dùng và hiểu vì sao đánh dấu yêu thích không thay cho sao lưu.",
