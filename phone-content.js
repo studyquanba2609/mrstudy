@@ -1809,42 +1809,39 @@ window.MRSTUDY_DATA.articles.unshift(...[
     ]
   },
   {
-    "id": "iphone-13-camera-sau-mo-den",
-    "type": "repair",
-    "sourceSite": "iFixit",
-    "category": "Hướng dẫn sửa chữa iPhone",
-    "title": "Camera sau iPhone 13 bị mờ hoặc đen: khi nào cần thay cụm?",
-    "description": "Cách thử riêng camera 0,5× và 1×, nhận biết lỗi còn lặp lại và hậu kiểm sau khi thay cụm.",
-    "date": "2026-11-13",
-    "sourceDate": "2024-09-30",
-    "readTime": 4,
-    "image": "./assets/editorial/iphone-13-camera-sau-mo-den.svg",
-    "imageAlt": "Minh họa gốc MRSTUDY về hai camera sau iPhone 13",
-    "tags": [
-      "iPhone 13",
-      "camera sau",
-      "sửa chữa"
-    ],
-    "body": "<p>Nếu camera sau iPhone 13 cho ảnh mờ, rung hoặc màn hình xem trước bị đen, hãy ghi lại lỗi xuất hiện ở chế độ nào. Bài này áp dụng cho iPhone 13 bản thường, có hai góc chụp sau 0,5× và 1×.</p>\n<h2>Khoanh vùng khi máy còn nguyên</h2>\n<p>Tháo ốp, kính bảo vệ camera hoặc phụ kiện từ tính, rồi lau nhẹ kính camera bằng khăn vi sợi. Mở ứng dụng Camera ở nơi đủ sáng, thử 0,5× và 1× trên cùng một cảnh, chụp ảnh và quay video ngắn. Thử camera trước để biết lỗi có xảy ra ở cả hai phía. Nếu lỗi chỉ xuất hiện trong một ứng dụng khác, hãy thử lại bằng Camera sau khi khởi động máy.</p>\n<p>Vết bẩn hoặc kính ngoài bị xước có thể làm ảnh mờ. Nếu lỗi lặp lại ở cùng một góc chụp sau khi đã bỏ phụ kiện, kỹ thuật viên có thể tập trung kiểm tra kính ngoài, cụm camera và đầu nối tương ứng. Một màn hình đen hoặc ảnh rung đơn lẻ chưa đủ để kết luận hỏng cụm camera.</p>\n<h2>Chuẩn bị khi cần thay cụm</h2>\n<p>Sao lưu dữ liệu trước khi giao máy. Với pin bình thường, iFixit hướng dẫn hạ pin xuống dưới 25% rồi tắt nguồn trước khi tháo. Nếu máy phồng, nóng bất thường hoặc nghi pin hư sau va đập, hãy ngừng sử dụng và sạc, rồi chuyển cho kỹ thuật viên có thiết bị phù hợp. Quy trình cần mở màn hình, ngắt pin và bảo vệ các cáp màn hình, cảm biến trước. Tránh kéo cáp hoặc làm hư cụm TrueDepth vì có thể ảnh hưởng Face ID.</p>\n<p><a class=\"button button-dark\" href=\"https://www.ifixit.com/Guide/iPhone+13+Rear-Facing+Camera+Replacement/146278\" target=\"_blank\" rel=\"noopener noreferrer\">Xem quy trình thay camera sau iPhone 13 đầy đủ trên iFixit ↗</a></p>\n<h2>Hậu kiểm trước khi nhận máy</h2>\n<p>Chụp và quay lại ở 0,5× và 1×, kiểm tra khả năng lấy nét ở 1× với vật gần và xa, rồi thử camera trước và Face ID. Nếu máy yêu cầu hoàn tất sửa chữa cho cụm tương thích, dùng Trợ lý sửa chữa theo hướng dẫn Apple. Kiểm tra khe viền màn hình bằng mắt. Keo viền mới không bảo đảm khôi phục khả năng kháng nước ban đầu. Nếu vẫn còn lỗi, cần kiểm tra tiếp đầu nối hoặc phần cứng liên quan.</p>",
-    "sources": [
-      {
-        "title": "iFixit · Thay camera sau iPhone 13 · cập nhật 30/09/2024",
-        "url": "https://www.ifixit.com/Guide/iPhone+13+Rear-Facing+Camera+Replacement/146278"
-      },
-      {
-        "title": "Apple Support · Sổ tay sửa chữa iPhone 13 · 12/01/2026",
-        "url": "https://support.apple.com/en-ph/100402"
-      },
-      {
-        "title": "Apple Support · Kiểm tra camera và đèn flash · đối chiếu 13/11/2026",
-        "url": "https://support.apple.com/vi-vn/102514"
-      },
-      {
-        "title": "Apple Support · Trợ lý sửa chữa · 22/10/2026",
-        "url": "https://support.apple.com/en-vn/120579"
-      }
-    ]
-  },
+  "id": "iphone-13-camera-sau-mo-den",
+  "type": "repair",
+  "sourceSite": "Apple Support / iFixit",
+  "category": "Hướng dẫn sửa chữa iPhone",
+  "title": "Camera sau iPhone 13 mờ hoặc đen — kiểm tra trước khi thay cụm",
+  "description": "Ghi nhận riêng lỗi từng góc chụp, loại trừ phụ kiện che camera và thống nhất hậu kiểm sau sửa.",
+  "date": "2026-12-18",
+  "sourceDate": "2026-10-22",
+  "readTime": 4,
+  "image": "./assets/editorial/iphone-13-camera-sau-mo-den.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về hai camera sau iPhone 13",
+  "tags": [
+    "iPhone 13",
+    "camera sau",
+    "sửa chữa"
+  ],
+  "body": "<p>Bài áp dụng cho iPhone 13 bản thường. Ảnh mờ, khung xem trước tối đen hoặc hình rung cần được ghi nhận theo từng chế độ. Nguyên nhân khả dĩ gồm vật che camera, kính ngoài bẩn, phụ kiện ảnh hưởng khả năng ổn định hình, lỗi ứng dụng hoặc phần cứng. Một lần ảnh mờ chưa đủ xác định linh kiện cần thay.</p><h2>Kiểm tra bên ngoài theo Apple</h2><p>Tháo ốp, phim hoặc phụ kiện có thể che camera và đèn flash. Lau kính camera bằng khăn vi sợi, khởi động lại máy rồi thử lại. Apple khuyến nghị cập nhật iOS và so sánh camera trước với camera sau. Trước cập nhật, nên chuẩn bị bản sao lưu dữ liệu.</p><p>Nếu đang gắn phụ kiện có nam châm gần camera, tháo ra để đối chiếu. Tài liệu lưu trữ của Apple giải thích từ trường mạnh có thể ảnh hưởng cảm biến vị trí của hệ thống chống rung quang học và lấy nét vòng kín. Việc ảnh rõ hơn sau khi bỏ phụ kiện giúp khoanh vùng điều kiện phát sinh, chưa chứng minh camera đã hỏng vĩnh viễn.</p><h2>Ghi nhận lỗi từng góc chụp</h2><p>MRSTUDY đề xuất dùng ứng dụng Camera có sẵn, chọn cùng một cảnh đủ sáng và thử riêng 0,5× cùng 1×. Lưu một ảnh và video ngắn ở mỗi góc. Ghi rõ ảnh đã lưu có lỗi hay chỉ khung xem trước bị đen. Sau đó thử camera trước. Không dùng một ứng dụng bên thứ ba làm căn cứ duy nhất để kết luận hỏng cụm.</p><p>Ở 1×, thử lấy nét vào vật ở khoảng cách sử dụng bình thường rồi đổi sang cảnh xa hơn. Tránh đặt vật sát kính khi so sánh. Ghi lại tình trạng trước và sau tháo phụ kiện, cùng lịch sử rơi, vào nước hoặc lần sửa gần nhất. Đây là gợi ý tiếp nhận của MRSTUDY, không phải phép đo xác nhận lỗi linh kiện.</p><h2>Khi cần chuyển sang sửa chữa</h2><p>Nếu lỗi lặp lại sau các bước bên ngoài, kỹ thuật viên cần kiểm tra kính bảo vệ, cụm camera, đầu nối và phần cứng liên quan theo tài liệu đúng model. Chỉ quyết định thay cụm khi có căn cứ chẩn đoán. Hướng dẫn iFixit bên dưới dành cho iPhone 13 bản thường, không dùng thay cho quy trình của bản Pro hoặc Pro Max.</p><p>Sao lưu dữ liệu và thống nhất phạm vi can thiệp trước khi giao máy. Khi cần mở máy, phải bảo đảm an toàn pin và bảo vệ cáp màn hình, cảm biến trước liên quan Face ID. Nếu pin phồng, màn đội hoặc máy nóng bất thường sau va đập, dừng sử dụng và sạc để kiểm tra an toàn. Bài không cung cấp thao tác tháo lắp, thông số vít hay phép đo bo mạch.</p><h2>Hậu kiểm trước khi nhận máy</h2><p>MRSTUDY đề xuất dùng lại cảnh và chế độ đã ghi nhận lỗi. Kiểm tra ảnh, video ở 0,5× và 1×, lấy nét ở 1×, camera trước, đèn flash và Face ID. Xem cả tệp đã lưu, không chỉ khung xem trước. Nếu lỗi còn nguyên sau sửa, cần chẩn đoán tiếp trước khi đổi thêm linh kiện. Sau mở máy, không mặc định khả năng kháng nước đã trở về như ban đầu.</p><p>Bài được nâng cấp ngày 18/12/2026. Các bước cơ bản được đối chiếu Apple, tài liệu thay cụm được dẫn từ iFixit. Phần ghi nhận và hậu kiểm là đề xuất biên tập, chưa phải kết quả kiểm nghiệm tại cửa hàng. Ảnh là minh họa gốc MRSTUDY.</p>",
+  "sources": [
+    {
+      "title": "Apple Support · Camera hoặc flash không hoạt động · công bố 22/10/2026 · đối chiếu 18/12/2026",
+      "url": "https://support.apple.com/en-us/102514"
+    },
+    {
+      "title": "Apple Support · Phụ kiện từ tính và camera · tài liệu lưu trữ, công bố 11/11/2025 · truy cập 18/12/2026",
+      "url": "https://support.apple.com/en-us/102434"
+    },
+    {
+      "title": "iFixit · iPhone 13 Rear-Facing Camera Replacement · truy cập 18/12/2026",
+      "url": "https://www.ifixit.com/Guide/iPhone+13+Rear-Facing+Camera+Replacement/146278"
+    }
+  ],
+  "archived": false
+},
   {
     "id": "apple-invites-them-binh-chon-emoji",
     "type": "news",
