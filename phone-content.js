@@ -1,6 +1,35 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-13-micro-thu-am-nho-mat-tieng",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Hướng dẫn sửa chữa iPhone",
+  "title": "iPhone 13 micro nhỏ hoặc mất tiếng: kiểm tra trước khi thay linh kiện",
+  "description": "So sánh Ghi âm, video hai camera và ứng dụng để ghi nhận lỗi thu âm, kèm hướng xử lý và hậu kiểm.",
+  "date": "2026-12-19",
+  "sourceDate": "2026-03-27",
+  "readTime": 4,
+  "image": "./assets/editorial/iphone-13-micro.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về đối chiếu các bản thu âm trên iPhone 13",
+  "tags": [
+    "iPhone 13",
+    "micro",
+    "thu âm"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Micro iPhone không hoạt động · công bố 27/03/2026 · đối chiếu 19/12/2026",
+      "url": "https://support.apple.com/en-us/101600"
+    },
+    {
+      "title": "Apple Support · Vệ sinh iPhone · công bố 28/10/2026 · đối chiếu 19/12/2026",
+      "url": "https://support.apple.com/en-us/108765"
+    }
+  ],
+  "body": "<p>Bài áp dụng cho iPhone 13 bản thường khi người bên kia nghe giọng nhỏ, ngắt quãng, mất tiếng hoặc video ghi âm thanh không rõ. Mục tiêu là ghi nhận điều kiện phát sinh trước khi chọn phương án sửa. Một đoạn gọi mất tiếng chưa đủ kết luận hỏng micro hay cáp sạc.</p>\n<h2>Triệu chứng và nguyên nhân khả dĩ</h2><p>MRSTUDY đề xuất ghi riêng ba tình huống: cuộc gọi, tệp ghi âm lưu trong máy và video. Nếu chỉ một ứng dụng gặp lỗi, cần xem quyền truy cập hoặc lỗi ứng dụng. Nếu nhiều tệp thu tại máy đều kém rõ, cần kiểm tra vật che lỗ thu, bụi bẩn và phần cứng. Lịch sử rơi, vào nước hoặc sửa trước đó giúp kỹ thuật viên chọn hướng kiểm tra, chưa xác nhận được linh kiện lỗi.</p>\n<h2>Kiểm tra cơ bản theo Apple</h2><p>Tháo ốp hoặc miếng dán có thể che các lỗ thu âm, kiểm tra bụi bẩn bên ngoài. Mở Ghi âm, nói về phía đáy máy rồi phát lại. Tiếp theo quay một video khi nói về phía trên máy, đổi camera và quay thêm một đoạn để so sánh âm thanh.</p><p>Nếu chỉ một ứng dụng bị mất tiếng, vào Cài đặt → Quyền riêng tư &amp; Bảo mật → Micro và kiểm tra quyền của ứng dụng đó. Apple khuyến nghị liên hệ nhà phát triển khi ứng dụng đã có quyền hoặc không xuất hiện trong danh sách. Nếu âm thanh vẫn không rõ qua cuộc gọi, bản thu hoặc ứng dụng, máy có thể cần dịch vụ sửa chữa.</p>\n<h2>Vệ sinh an toàn và ghi nhận tại quầy</h2><p>Hướng dẫn vệ sinh Apple yêu cầu ngắt cáp, tắt máy và tránh để chất lỏng vào khe hở. Không dùng khí nén. MRSTUDY khuyến nghị không chọc kim, đổ dung dịch vào lỗ micro hay cố cạy lưới. Nếu bụi bám sâu, giao kỹ thuật viên xử lý phù hợp.</p><p>Để so sánh, MRSTUDY đề xuất thu cùng một câu trong phòng yên tĩnh, giữ khoảng cách nói tương tự và ghi rõ camera đang dùng. Tạm ngắt tai nghe Bluetooth để tránh nhầm nguồn thu. Nghe tệp bằng thiết bị phát âm thanh đã hoạt động tốt giúp giảm nhầm lẫn giữa lỗi thu và lỗi loa của máy. Đây là cách ghi nhận biên tập, chưa phải phép đo hiệu chuẩn hoặc kết quả kiểm nghiệm tại cửa hàng.</p>\n<h2>Phương án xử lý và giới hạn kỹ thuật</h2><p>Với lỗi khu trú ở một ứng dụng, ưu tiên xử lý quyền và phần mềm theo kết quả thử. Khi lỗi tái diễn ở nhiều bản thu sau kiểm tra bên ngoài, kỹ thuật viên cần kiểm tra cụm thu âm, đầu nối và mạch liên quan theo tài liệu đúng iPhone 13. Không suy ra rằng mọi lỗi micro đều cần thay cáp sạc. Các chế độ thu có thể dùng cách xử lý âm thanh khác nhau, nên bài thử không xác định duy nhất một micro hỏng.</p><p>Sao lưu dữ liệu và thống nhất phạm vi can thiệp trước sửa. Nếu máy nóng bất thường, pin phồng hoặc màn bị đội, dừng sạc và chuyển sang kiểm tra an toàn pin. Khi mở máy cần bảo vệ màn hình, cáp và cụm cảm biến liên quan Face ID. Bài không cung cấp sơ đồ chân, điện áp, thông số vít hoặc bước tháo lắp chưa xác thực.</p>\n<h2>Hậu kiểm sau sửa</h2><p>MRSTUDY đề xuất dùng lại các bản thu và điều kiện đã ghi nhận để đối chiếu, sau đó thử cuộc gọi thường, loa ngoài và ứng dụng từng bị lỗi. Kiểm tra thêm sạc, kết nối dữ liệu nếu đã can thiệp cụm cổng, cùng Face ID khi máy đã mở. Ghi rõ loại linh kiện đã thay và tình trạng còn tồn tại. Sau mở máy, không mặc định khả năng kháng nước đã được phục hồi như ban đầu.</p><p>Biên tập ngày 19/12/2026. Các bước Apple được dẫn ở nguồn bên dưới, phần tiếp nhận và hậu kiểm là đề xuất MRSTUDY. Hình là minh họa gốc, không mô tả vị trí linh kiện bên trong.</p>"
+},
+{
   "id": "ios-27-4-public-beta-1",
   "type": "news",
   "sourceSite": "MacRumors",
