@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-18T07:05:06Z",
+  "updatedAt": "2026-12-19T07:05:50Z",
   "items": [
+    {
+      "id": "deal-6737590049-download",
+      "topicDate": "2026-12-19",
+      "name": "PushSB",
+      "kind": "download",
+      "summary": "Vuốt để điều khiển ván trượt, lật ván và trượt trên thanh chắn.",
+      "sourceUrl": "https://appdrop.rs/en/deal/pushsb-6737590049",
+      "checkedAt": "2026-12-19T07:05:50Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/pushsb/id6737590049?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-19T07:05:50Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/pushsb/id6737590049?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-19T07:05:50Z"
+        }
+      ],
+      "icon": "./assets/deals/6737590049.svg"
+    },
+    {
+      "id": "deal-6566180433-download",
+      "topicDate": "2026-12-19",
+      "name": "Dotted Lines - Snake",
+      "kind": "download",
+      "summary": "Đổi hướng đường chạy để hoàn thành từng màn. Có màn bạn phải điều khiển hai đường cùng lúc.",
+      "sourceUrl": "https://appdrop.rs/en/deal/dotted-lines-snake-6566180433",
+      "checkedAt": "2026-12-19T07:05:50Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/dotted-lines-snake/id6566180433?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-19T07:05:50Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/dotted-lines-snake/id6566180433?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-19T07:05:50Z"
+        }
+      ],
+      "icon": "./assets/deals/6566180433.svg"
+    },
     {
       "id": "deal-6473710589-download",
       "topicDate": "2026-12-18",
