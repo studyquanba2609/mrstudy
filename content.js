@@ -8,6 +8,52 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-finder-thanh-trang-thai",
+  "title": "Hiện thanh trạng thái Finder trên MacBook để xem số mục và dung lượng trống",
+  "description": "Bật Show Status Bar để xem nhanh thông tin của ổ hoặc thư mục đang mở.",
+  "category": "Mẹo MacBook",
+  "tags": [
+    "MacBook",
+    "Finder",
+    "Dung lượng"
+  ],
+  "image": "./assets/knowledge/finder-status.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về thanh trạng thái Finder",
+  "sources": [
+    {
+      "title": "Apple · Get file, folder, and disk information on Mac · không ghi ngày công bố · đối chiếu 19/12/2026",
+      "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+    }
+  ],
+  "body": "<p>Khi đang sắp xếp tài liệu trên MacBook, bạn có thể xem số mục và dung lượng trống ngay trong cửa sổ Finder. Thanh trạng thái giúp giữ thông tin này ở nơi đang làm việc, thuận tiện khi rà lại một thư mục trước lúc sao chép.</p><h2>Bật thanh trạng thái</h2><p>Mở Finder và chọn một thư mục. Trên thanh menu, chọn Xem → Hiển thị thanh trạng thái (View → Show Status Bar). Theo Apple, thanh này nằm ở dưới hoặc trên cửa sổ Finder và hiển thị số mục trong ổ hoặc thư mục cùng dung lượng đĩa còn trống. Vị trí có thể thay đổi theo cách bố trí cửa sổ.</p><h2>Đọc đúng loại thông tin</h2><p>Số mục là số đối tượng trong vị trí đang xem. Dung lượng còn trống là thông tin về đĩa. Khi muốn xem kích thước của một tệp hay thư mục cụ thể, chọn mục đó rồi dùng Tệp → Lấy thông tin (File → Get Info). Cửa sổ thông tin giúp xem riêng mục đã chọn.</p><h2>Áp dụng khi chuẩn bị sao chép</h2><p>MRSTUDY gợi ý mở đúng ổ đích rồi quan sát thanh trạng thái trước khi chuyển một bộ tài liệu lớn. Sau đó xem thông tin của thư mục nguồn để có thêm căn cứ chuẩn bị. Đừng suy ra kích thước dữ liệu chỉ từ số lượng mục, vì một video có thể chiếm nhiều chỗ hơn hàng trăm tệp văn bản.</p><p>Nếu mục tiêu là tìm ứng dụng hoặc dữ liệu chiếm chỗ, thanh trạng thái chỉ cung cấp thông tin tổng quát. Bạn vẫn cần xem nội dung cụ thể trước khi xóa. Gợi ý tổ chức trên là biên tập của MRSTUDY, chưa phải kết quả kiểm nghiệm tại cửa hàng. Thao tác được đối chiếu tài liệu Apple ngày 19/12/2026.</p>",
+  "type": "knowledge",
+  "date": "2026-12-19",
+  "readTime": 3
+},
+{
+  "id": "iphone-kinh-lup-doc-chu-nho",
+  "title": "Dùng Kính lúp trên iPhone để đọc chữ nhỏ quanh bạn",
+  "description": "Phóng to nhãn và chữ in bằng camera, rồi giữ tạm khung hình để quan sát.",
+  "category": "Mẹo iPhone",
+  "tags": [
+    "iPhone",
+    "Kính lúp",
+    "Trợ năng"
+  ],
+  "image": "./assets/knowledge/iphone-magnifier.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về phóng to chữ bằng Kính lúp",
+  "sources": [
+    {
+      "title": "Apple · Magnify or get information about things around you with Magnifier on iPhone · không ghi ngày công bố · đối chiếu 19/12/2026",
+      "url": "https://support.apple.com/guide/iphone/magnify-information-iphe867dc99c/ios"
+    }
+  ],
+  "body": "<p>Kính lúp (Magnifier) dùng camera iPhone để phóng to chữ in hoặc đồ vật ở gần. Bạn có thể thử khi cần đọc nhãn hộp, dòng chữ trên giấy hoặc ký hiệu nhỏ mà việc đưa sát mắt vẫn bất tiện.</p><h2>Mở và chỉnh mức phóng to</h2><p>Mở ứng dụng Kính lúp trên iPhone, hướng camera về phần chữ cần nhìn rồi kéo thanh trượt để phóng to hoặc thu nhỏ. Hướng dẫn Apple cho phép giữ tạm khung hình để quan sát. Nút chụp hoặc giữ khung hình có thể được trình bày khác theo phiên bản iOS.</p><h2>Giữ hình để đọc dễ hơn</h2><p>Khi đã thấy rõ vùng chữ, dùng nút giữ khung hình. Theo Apple, việc giữ tạm này không tự lưu ảnh vào Ảnh. Bạn có thể dùng nút Chia sẻ để chọn lưu hoặc gửi khung hình, hoặc đóng khung đã chụp để trở lại hình trực tiếp từ camera.</p><h2>Chuẩn bị cảnh trước khi tăng độ phóng đại</h2><p>MRSTUDY gợi ý đặt vật trên mặt phẳng, giữ máy ổn định và chọn chỗ đủ sáng. Nếu nhãn bóng bị phản sáng, đổi góc nhìn một chút rồi thử lại. Tăng độ phóng đại từng mức vừa đủ đọc sẽ dễ giữ vùng chữ trong khung hơn. Đây là gợi ý sử dụng, chưa phải kết quả kiểm nghiệm tại cửa hàng.</p><h2>Biết giới hạn của hình phóng to</h2><p>Chữ bị mờ, xước hoặc che khuất vẫn có thể khó đọc khi phóng lớn. Với số seri hay mã dài, nên đối chiếu lại từng ký tự trước khi ghi chép. Bài chỉ hướng dẫn phóng to và giữ khung hình cơ bản. Các nút hiện trên máy phụ thuộc phiên bản phần mềm và cấu hình công cụ. Nguồn Apple được đối chiếu ngày 19/12/2026.</p>",
+  "type": "knowledge",
+  "date": "2026-12-19",
+  "readTime": 3
+},
+{
   "id": "iphone-den-man-hinh-nhay-thong-bao",
   "title": "Bật đèn hoặc màn hình nháy khi iPhone có thông báo",
   "description": "Chọn tín hiệu nhìn thấy được cho cuộc gọi và thông báo, rồi kiểm tra khi máy khóa và ở chế độ im lặng.",
