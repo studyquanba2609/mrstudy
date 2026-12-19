@@ -1,6 +1,30 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "chatgpt-dots-iphone-bon-ung-dung",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "ChatGPT Dot có thể đặt báo thức và thêm lời nhắc trên iPhone",
+  "description": "OpenAI công bố kết nối với bốn ứng dụng trên iPhone, đồng thời mở rộng Dot sang Apple Watch và thanh menu Mac.",
+  "date": "2026-12-19",
+  "sourceDate": "2026-12-18",
+  "readTime": 1,
+  "image": "./assets/news/dot-iphone19.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về đồng hồ và danh sách nhắc việc trên iPhone",
+  "tags": [
+    "iPhone",
+    "ChatGPT Dot"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · Joe Rossignol · 18/12/2026",
+      "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/"
+    }
+  ],
+  "body": "<p>Theo MacRumors ngày 18/12/2026, OpenAI đã công bố khả năng kết nối ChatGPT Dot với bốn ứng dụng trên iPhone gồm Lời nhắc, Nhà, Danh bạ và Đồng hồ. Người dùng có thể yêu cầu Dot thêm một món vào danh sách mua sắm trong Lời nhắc hoặc đặt báo thức trong Đồng hồ. Với thiết bị chiếu sáng đã kết nối trong ứng dụng Nhà, Dot còn có thể thực hiện yêu cầu bật đèn.</p><p>Đợt cập nhật này cũng đưa Dot lên Apple Watch. Người dùng có thể nhận thông báo, đọc và gửi tin nhắn hoặc trò chuyện bằng giọng nói ngay trên cổ tay. Trên Mac, OpenAI bổ sung tùy chọn truy cập Dot từ thanh menu.</p>"
+},
+{
   "id": "iphone-13-micro-thu-am-nho-mat-tieng",
   "type": "repair",
   "sourceSite": "Apple Support",
