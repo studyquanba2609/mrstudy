@@ -8,6 +8,52 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-nen-mo-zip-tep",
+  "title": "Nén và mở tệp ZIP trên iPad ngay trong ứng dụng Tệp",
+  "description": "Gom nhiều tài liệu thành một tệp ZIP, đổi tên trước khi gửi và kiểm tra nội dung sau khi giải nén.",
+  "category": "Mẹo iPad",
+  "tags": [
+    "iPad",
+    "Tệp",
+    "ZIP"
+  ],
+  "image": "./assets/knowledge/ipad-zip.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về gom tài liệu vào tệp ZIP",
+  "sources": [
+    {
+      "title": "Apple · Create or open ZIP files · công bố 29/10/2026 · đối chiếu 20/12/2026",
+      "url": "https://support.apple.com/en-us/102532"
+    }
+  ],
+  "body": "<p>Khi cần gửi một bộ tài liệu gồm nhiều tệp, ZIP giúp gom chúng vào một gói để người nhận tải về và mở lại. iPad có thể thực hiện ngay trong ứng dụng Tệp theo hướng dẫn Apple.</p><h2>Tạo gói ZIP</h2><p>Mở Tệp, tìm vị trí đang lưu tài liệu. Chạm Chọn (Select), đánh dấu một hoặc nhiều tệp rồi chạm nút Thêm (More) và chọn Nén (Compress). Tên dịch hoặc vị trí nút có thể thay đổi theo phiên bản iPadOS.</p><p>Nếu chỉ chọn một tệp, Apple cho biết tệp ZIP được lưu cùng thư mục với tên tương ứng. Nếu chọn nhiều tệp, gói mới có tên Archive.zip. Nhấn giữ gói ZIP rồi chọn Đổi tên (Rename) để đặt tên dễ nhận ra trước khi gửi.</p><h2>Mở tệp ZIP nhận được</h2><p>Trong Tệp, tìm và chạm vào gói ZIP. Ứng dụng tạo một thư mục chứa các tệp đã giải nén. Bạn có thể nhấn giữ thư mục rồi đổi tên. Mở thư mục đó để xem nội dung trước khi chuyển tài liệu vào nơi lưu chính.</p><h2>Chuẩn bị một gói dễ dùng</h2><p>MRSTUDY gợi ý đặt tên theo công việc và ngày, rồi tự mở thử gói ZIP để kiểm tra số lượng tài liệu. Ví dụ, tài liệu cho một buổi học nên có tên đủ rõ để người nhận phân biệt với bản trước. Khi đã tạo gói, hãy gửi đúng tệp có đuôi .zip để tránh chọn nhầm một tài liệu riêng lẻ.</p><p>Chỉ nên xóa bản nguồn sau khi đã kiểm tra gói và có bản lưu phù hợp. Các gợi ý đặt tên, kiểm tra và lưu bản nguồn là biên tập MRSTUDY, chưa phải kết quả kiểm nghiệm tại cửa hàng. Thao tác được đối chiếu tài liệu Apple ngày 20/12/2026.</p>",
+  "type": "knowledge",
+  "date": "2026-12-20",
+  "readTime": 3
+},
+{
+  "id": "macbook-chen-ky-hieu-character-viewer",
+  "title": "Chèn ký hiệu và emoji trên MacBook bằng Character Viewer",
+  "description": "Tìm ký hiệu trong bảng ký tự của macOS rồi chèn vào vị trí đang gõ.",
+  "category": "Mẹo MacBook",
+  "tags": [
+    "MacBook",
+    "Bàn phím",
+    "Ký hiệu"
+  ],
+  "image": "./assets/knowledge/mac-symbols.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về các ký hiệu trong bảng ký tự Mac",
+  "sources": [
+    {
+      "title": "Apple · Use emoji and symbols on Mac · không ghi ngày công bố · đối chiếu 20/12/2026",
+      "url": "https://support.apple.com/guide/mac-help/mchlp1560/mac"
+    }
+  ],
+  "body": "<p>Khi viết tài liệu hoặc nhắn tin trên MacBook, đôi lúc bạn cần một mũi tên, ký hiệu toán học hay emoji không có sẵn trên bàn phím. Character Viewer của macOS cho phép duyệt và tìm các ký tự để chèn vào văn bản.</p><h2>Mở bảng ký tự</h2><p>Đặt con trỏ vào vùng đang nhập chữ của ứng dụng. Chọn Sửa → Biểu tượng &amp; Ký hiệu (Edit → Emoji &amp; Symbols). Hướng dẫn Apple cũng nêu tổ hợp Fn hoặc phím Quả địa cầu kết hợp E. Tên menu tùy ngôn ngữ và cách trình bày của ứng dụng.</p><h2>Tìm và chèn</h2><p>Trong Character Viewer, duyệt nhóm ký tự hoặc nhập tên hay mã ký hiệu vào ô tìm kiếm. Bấm ký tự muốn dùng để thêm vào văn bản. Khi bảng đang ở dạng mở rộng, bấm đúp ký tự. Nút ở góc trên bên phải cho phép chuyển giữa dạng mở rộng và thu gọn.</p><h2>Dùng trong công việc hằng ngày</h2><p>MRSTUDY gợi ý thử với một dòng nháp trước khi đưa vào tài liệu chính. Với hướng dẫn thao tác, bạn có thể tìm mũi tên để diễn đạt thứ tự menu. Với ghi chú cá nhân, chọn một vài ký hiệu nhất quán sẽ giúp trang dễ đọc hơn việc thêm quá nhiều biểu tượng khác nhau.</p><p>Sau khi chèn, xem lại vị trí con trỏ và cách hiển thị trong ứng dụng đang dùng. Nếu tên tìm kiếm tiếng Việt chưa cho kết quả mong muốn, có thể thử từ tiếng Anh mô tả ký hiệu, như “arrow”. Đây là gợi ý sử dụng của MRSTUDY, chưa phải kết quả kiểm nghiệm tại cửa hàng. Các thao tác cơ bản được đối chiếu Apple ngày 20/12/2026.</p>",
+  "type": "knowledge",
+  "date": "2026-12-20",
+  "readTime": 3
+},
+{
   "id": "macbook-finder-thanh-trang-thai",
   "title": "Hiện thanh trạng thái Finder trên MacBook để xem số mục và dung lượng trống",
   "description": "Bật Show Status Bar để xem nhanh thông tin của ổ hoặc thư mục đang mở.",
