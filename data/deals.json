@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-20T03:03:11Z",
+  "updatedAt": "2026-12-21T03:02:34Z",
   "items": [
+    {
+      "id": "deal-6807807280-download",
+      "topicDate": "2026-12-21",
+      "name": "CAD Studio: DWG Viewer&Editor",
+      "kind": "download",
+      "summary": "Xem và chỉnh sửa bản vẽ kỹ thuật 2D trên iPhone hoặc iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/cad-studio-dwg-viewer-editor-6807807280",
+      "checkedAt": "2026-12-21T03:02:34Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/cad-studio-dwg-viewer-editor/id6807807280?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-21T03:02:34Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/cad-studio-dwg-viewer-editor/id6807807280?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-21T03:02:34Z"
+        }
+      ],
+      "icon": "./assets/deals/6807807280.svg"
+    },
+    {
+      "id": "deal-6821917560-download",
+      "topicDate": "2026-12-21",
+      "name": "AudayWatch: AI Voice Notes",
+      "kind": "download",
+      "summary": "Ghi âm trên Apple Watch, nghe lại và tìm trong bản chép lời trên iPhone.",
+      "sourceUrl": "https://appdrop.rs/en/deal/audaywatch-dictaphone-ia-6821917560",
+      "checkedAt": "2026-12-21T03:02:34Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/audaywatch-ai-voice-notes/id6821917560?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-21T03:02:34Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/audaywatch-ai-voice-notes/id6821917560?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-21T03:02:34Z"
+        }
+      ],
+      "icon": "./assets/deals/6821917560.svg"
+    },
     {
       "id": "deal-6648756606-download",
       "topicDate": "2026-12-20",
