@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-thuoc-thuy-do-do-nghieng",
+  "type": "knowledge",
+  "title": "Dùng Thước thủy trên iPhone để kiểm tra độ nghiêng",
+  "description": "Căn khung tranh hoặc so độ nghiêng giữa hai vật bằng tính năng Level trong ứng dụng Đo.",
+  "category": "Mẹo iPhone",
+  "date": "2026-12-21",
+  "readTime": 2,
+  "tags": [
+    "iPhone",
+    "Đo",
+    "Thước thủy"
+  ],
+  "image": "./assets/knowledge/iphone-level.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về cân chỉnh khung tranh, không phải giao diện ứng dụng",
+  "sources": [
+    {
+      "title": "Apple · Use iPhone as a level · truy cập 21/12/2026",
+      "url": "https://support.apple.com/en-ca/guide/iphone/iphbd435673d/ios"
+    }
+  ],
+  "body": "<p>Một khung tranh hơi lệch có thể khó nhận ra khi chỉ nhìn từ một góc. Tính năng Thước thủy (Level) trong ứng dụng Đo (Measure) giúp kiểm tra nhanh độ nghiêng bằng iPhone.</p><h2>Căn một vật theo phương ngang</h2><p>Theo Apple, mở Đo rồi chọn Thước thủy. Giữ iPhone áp vào vật cần kiểm tra, chẳng hạn khung tranh, rồi xoay vật cùng điện thoại đến khi màn hình chuyển xanh. Số đo cho biết mức lệch theo độ so với phương ngang.</p><h2>So với độ nghiêng có sẵn</h2><p>Nếu cần làm hai vật có cùng độ nghiêng, chạm màn hình để ghi nhận độ nghiêng của vật thứ nhất. Đưa iPhone sang vật thứ hai rồi xoay vật cùng điện thoại đến khi màn hình xanh. Chạm màn hình lần nữa để đặt lại mốc đo. Cần phân biệt đang căn theo phương ngang hay theo mốc đã ghi.</p><h2>Dùng kết quả thế nào?</h2><p>Apple mô tả các phép đo là gần đúng. MRSTUDY gợi ý dùng tính năng này để tham khảo khi sắp xếp đồ trang trí trong nhà. Với công việc có yêu cầu dung sai cụ thể, hãy chọn dụng cụ đo phù hợp thay vì tự gán độ chính xác cho số hiện trên điện thoại.</p><p>MRSTUDY đề xuất giữ chắc điện thoại và vật cần căn, kiểm tra lại sau khi thả tay. Không đặt máy chênh vênh trên cao để đọc số. Các gợi ý thực hành này là biên tập MRSTUDY, chưa phải kết quả thử nghiệm tại cửa hàng. Tài liệu Apple được đối chiếu ngày 21/12/2026; hình là minh họa gốc, không mô phỏng giao diện thật.</p>"
+},
+{
   "id": "ipad-nen-mo-zip-tep",
   "title": "Nén và mở tệp ZIP trên iPad ngay trong ứng dụng Tệp",
   "description": "Gom nhiều tài liệu thành một tệp ZIP, đổi tên trước khi gửi và kiểm tra nội dung sau khi giải nén.",
