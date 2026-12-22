@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-22T03:05:35Z",
+  "updatedAt": "2026-12-22T07:01:00Z",
   "items": [
+    {
+      "id": "deal-6761639037-download",
+      "topicDate": "2026-12-22",
+      "name": "Voice Notes : Voice to Text",
+      "kind": "download",
+      "summary": "Chuyển lời nói thành văn bản để đọc và tìm lại nội dung ghi âm.",
+      "sourceUrl": "https://appdrop.rs/en/deal/voice-notes-voice-to-text-6761639037",
+      "checkedAt": "2026-12-22T07:01:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/voice-notes-voice-to-text/id6761639037?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-22T07:01:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/voice-notes-voice-to-text/id6761639037?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-22T07:01:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6761639037.svg"
+    },
+    {
+      "id": "deal-1313357241-download",
+      "topicDate": "2026-12-22",
+      "name": "Glass & Island  - Custom Notch",
+      "kind": "download",
+      "summary": "Tạo hình nền phối với vùng khuyết màn hình hoặc Dynamic Island trên iPhone.",
+      "sourceUrl": "https://appdrop.rs/en/deal/glass-island-custom-notch-1313357241",
+      "checkedAt": "2026-12-22T07:01:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/glass-island-custom-notch/id1313357241?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-22T07:01:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/glass-island-custom-notch/id1313357241?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-22T07:01:00Z"
+        }
+      ],
+      "icon": "./assets/deals/1313357241.svg"
+    },
+    {
+      "id": "deal-6835259260-download",
+      "topicDate": "2026-12-22",
+      "name": "Cushion Kings: Sprint Cars",
+      "kind": "download",
+      "summary": "Trò chơi đua xe Sprint Car trên iPhone và iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/cushion-kings-sprint-cars-6835259260",
+      "checkedAt": "2026-12-22T07:01:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/cushion-kings-sprint-cars/id6835259260?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-22T07:01:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/cushion-kings-sprint-cars/id6835259260?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-22T07:01:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6835259260.svg"
+    },
     {
       "id": "deal-570608914-download",
       "topicDate": "2026-12-22",
