@@ -1479,44 +1479,33 @@ window.MRSTUDY_DATA.articles.unshift(...[
     "body": "<p>iPhone 14 không tắt màn hình khi áp tai, hoặc tắt ngay lúc bắt đầu gọi, cần kiểm tra cảm biến tiệm cận. Biểu hiện này chưa đủ để chỉ định thay màn hình.</p>\n<h2>Kiểm tra bên ngoài trước</h2><p>Tháo ốp và miếng bảo vệ màn hình để loại trừ ảnh hưởng của phụ kiện. Rút cáp, tắt máy rồi lau màn hình bằng khăn mềm không xơ, hơi ẩm. Không để nước vào khe, không dùng khí nén, chất tẩy chứa thuốc tẩy hoặc hydrogen peroxide.</p>\n<h2>Thử phản hồi khi nghe gọi</h2><p>Nhận cuộc gọi, che phần trên màn hình: màn hình cần tắt; bỏ che: cần sáng lại. Phép thử Apple hướng dẫn giúp khoanh vùng, chưa xác định được linh kiện hỏng.</p>\n<h2>Nguyên nhân khả dĩ và hướng xử lý</h2><p>Nếu vẫn lỗi, kỹ thuật viên cần chẩn đoán cáp, đầu nối, bộ phận hỏng hoặc lệch vị trí theo tài liệu iPhone 14. Thay linh kiện chưa chắc giải quyết được nguyên nhân.</p>\n<h2>Giới hạn khi can thiệp phần cứng</h2><p>Hướng dẫn iFixit cho iPhone 14 cho thấy cụm cảm biến trước nằm phía sau màn hình. Mở máy có nguy cơ làm hỏng cáp và pin nếu dùng dụng cụ hoặc nhiệt sai cách; cần tắt nguồn trước tháo và chuẩn bị keo thay thế. Sau mở máy không được mặc định khả năng chống nước còn như ban đầu. Cần bảo vệ cụm TrueDepth/Face ID; không tự thay cụm này chỉ vì lỗi tắt màn hình khi gọi.</p>\n<h2>Hậu kiểm và dữ liệu</h2><p>MRSTUDY đề xuất sao lưu trước khi giao sửa. Sau xử lý, thử lại che/bỏ che trong cuộc gọi, kiểm tra cảm ứng, độ sáng tự động và Face ID. Với kỹ thuật viên, iFixit khuyến nghị thử chức năng trước khi dán kín, rồi tắt nguồn hoàn toàn nếu tiếp tục thao tác bên trong.</p><p>Bài là bản khoanh vùng lỗi, không thay thế quy trình tháo máy đầy đủ. Minh họa do MRSTUDY tự vẽ.</p><a class=\"button button-dark\" href=\"https://support.apple.com/en-us/101966\" target=\"_blank\" rel=\"noopener noreferrer\">Xem tài liệu chẩn đoán của Apple ↗</a>"
   },
   {
-    "id": "iphone-13-khong-co-sim-kiem-tra-khay",
-    "type": "repair",
-    "sourceSite": "Apple Support",
-    "category": "Sửa chữa · SIM và sóng",
-    "title": "iPhone 13 báo Không có SIM: kiểm tra thẻ và khay SIM",
-    "description": "Khoanh vùng lỗi thẻ SIM, khay lắp sai hoặc hư hỏng trước khi quyết định sửa phần cứng trên iPhone 13.",
-    "date": "2026-11-20",
-    "sourceDate": "2026-10-08",
-    "readTime": 3,
-    "image": "./assets/editorial/iphone-13-khong-co-sim-kiem-tra-khay.svg",
-    "imageAlt": "Minh họa gốc MRSTUDY: iPhone 13, thẻ và khay SIM; không phải ảnh tháo máy",
-    "tags": [
-      "iPhone 13",
-      "SIM",
-      "khay SIM",
-      "Không có SIM",
-      "sửa chữa"
-    ],
-    "body": "<p>iPhone 13 hiện “Không có SIM” hoặc “SIM không hợp lệ”, đôi khi nhận lại sau khi lắp thẻ, cần kiểm tra đường nhận SIM trước khi kết luận lỗi bo mạch. Bài này dành cho iPhone 13 dùng SIM vật lý; lỗi eSIM cần nhà mạng hỗ trợ riêng.</p>\n<h2>Triệu chứng và nguyên nhân khả dĩ</h2><p>Ghi lại thông báo chính xác và thời điểm xuất hiện. SIM chưa được nhà mạng cho phép sử dụng, thẻ cần thay, khay sai model hoặc biến dạng đều là hướng cần loại trừ. “SIM bị khóa” có thể liên quan mã PIN; không đoán mã. Cảnh báo trên màn hình chưa xác định được linh kiện hỏng.</p>\n<h2>Kiểm tra trước khi tháo khay</h2><p>Xác nhận thuê bao còn hoạt động, khởi động lại máy rồi mở Cài đặt → Cài đặt chung → Giới thiệu để nhận cập nhật nhà mạng nếu có. Nếu máy khóa mạng, đối chiếu SIM với nhà mạng được hỗ trợ; xử lý mở khóa qua nhà mạng, không dùng thủ thuật vượt khóa.</p>\n<h2>Kiểm tra khay đúng cách</h2><p>Khay SIM iPhone 13 nằm cạnh trái. Dùng que lấy SIM vào đúng lỗ cạnh khay, đẩy vào nhẹ nhàng; khay kẹt thì dừng và nhờ nơi sửa chữa hỗ trợ, không cố cạy. Quan sát khay có cong, nứt hoặc sai loại không. Đặt thẻ theo góc khuyết, nằm phẳng trong khay và lắp đúng chiều đến khi kín; không lấy khay model khác để thử ép vừa.</p>\n<h2>Xử lý theo kết quả</h2><p>Thử một SIM khác đang hoạt động, tương thích nhà mạng; có thể nhờ điểm giao dịch thử và cấp lại SIM. Khay hỏng hoặc không đúng model cần thay khay phù hợp. Nếu vẫn báo lỗi sau các kiểm tra này, chuyển kỹ thuật viên kiểm tra bên trong theo tài liệu đúng iPhone 13. Thay khay không bảo đảm chữa mọi lỗi; chưa có chẩn đoán thì chưa thể chỉ định sửa bo mạch.</p>\n<h2>Hậu kiểm và giới hạn an toàn</h2><p>Sau xử lý, kiểm tra máy nhận SIM ổn định, thử gọi đến/gọi đi và dữ liệu di động khi tắt Wi‑Fi; ghi lại nếu lỗi tái diễn. Đây là danh sách hậu kiểm MRSTUDY đề xuất. Sao lưu dữ liệu trước khi giao sửa. Bài không hướng dẫn mở máy: công việc bên trong cần dụng cụ, quy trình bảo vệ pin và cáp, cụm TrueDepth/Face ID. Không tiếp tục tự thao tác nếu máy có dấu hiệu pin phồng hoặc hư hỏng vật lý.</p><p>Minh họa do MRSTUDY tự vẽ, không phải ảnh tháo máy. Tài liệu chẩn đoán Apple đăng 08/10/2026; hai tài liệu SIM bên dưới lần lượt ngày 17/12/2025 và 10/03/2026.</p><a class=\"button button-dark\" href=\"https://support.apple.com/en-am/101970\" target=\"_blank\" rel=\"noopener noreferrer\">Xem tài liệu chẩn đoán đầy đủ của Apple ↗</a>",
-    "sources": [
-      {
-        "title": "Apple Support · Chẩn đoán lỗi cơ khí, mục SIM · 08/10/2026",
-        "url": "https://support.apple.com/en-am/101970"
-      },
-      {
-        "title": "Apple Support · Invalid SIM hoặc No SIM · 17/12/2025",
-        "url": "https://support.apple.com/en-vn/108914"
-      },
-      {
-        "title": "Apple Support · Tháo hoặc đổi SIM, có iPhone 13 · 10/03/2026",
-        "url": "https://support.apple.com/en-vn/109357"
-      },
-      {
-        "title": "Apple Support · Tài liệu sửa chữa iPhone 13 · 12/01/2026",
-        "url": "https://support.apple.com/en-am/100402"
-      }
-    ]
-  },
+  "id": "iphone-13-khong-co-sim-kiem-tra-khay",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · SIM và sóng",
+  "title": "iPhone 13 báo Không có SIM: kiểm tra thẻ và khay SIM",
+  "description": "Khoanh vùng lỗi thẻ SIM, khay lắp sai hoặc hư hỏng trước khi quyết định sửa phần cứng trên iPhone 13.",
+  "date": "2026-12-22",
+  "sourceDate": "2026-12-14",
+  "readTime": 4,
+  "image": "./assets/editorial/iphone-13-khong-co-sim-kiem-tra-khay.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY: iPhone 13, thẻ và khay SIM; không phải ảnh tháo máy",
+  "tags": [
+    "iPhone 13",
+    "SIM",
+    "khay SIM",
+    "Không có SIM",
+    "sửa chữa"
+  ],
+  "body": "<p>Bài áp dụng cho iPhone 13 khi xuất hiện “Không có SIM” hoặc “SIM không hợp lệ”. MRSTUDY nâng cấp nội dung ngày 22/12/2026 theo hướng dẫn Apple cập nhật 14/12/2026. Cần ghi đúng thông báo, loại SIM và điều kiện phát sinh trước khi lựa chọn phương án sửa.</p>\n<h2>Triệu chứng và nguyên nhân khả dĩ</h2><p>MRSTUDY đề xuất phân biệt lỗi xuất hiện liên tục với lỗi thỉnh thoảng nhận lại sau khởi động. Thẻ SIM, khay lắp không phù hợp, trạng thái thuê bao, giới hạn nhà mạng và phần cứng là các hướng cần kiểm tra. Việc máy nhận lại SIM một lần chưa chứng minh lỗi đã hết. Cảnh báo SIM cũng chưa đủ để kết luận hỏng bo mạch.</p>\n<h2>Các bước Apple khuyến nghị</h2><p>Xác nhận gói cước đang hoạt động. Trong Cài đặt → Cài đặt chung → Giới thiệu, kiểm tra mục Khóa nhà cung cấp; “Không giới hạn SIM” thể hiện máy không bị giới hạn nhà mạng. Khởi động lại và kiểm tra cập nhật cài đặt nhà mạng tại trang Giới thiệu.</p><p>Với eSIM, liên hệ nhà mạng. Với SIM vật lý, tháo rồi lắp lại thẻ, bảo đảm khay đóng kín và không lỏng. Khay từ model khác có thể không phù hợp. Nếu vẫn lỗi, thử SIM khác hoặc nhờ cửa hàng nhà mạng thử, có thể cần cấp lại SIM. Cảnh báo còn tồn tại thì cần hỗ trợ dịch vụ.</p>\n<h2>Ghi nhận an toàn tại quầy</h2><p>MRSTUDY đề xuất ghi lịch sử rơi, vào nước và thay khay trước đó. Nếu khay kẹt, biến dạng hoặc không khép kín, dừng thao tác ép vào. Không chèn giấy, dán thẻ hay cạy bên trong khe để cố tạo tiếp xúc. Kiểm tra bằng thẻ hoạt động tốt và tương thích nhà mạng giúp có thêm dữ kiện, chưa xác định được chính xác đầu đọc hay mạch nào lỗi.</p><p>Đối với máy khóa nhà mạng, xử lý qua nhà mạng có thẩm quyền. Không dùng cách vượt khóa. Với eSIM, ghi lại thông báo và liên hệ nhà mạng trước khi thay đổi hồ sơ thuê bao; tránh xóa tùy tiện làm mất khả năng dùng số trong lúc chờ cấp lại.</p>\n<h2>Chọn phương án xử lý và giới hạn kỹ thuật</h2><p>MRSTUDY đề xuất xử lý thuê bao hoặc cấp lại thẻ khi kết quả thử phù hợp với lỗi SIM. Nếu khay hư, kỹ thuật viên cần chọn khay đúng model và kiểm tra độ khép. Nếu nhiều thẻ phù hợp vẫn gặp cùng cảnh báo, chuyển sang chẩn đoán phần cứng theo tài liệu iPhone 13. Không chỉ định thay đầu đọc hoặc sửa bo mạch chỉ từ ảnh chụp thông báo.</p><p>Sao lưu dữ liệu và thống nhất phạm vi công việc, loại linh kiện trước can thiệp. Nếu máy có pin phồng, màn bị đội hoặc nóng bất thường, dừng sạc và ưu tiên kiểm tra an toàn. Công việc mở máy phải bảo vệ pin, cáp và cụm cảm biến liên quan Face ID. Bài không cung cấp thông số vít, điện áp hoặc quy trình tháo lắp.</p>\n<h2>Hậu kiểm sau xử lý</h2><p>MRSTUDY đề xuất dùng lại thẻ và tình huống đã ghi nhận, kiểm tra nhận SIM qua khởi động lại, gọi đến, gọi đi và dữ liệu di động khi tắt Wi-Fi. Nếu lỗi chập chờn, ghi thời điểm tái diễn trong sử dụng bình thường, không rung lắc hoặc bẻ máy để thử. Nếu đã mở máy, kiểm tra thêm Face ID và các chức năng liên quan công việc thực hiện. Không mặc định khả năng kháng nước còn như ban đầu.</p><p>Các bước trong mục khuyến nghị Apple dựa trên nguồn bên dưới. Phần tiếp nhận, lựa chọn hướng kiểm tra và hậu kiểm là đề xuất biên tập MRSTUDY, chưa phải kết quả kiểm nghiệm tại cửa hàng. Ảnh là minh họa gốc MRSTUDY, không phải ảnh tháo máy.</p>",
+  "sources": [
+    {
+      "title": "Apple Support · Invalid SIM / No SIM · công bố 14/12/2026 · đối chiếu 22/12/2026",
+      "url": "https://support.apple.com/en-us/108914"
+    }
+  ],
+  "archived": false
+},
   {
     "id": "instagram-luu-nhac-apple-music",
     "type": "news",
