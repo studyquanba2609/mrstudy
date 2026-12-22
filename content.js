@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-hoan-tac-lam-lai-van-ban",
+  "type": "knowledge",
+  "title": "Hoàn tác và làm lại khi sửa văn bản trên iPad",
+  "description": "Dùng cử chỉ ba ngón tay để gọi Hoàn tác hoặc Làm lại, rồi kiểm tra đoạn vừa thay đổi.",
+  "category": "Mẹo iPad",
+  "date": "2026-12-22",
+  "readTime": 2,
+  "tags": [
+    "iPad",
+    "Văn bản",
+    "Hoàn tác"
+  ],
+  "image": "./assets/knowledge/ipad-undo.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về hoàn tác và làm lại văn bản trên iPad",
+  "sources": [
+    {
+      "title": "Apple · Select, edit, and move text on iPad · iPadOS 27 · truy cập 22/12/2026",
+      "url": "https://support.apple.com/en-ie/guide/ipad/ipadac2fea3c/27/ipados/27"
+    }
+  ],
+  "body": "<p>Khi đang sửa một đoạn ghi chú mà lỡ xóa hoặc thay nhầm chữ, hãy kiểm tra lệnh Hoàn tác trước khi gõ lại toàn bộ. iPad có cử chỉ để gọi lệnh này trong lúc chỉnh văn bản.</p><h2>Hoàn tác thay đổi vừa thực hiện</h2><p>Theo hướng dẫn Apple cho iPadOS 27, vuốt sang trái bằng ba ngón tay, sau đó chạm nút Hoàn tác (Undo) hoặc chữ Undo ở đầu màn hình. Đọc lại đoạn văn để biết thao tác vừa được đảo ngược có đúng phần bạn muốn lấy lại hay không.</p><h2>Làm lại nếu đổi ý</h2><p>Apple hướng dẫn vuốt sang phải bằng ba ngón tay, rồi chạm nút Làm lại (Redo) hoặc chữ Redo ở đầu màn hình. Tên hiển thị có thể theo ngôn ngữ của máy. Hai hướng vuốt tương ứng hai mục đích khác nhau khi xử lý lần chỉnh sửa gần nhất.</p><h2>Tập trên một đoạn ngắn</h2><p>MRSTUDY gợi ý tạo ghi chú thử, gõ một câu ngắn, xóa vài chữ rồi dùng Hoàn tác. Sau khi thấy chữ trở lại, thử Làm lại để quan sát kết quả. Đây là bài tập làm quen do MRSTUDY đề xuất, chưa phải kết quả kiểm nghiệm tại cửa hàng.</p><p>Khi sửa tài liệu quan trọng, nên đọc lại sau từng lệnh thay vì bấm liên tiếp mà không nhìn nội dung. Tránh thử lần đầu ngay trên bản duy nhất của một đoạn văn dài. Với ứng dụng có cách xử lý chỉnh sửa riêng, kiểm tra nút và hướng dẫn của ứng dụng đó trước khi tiếp tục.</p><p>Bài đối chiếu tài liệu Apple ngày 22/12/2026. Minh họa do MRSTUDY tự vẽ, không mô phỏng vị trí nút trong giao diện thật.</p>"
+},
+{
   "id": "iphone-thuoc-thuy-do-do-nghieng",
   "type": "knowledge",
   "title": "Dùng Thước thủy trên iPhone để kiểm tra độ nghiêng",
