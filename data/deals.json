@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-21T03:02:34Z",
+  "updatedAt": "2026-12-22T03:05:35Z",
   "items": [
+    {
+      "id": "deal-570608914-download",
+      "topicDate": "2026-12-22",
+      "name": "My Digital Clock",
+      "kind": "download",
+      "summary": "Biến iPhone hoặc iPad thành đồng hồ để bàn với chữ số lớn, dễ đọc.",
+      "sourceUrl": "https://appdrop.rs/en/deal/my-digital-clock-570608914",
+      "checkedAt": "2026-12-22T03:05:35Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/my-digital-clock/id570608914?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-22T03:05:35Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/my-digital-clock/id570608914?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-22T03:05:35Z"
+        }
+      ],
+      "icon": "./assets/deals/570608914.svg"
+    },
+    {
+      "id": "deal-6796115889-download",
+      "topicDate": "2026-12-22",
+      "name": "VersaKey: Custom iOS Keyboard",
+      "kind": "download",
+      "summary": "Tùy chỉnh bàn phím để gõ văn bản trên iPhone và iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/versakey-custom-ios-keyboard-6796115889",
+      "checkedAt": "2026-12-22T03:05:35Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/versakey-custom-ios-keyboard/id6796115889?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-22T03:05:35Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/versakey-custom-ios-keyboard/id6796115889?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-22T03:05:35Z"
+        }
+      ],
+      "icon": "./assets/deals/6796115889.svg"
+    },
     {
       "id": "deal-6807807280-download",
       "topicDate": "2026-12-21",

@@ -1,6 +1,54 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-3-1-vulnerability-fix",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "iOS 27.3.1 vá lỗi sao lưu có thể đã bị khai thác",
+  "description": "Apple cho biết một số cá nhân có thể đã bị nhắm tới trên các phiên bản trước iOS 27.3.",
+  "date": "2026-12-22",
+  "sourceDate": "2026-12-21",
+  "readTime": 1,
+  "image": "./assets/news/ios-27-3-1-vulnerability-fix.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iOS 27.3.1",
+  "tags": [
+    "iPhone",
+    "iOS 27.3.1"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 21/12/2026",
+      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
+    }
+  ],
+  "body": "<p>Theo MacRumors ngày 21/12/2026, Apple đã phát hành iOS 27.3.1 và iPadOS 27.3.1 để khắc phục ba lỗi bảo mật. Đáng chú ý nhất là lỗi trong MobileBackup. Apple cho biết có thể đã có bên lợi dụng lỗi này để tấn công một số cá nhân dùng phiên bản trước iOS 27.3.</p><p>Khi sao lưu, thiết bị có thể thực thi mã ngoài ý muốn nếu xử lý cơ sở dữ liệu được tạo với mục đích xấu. Apple đã giới hạn những thư mục mà hệ thống xử lý dữ liệu dạng này. Bản cập nhật cũng sửa lỗi có thể làm lộ địa chỉ IP cho trang web dù người dùng đã bật Chuyển tiếp bảo mật iCloud.</p>"
+},
+{
+  "id": "iphone-18-to-drop-sculpted-glass-back",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "iPhone 18 bản tiêu chuẩn có thể chuyển sang mặt lưng kính phẳng",
+  "description": "Hai ống kính có thể nhô trực tiếp khỏi mặt lưng, bỏ phần đế kính nổi chung.",
+  "date": "2026-12-22",
+  "sourceDate": "2026-12-21",
+  "readTime": 1,
+  "image": "./assets/news/iphone-18-to-drop-sculpted-glass-back.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone 18",
+  "tags": [
+    "iPhone",
+    "iPhone 18"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 21/12/2026",
+      "url": "https://www.macrumors.com/2026/12/21/iphone-18-to-drop-sculpted-glass-back/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 21/12/2026 dẫn nguồn Fixed Focus Digital trên Weibo cho biết Apple có thể thay đổi cách gia công mặt lưng iPhone 18 bản tiêu chuẩn. Trên iPhone 17, phần kính quanh hai camera nhô lên thành một bệ hình viên thuốc. Để tạo hình này, nhà sản xuất phải phay bớt kính xung quanh.</p><p>Nếu dùng tấm kính phẳng như tin đồn, Apple có thể giảm lượng vật liệu cần gia công và dùng quy trình tương tự iPhone 18e. Một mô hình được chia sẻ gần đây vẫn có hai camera xếp dọc, nhưng từng ống kính nhô riêng khỏi mặt lưng. Apple chưa xác nhận thiết kế này.</p>"
+},
+{
   "id": "chatgpt-dots-iphone-bon-ung-dung",
   "type": "news",
   "sourceSite": "MacRumors",
