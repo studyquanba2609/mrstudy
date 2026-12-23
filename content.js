@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-nhap-chinh-ta-giong-noi",
+  "type": "knowledge",
+  "title": "Nhập văn bản bằng giọng nói trên MacBook với Dictation",
+  "category": "Mẹo MacBook",
+  "description": "Bật Nhập chính tả, chọn ngôn ngữ và kiểm tra cách xử lý giọng nói trong Cài đặt bàn phím.",
+  "date": "2026-12-23",
+  "readTime": 2,
+  "tags": [
+    "MacBook",
+    "macOS",
+    "Dictation"
+  ],
+  "image": "./assets/knowledge/macbook-dictation.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về micro và văn bản trên MacBook",
+  "sources": [
+    {
+      "title": "Apple · Dictate messages and documents on Mac · không ghi ngày công bố · đối chiếu 23/12/2026",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac"
+    }
+  ],
+  "body": "<p>Dictation cho phép nói để nhập văn bản tại vị trí đang gõ trên Mac. Tính năng và ngôn ngữ hỗ trợ có thể khác nhau theo thiết bị, khu vực và phiên bản macOS.</p><h2>Bật và sử dụng</h2><p>Vào menu Apple → Cài đặt hệ thống → Bàn phím, tìm Nhập chính tả (Dictation) rồi bật. Chọn ngôn ngữ phù hợp trong phần này. Trong ứng dụng soạn thảo, đặt con trỏ vào chỗ cần nhập, chọn Sửa → Bắt đầu Nhập chính tả hoặc dùng phím tắt đã cấu hình. Kết thúc bằng phím Escape.</p><h2>Kiểm tra quyền riêng tư</h2><p>Khi đã bật, đọc thông tin dưới mục Dictation trong Cài đặt bàn phím để biết máy có cần Internet và cách xử lý giọng nói, bản chép lời. Không mặc định mọi máy đều xử lý hoàn toàn trên thiết bị. Nếu Voice Control đang bật, chức năng đọc chính tả do Voice Control đảm nhiệm.</p><h2>Thói quen sử dụng MRSTUDY đề xuất</h2><p>Thử một đoạn ngắn trước khi nhập nội dung dài. Đọc lại tên người, số điện thoại, giá tiền và dấu câu trước khi gửi. Đây là gợi ý biên tập, chưa phải kết quả thử nghiệm tại cửa hàng. Với dữ liệu khách hàng, nên kiểm tra quy định nội bộ trước khi dùng nhập giọng nói.</p><p>Nguồn Apple được đối chiếu ngày 23/12/2026. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "ipad-hoan-tac-lam-lai-van-ban",
   "type": "knowledge",
   "title": "Hoàn tác và làm lại khi sửa văn bản trên iPad",
