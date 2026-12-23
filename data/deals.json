@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-22T07:01:00Z",
+  "updatedAt": "2026-12-23T03:00:45Z",
   "items": [
+    {
+      "id": "deal-6748219829-download",
+      "topicDate": "2026-12-23",
+      "name": "Keep Laughing Forever Radio",
+      "kind": "download",
+      "summary": "Nghe radio với nhạc thập niên 80, 90 và giai điệu quen thuộc từ các chương trình truyền hình.",
+      "sourceUrl": "https://appdrop.rs/en/deal/keep-laughing-forever-radio-6748219829",
+      "checkedAt": "2026-12-23T03:00:45Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/keep-laughing-forever-radio/id6748219829?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-23T03:00:45Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/keep-laughing-forever-radio/id6748219829?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-23T03:00:45Z"
+        }
+      ],
+      "icon": "./assets/deals/6748219829.svg"
+    },
     {
       "id": "deal-6761639037-download",
       "topicDate": "2026-12-22",

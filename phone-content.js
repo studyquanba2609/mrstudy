@@ -1,6 +1,78 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "apple-revised-ios-27-4-beta",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Beta",
+  "title": "Apple phát hành lại bản thử nghiệm đầu tiên của iOS 27.4",
+  "description": "Bản dành cho nhà phát triển xuất hiện một tuần sau đợt thử nghiệm đầu tiên.",
+  "date": "2026-12-23",
+  "sourceDate": "2026-12-22",
+  "readTime": 1,
+  "image": "./assets/news/apple-revised-ios-27-4-beta.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iOS 27.4",
+  "tags": [
+    "iPhone",
+    "iOS 27.4"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 22/12/2026",
+      "url": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/"
+    }
+  ],
+  "body": "<p>Theo MacRumors ngày 22/12/2026, Apple đã gửi đến các nhà phát triển phiên bản điều chỉnh của iOS 27.4 beta 1. Đợt phát hành này vẫn mang số thứ tự của bản thử nghiệm đầu tiên, dù đã cách lần phát hành ban đầu một tuần. Apple cũng cập nhật các bản thử nghiệm cho iPad và Mac trong cùng ngày.</p><p>Trong nhánh iOS 27.4, Safari cho phép người dùng chọn ảnh hoặc tệp ngay từ giao diện tìm kiếm rồi gửi đến công cụ tìm kiếm đã chọn. MacRumors chưa nêu thay đổi cụ thể nào của riêng lần phát hành lại đối với tính năng này. Thời điểm phát hành bản chính thức vẫn chưa rõ.</p>"
+},
+{
+  "id": "apple-tests-reversing-photos-order",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Apple thử đưa ảnh mới nhất lên đầu thư viện iPhone",
+  "description": "Một video cho thấy cách cuộn thư viện và chọn nhanh ảnh yêu thích có thể thay đổi.",
+  "date": "2026-12-23",
+  "sourceDate": "2026-12-22",
+  "readTime": 1,
+  "image": "./assets/news/apple-tests-reversing-photos-order.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về Ảnh trên iPhone",
+  "tags": [
+    "iPhone",
+    "Ảnh trên iPhone"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 22/12/2026",
+      "url": "https://www.macrumors.com/2026/12/22/apple-tests-reversing-photos-order/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 22/12/2026 đưa tin nhà nghiên cứu phần mềm pdfu đã trình diễn giao diện thư viện ảnh trên iPhone với ảnh và video mới nhất nằm ở đầu trang. Người dùng cuộn xuống để xem lại những khoảnh khắc cũ hơn. Hiện tại, người dùng có thể đổi thứ tự trong từng album, còn thư viện chính vẫn đặt ảnh mới ở cuối dù sắp theo ngày chụp hay ngày thêm.</p><p>Video cũng cho thấy một hàng nút phía trên lưới ảnh để lọc nhanh các mục yêu thích hoặc đã chỉnh sửa. Giao diện này được cho là phụ thuộc vào một thiết lập nội bộ đang tắt mặc định trong iOS 27.3. Apple chưa công bố ngày triển khai.</p>"
+},
+{
+  "id": "apple-appears-to-have-ended-ios-26-updates",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "iPhone chạy iOS 26 có thể không còn nhận bản vá riêng",
+  "description": "MacRumors ghi nhận hai tuần liên tiếp thiếu bản cập nhật tương ứng cho iPhone chạy iOS 26.",
+  "date": "2026-12-23",
+  "sourceDate": "2026-12-22",
+  "readTime": 1,
+  "image": "./assets/news/apple-appears-to-have-ended-ios-26-updates.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iOS 26",
+  "tags": [
+    "iPhone",
+    "iOS 26"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 22/12/2026",
+      "url": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/"
+    }
+  ],
+  "body": "<p>Ngày 22/12/2026, MacRumors nhận định Apple có thể đã dừng phát hành bản vá riêng cho iPhone chạy iOS 26. Trong đợt cập nhật ngày 21/12, iPhone 11 trở lên nhận iOS 27.3.1, còn iPhone XS, XS Max và XR nhận iOS 18.7.13. Một số iPad đời cũ cũng có bản vá qua iPadOS 26.7.5.</p><p>Điểm khiến MacRumors chú ý là trong hai tuần liên tiếp, iPhone chạy iOS 26 đều thiếu bản cập nhật tương ứng. Tài liệu bảo mật trước đó từng liệt kê iPhone 11 trở lên cho bản 26.7.4, nhưng Apple đã bỏ thông tin này ngày 16/12. Những dấu hiệu trên chưa đủ để xác nhận Apple đã chấm dứt hỗ trợ vĩnh viễn.</p>"
+},
+{
   "id": "ios-27-3-1-vulnerability-fix",
   "type": "news",
   "sourceSite": "MacRumors",
