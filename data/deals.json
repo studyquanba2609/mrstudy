@@ -1,6 +1,146 @@
 {
-  "updatedAt": "2026-12-23T03:00:45Z",
+  "updatedAt": "2026-12-24T03:04:00Z",
   "items": [
+    {
+      "id": "deal-386628906-download",
+      "topicDate": "2026-12-24",
+      "name": "Star Rover - Stargazing Guide",
+      "kind": "download",
+      "summary": "Hướng điện thoại lên bầu trời để nhận diện các vì sao theo hướng nhìn.",
+      "sourceUrl": "https://appdrop.rs/en/deal/star-rover-stargazing-guide-386628906",
+      "checkedAt": "2026-12-24T03:04:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/star-rover-stargazing-guide/id386628906?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/star-rover-stargazing-guide/id386628906?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        }
+      ],
+      "icon": "./assets/deals/386628906.svg"
+    },
+    {
+      "id": "deal-453164367-download",
+      "topicDate": "2026-12-24",
+      "name": "Sharp Lynx: System Monitor",
+      "kind": "download",
+      "summary": "Theo dõi chỉ số hệ thống của máy Mac ngay trên màn hình làm việc.",
+      "sourceUrl": "https://appdrop.rs/en/deal/sharp-lynx-moniteur-systeme-453164367",
+      "checkedAt": "2026-12-24T03:04:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/sharp-lynx-system-monitor/id453164367?mt=12&uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/sharp-lynx-system-monitor/id453164367?mt=12&uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        }
+      ],
+      "icon": "./assets/deals/453164367.svg"
+    },
+    {
+      "id": "deal-6834755723-download",
+      "topicDate": "2026-12-24",
+      "name": "Prism Duel: Monster Card Game",
+      "kind": "download",
+      "summary": "Đấu thẻ bài quái vật, cân nhắc thời điểm tấn công và ứng phó với lá bài của đối thủ.",
+      "sourceUrl": "https://appdrop.rs/en/deal/prism-duel-monster-card-game-6834755723",
+      "checkedAt": "2026-12-24T03:04:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/prism-duel-monster-card-game/id6834755723?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/prism-duel-monster-card-game/id6834755723?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6834755723.svg"
+    },
+    {
+      "id": "deal-1328542233-download",
+      "topicDate": "2026-12-24",
+      "name": "Simple - Disposable Camera",
+      "kind": "download",
+      "summary": "Chụp ảnh theo phong cách máy phim dùng một lần của thập niên 1990.",
+      "sourceUrl": "https://appdrop.rs/en/deal/simple-disposable-camera-1328542233",
+      "checkedAt": "2026-12-24T03:04:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/simple-disposable-camera/id1328542233?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/simple-disposable-camera/id1328542233?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        }
+      ],
+      "icon": "./assets/deals/1328542233.svg"
+    },
+    {
+      "id": "deal-440666387-download",
+      "topicDate": "2026-12-24",
+      "name": "CHEMIST by THIX",
+      "kind": "download",
+      "summary": "Mô phỏng phòng thí nghiệm hóa học với dụng cụ ảo để quan sát phản ứng khi trộn các chất.",
+      "sourceUrl": "https://appdrop.rs/en/deal/chemist-by-thix-440666387",
+      "checkedAt": "2026-12-24T03:04:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/chemist-by-thix/id440666387?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/chemist-by-thix/id440666387?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-24T03:04:00Z"
+        }
+      ],
+      "icon": "./assets/deals/440666387.svg"
+    },
     {
       "id": "deal-6748219829-download",
       "topicDate": "2026-12-23",

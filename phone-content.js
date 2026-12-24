@@ -1,6 +1,30 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "screen-protectors-damage-iphone-duo-inner-display",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Đã xác nhận",
+  "title": "Apple cảnh báo nguy cơ hỏng màn hình trong iPhone Duo khi dán thêm phim",
+  "description": "Apple giải thích vì sao lớp phim bổ sung có thể ảnh hưởng đến độ linh hoạt của màn hình gập.",
+  "date": "2026-12-24",
+  "sourceDate": "2026-12-23",
+  "readTime": 1,
+  "image": "./assets/news/screen-protectors-damage-iphone-duo-inner-display.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone Duo",
+  "tags": [
+    "iPhone",
+    "iPhone Duo"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 23/12/2026",
+      "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+    }
+  ],
+  "body": "<p>Theo MacRumors ngày 23/12, Apple vừa công bố tài liệu hỗ trợ giải thích rủi ro khi dán thêm lớp bảo vệ lên màn hình bên trong iPhone Duo. Trước đó, hướng dẫn sử dụng iPhone đã lưu ý rằng miếng dán có thể ảnh hưởng đến hoạt động của màn hình. Tài liệu mới nêu cụ thể hơn về tác động cơ học. Lớp phim khiến màn hình dày hơn và khó uốn hơn, làm tăng nguy cơ hư hỏng mỗi khi người dùng mở hoặc gập máy. Một số chủ máy từng phản ánh tình trạng nứt dọc nếp gập hồi tháng 10. Apple không đề cập các trường hợp đó trong tài liệu mới, nên chưa thể quy nguyên nhân cho miếng dán.</p>"
+},
+{
   "id": "apple-revised-ios-27-4-beta",
   "type": "news",
   "sourceSite": "MacRumors",
