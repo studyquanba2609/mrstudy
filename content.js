@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-do-kich-thuoc-camera",
+  "type": "knowledge",
+  "title": "Ước lượng kích thước đồ vật bằng ứng dụng Đo trên iPhone",
+  "category": "Mẹo iPhone",
+  "description": "Đặt điểm đầu, điểm cuối hoặc để iPhone nhận hình chữ nhật, rồi chụp lại kết quả để ghi nhớ.",
+  "date": "2026-12-24",
+  "readTime": 2,
+  "tags": [
+    "iPhone",
+    "Đo",
+    "Measure"
+  ],
+  "image": "./assets/knowledge/iphone-measure.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về hai điểm đo trên một hộp chữ nhật",
+  "sources": [
+    {
+      "title": "Apple · Measure dimensions with iPhone · không ghi ngày công bố · đối chiếu 24/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iphd8ac2cfea/ios"
+    }
+  ],
+  "body": "<p>Ứng dụng Đo dùng camera iPhone để ước lượng kích thước đồ vật ở gần. Apple lưu ý kết quả là gần đúng. Vật có đường viền rõ, cách máy khoảng 0,5–3 mét giúp việc đo thuận lợi hơn.</p><h2>Đo giữa hai điểm</h2><p>Mở Đo, di chuyển camera chậm để quét khu vực. Đưa chấm giữa màn hình đến điểm bắt đầu, chạm nút thêm. Di chuyển đến điểm cuối và chạm thêm lần nữa để xem chiều dài. Có thể chụp ảnh số đo hoặc chọn Xóa để làm lại.</p><h2>Đo vật hình chữ nhật</h2><p>Khi nhận diện được các cạnh, ứng dụng hiển thị khung trắng quanh vật. Chạm khung hoặc nút thêm để xem kích thước, rồi dùng nút chụp để ghi lại. Không phải lần đưa camera nào cũng nhận được đường viền mong muốn.</p><h2>Cách dùng MRSTUDY đề xuất</h2><p>Có thể dùng để ghi kích thước sơ bộ của hộp hoặc khoảng trống trước khi sắp đồ. Khi cần đặt hàng vừa khít, cắt vật liệu hay xác nhận thông số sản phẩm, nên đo lại bằng thước phù hợp. Không ghi kết quả từ camera như kích thước đã kiểm định.</p><p>Đây là hướng dẫn biên tập từ tài liệu Apple, chưa phải thử nghiệm độ chính xác tại cửa hàng. Nguồn được đối chiếu ngày 24/12/2026. Ảnh là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "macbook-nhap-chinh-ta-giong-noi",
   "type": "knowledge",
   "title": "Nhập văn bản bằng giọng nói trên MacBook với Dictation",
