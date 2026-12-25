@@ -1,6 +1,30 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "leak-shows-iphone-18-18e-and-air-2-designs",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Ảnh mô hình hé lộ cách bố trí camera của iPhone 18, 18e và Air 2",
+  "description": "Ba mô hình đặt cạnh nhau cho thấy hai cách sắp xếp camera kép và một phiên bản dùng camera đơn.",
+  "date": "2026-12-25",
+  "sourceDate": "2026-12-24",
+  "readTime": 1,
+  "image": "./assets/news/leak-shows-iphone-18-18e-and-air-2-designs.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone 18, 18e và Air 2",
+  "tags": [
+    "iPhone",
+    "iPhone 18, 18e và Air 2"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 24/12/2026",
+      "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/"
+    }
+  ],
+  "body": "<p>Ngày 24/12/2026, MacRumors đăng ảnh do Sonny Dickson chia sẻ, trong đó ba mô hình được cho là iPhone 18, iPhone 18e và iPhone Air 2 nằm cạnh nhau. Điểm dễ nhận ra nhất là hướng bố trí hai camera sau. Trên mô hình iPhone 18, hai ống kính xếp dọc và nhô riêng khỏi mặt lưng. Mẫu Air 2 lại có hai ống kính nằm ngang trên phần gờ rộng ở đầu máy. Mô hình 18e ở giữa chỉ có một camera, với đèn flash và micro nằm bên phải. Ảnh này khác hình mô hình iPhone 18 trước đó của Dickson ở phần gờ quanh camera. Apple chưa xác nhận thiết kế thương mại của ba mẫu máy.</p>"
+},
+{
   "id": "screen-protectors-damage-iphone-duo-inner-display",
   "type": "news",
   "sourceSite": "MacRumors",

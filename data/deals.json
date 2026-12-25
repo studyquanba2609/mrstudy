@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-24T03:04:00Z",
+  "updatedAt": "2026-12-25T03:01:00Z",
   "items": [
+    {
+      "id": "deal-689697950-download",
+      "topicDate": "2026-12-25",
+      "name": "Salt & Pepper",
+      "kind": "download",
+      "summary": "Lưu công thức nấu ăn kèm nguyên liệu, cách làm, số phần, thời gian chuẩn bị và ảnh minh họa.",
+      "sourceUrl": "https://appdrop.rs/en/deal/salt-pepper-689697950",
+      "checkedAt": "2026-12-25T03:01:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/salt-pepper/id689697950?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-25T03:01:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/salt-pepper/id689697950?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-25T03:01:00Z"
+        }
+      ],
+      "icon": "./assets/deals/689697950.svg"
+    },
+    {
+      "id": "deal-1480168613-download",
+      "topicDate": "2026-12-25",
+      "name": "Single Origin - Coffee Timer",
+      "kind": "download",
+      "summary": "Canh thời gian từng lần rót nước khi pha cà phê, theo dõi khối lượng và nhiệt độ theo công thức.",
+      "sourceUrl": "https://appdrop.rs/en/deal/single-origin-coffee-timer-1480168613",
+      "checkedAt": "2026-12-25T03:01:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/single-origin-coffee-timer/id1480168613?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-25T03:01:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/single-origin-coffee-timer/id1480168613?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-25T03:01:00Z"
+        }
+      ],
+      "icon": "./assets/deals/1480168613.svg"
+    },
     {
       "id": "deal-386628906-download",
       "topicDate": "2026-12-24",
