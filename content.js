@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-nhan-ban-tep-truoc-khi-sua",
+  "type": "knowledge",
+  "title": "Tạo bản sao tài liệu trên iPad trước khi chỉnh sửa",
+  "category": "Mẹo iPad",
+  "description": "Dùng Nhân bản trong Tệp, đổi tên bản làm việc và kiểm tra đúng tệp trước khi sửa.",
+  "date": "2026-12-25",
+  "readTime": 2,
+  "tags": [
+    "iPad",
+    "Tệp",
+    "Nhân bản"
+  ],
+  "image": "./assets/knowledge/ipad-duplicate-file.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về tài liệu ban đầu và một bản làm việc",
+  "sources": [
+    {
+      "title": "Apple · Organize files and folders in Files on iPad · không ghi ngày công bố · đối chiếu 25/12/2026",
+      "url": "https://support.apple.com/en-lb/guide/ipad/ipadeb120505/ipados"
+    }
+  ],
+  "body": "<p>Khi cần sửa thử một tài liệu trên iPad, có thể tạo bản sao bằng ứng dụng Tệp trước khi mở trong ứng dụng chỉnh sửa. Cách này giúp giữ riêng bản nhận được và bản đang làm việc.</p><h2>Tạo bản sao trong Tệp</h2><p>Theo hướng dẫn Apple, mở Tệp và vào vị trí chứa tài liệu. Chạm giữ tệp rồi chọn Nhân bản (Duplicate). Nếu cần xử lý nhiều mục, chạm Chọn, đánh dấu các mục rồi dùng lệnh Nhân bản trên thanh công cụ. Một số lệnh có thể không xuất hiện tùy mục đang chọn.</p><h2>Đổi tên để nhận ra bản làm việc</h2><p>Chạm giữ bản sao rồi chọn Đổi tên (Rename). MRSTUDY đề xuất thêm ngày hoặc mục đích, chẳng hạn “Bao-cao-ban-sua-25-12”, sau đó mở đúng bản này để làm việc. Trước khi sửa nhiều nội dung, kiểm tra lại tên tệp đang mở. Tên gợi ý là cách tổ chức của MRSTUDY, không phải quy tắc bắt buộc của Apple.</p><h2>Nhân bản dùng được trong tình huống nào?</h2><p>Có thể tạo một bản để điền thử biểu mẫu, sửa nội dung dự thảo hoặc gửi một phiên bản riêng cho người khác. Lệnh Nhân bản chỉ tạo thêm bản tệp. Khả năng sửa nội dung vẫn phụ thuộc định dạng và ứng dụng mở nó.</p><h2>Giữ bản gốc có chủ đích</h2><p>MRSTUDY đề xuất mở lại bản ban đầu để kiểm tra trước khi xóa những bản làm thử. Bản sao trong cùng vị trí lưu trữ không thay thế một phương án sao lưu độc lập cho dữ liệu quan trọng. Đây là gợi ý sử dụng và tổ chức tài liệu, chưa phải kết quả kiểm nghiệm tại cửa hàng.</p><p>Nguồn Apple được đối chiếu ngày 25/12/2026. Tên lệnh có thể thay đổi theo ngôn ngữ giao diện. Ảnh là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "iphone-do-kich-thuoc-camera",
   "type": "knowledge",
   "title": "Ước lượng kích thước đồ vật bằng ứng dụng Đo trên iPhone",
