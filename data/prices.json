@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:01:00Z",
+  "updatedAt": "2026-12-25T07:04:00Z",
   "items": [
     {
       "name": "Duo 256G Night VN - Full VAT",
@@ -31,11 +31,11 @@
     {
       "name": "Duo 256G White - VN",
       "category": "phone",
-      "price": null,
+      "price": 61200000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "VN",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "Duo 256G White - VN cũ 99%",
@@ -346,11 +346,11 @@
     {
       "name": "18 PM - 256G Black X/A (VN)",
       "category": "phone",
-      "price": 39000000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "18 PM - 256G Silver X/A (VN)",
@@ -364,20 +364,20 @@
     {
       "name": "18 PM - 256G BLUE X/A (VN)",
       "category": "phone",
-      "price": 39100000,
-      "status": "Chưa Active",
-      "sim": "1 sim",
-      "origin": "VN",
-      "availability": "priced"
-    },
-    {
-      "name": "18 PM - 256G RED X/A (VN)",
-      "category": "phone",
       "price": null,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
       "availability": "unavailable"
+    },
+    {
+      "name": "18 PM - 256G RED X/A (VN)",
+      "category": "phone",
+      "price": 39200000,
+      "status": "Chưa Active",
+      "sim": "1 sim",
+      "origin": "VN",
+      "availability": "priced"
     },
     {
       "name": "18 PM - 256G Silver X/A (VN)",
@@ -544,11 +544,11 @@
     {
       "name": "18 PM - 512G RED X/A (VN)",
       "category": "phone",
-      "price": 45300000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "18 PM - 512G Silver X/A (VN)",
@@ -1282,11 +1282,11 @@
     {
       "name": "17 PM - 256G Cam ZP (VN)",
       "category": "phone",
-      "price": null,
+      "price": 32500000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "17 PM - 256G Silver ZP (VN)",
@@ -2965,11 +2965,11 @@
     {
       "name": "Mini 8 (A20 Pro) - WF 128G - MIDNIGHT VN - MJ6F4ZA Full VAT",
       "category": "device",
-      "price": 19500000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "",
       "origin": "",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "Mini 8 (A20 Pro) - WF 128G - STARLIGHT VN - MJ6J4ZA Full VAT",
@@ -4612,10 +4612,64 @@
     {
       "name": "18 PM - 256G BLUE X/A (VN)",
       "category": "phone",
-      "price": 38000000,
+      "price": null,
       "status": "Actived 21/12",
       "sim": "1 sim",
       "origin": "VN",
+      "availability": "unavailable"
+    },
+    {
+      "name": "16 Plus - 128G Pink VN",
+      "category": "phone",
+      "price": 23700000,
+      "status": "Chưa Active",
+      "sim": "",
+      "origin": "",
+      "availability": "priced"
+    },
+    {
+      "name": "AW S12 GPS 42mm BLACK – BLACK S/M VN – MJEA4SA - Full VAT",
+      "category": "device",
+      "price": 10500000,
+      "status": "Chưa Active",
+      "sim": "",
+      "origin": "",
+      "availability": "priced"
+    },
+    {
+      "name": "AW S12 GPS 42mm LIGHT GOLD – SAND S/M VN – MJED4SA - Full VAT",
+      "category": "device",
+      "price": 10500000,
+      "status": "Chưa Active",
+      "sim": "",
+      "origin": "",
+      "availability": "priced"
+    },
+    {
+      "name": "AW S12 GPS 42mm SPACE GREY – BLUE S/M VN – MJE74SA - Full VAT",
+      "category": "device",
+      "price": 10500000,
+      "status": "Chưa Active",
+      "sim": "",
+      "origin": "",
+      "availability": "priced"
+    },
+    {
+      "name": "AW S12 GPS 42mm BRONZE – BRONZE MILANESE LOOP VN – MKDC4SA - Full VAT",
+      "category": "device",
+      "price": 12200000,
+      "status": "Chưa Active",
+      "sim": "",
+      "origin": "",
+      "availability": "priced"
+    },
+    {
+      "name": "AW S12 GPS 46mm DARK BRONZE – Xanh Ô Liu S/M VN – MJEQ4SA - Full VAT",
+      "category": "device",
+      "price": 11900000,
+      "status": "Chưa Active",
+      "sim": "",
+      "origin": "",
       "availability": "priced"
     }
   ]
