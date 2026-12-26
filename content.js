@@ -8,6 +8,52 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-finder-sap-xep-nhom-tep",
+  "type": "knowledge",
+  "title": "Sắp xếp và nhóm tệp trong Finder trên MacBook",
+  "category": "Mẹo MacBook",
+  "description": "Đổi thứ tự danh sách, chia nhóm và giữ thư mục ở đầu để tìm tệp thuận tiện hơn.",
+  "date": "2026-12-26",
+  "readTime": 2,
+  "tags": [
+    "MacBook",
+    "Finder",
+    "Tệp"
+  ],
+  "image": "./assets/knowledge/macbook-finder-sap-xep-nhom-tep.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về sắp xếp và nhóm tệp trong finder trên macbook",
+  "sources": [
+    {
+      "title": "Apple · Sort and arrange items in the Finder on Mac · không ghi ngày công bố · đối chiếu 26/12/2026",
+      "url": "https://support.apple.com/en-ke/guide/mac-help/mchlp1745/mac"
+    }
+  ],
+  "body": "<p>Khi thư mục có nhiều tài liệu, cách hiển thị phù hợp giúp tìm tệp nhanh hơn. Finder cho phép chọn thứ tự sắp xếp và chia các mục thành nhóm ngay trong cửa sổ đang xem.</p><h2>Đổi thứ tự trong danh sách</h2><p>Theo Apple, mở Finder, chọn Xem (View), rồi Hiển thị tùy chọn xem (Show View Options). Trong Sort By, chọn tiêu chí như tên hoặc ngày sửa đổi. Ở chế độ Danh sách, có thể bấm tên cột để sắp xếp, bấm lại để đảo chiều.</p><h2>Chia nhóm hoặc giữ thư mục ở đầu</h2><p>Bấm nút Group trên thanh công cụ rồi chọn tiêu chí như ngày tạo hoặc kích thước. Nếu muốn thư mục nằm trước khi sắp theo tên, mở Finder, chọn Settings, vào Advanced và bật In windows when sorting by name trong phần Keep folders on top.</p><p>Apple cho biết thiết lập sắp xếp của một thư mục được giữ đến khi bạn thay đổi. Vì vậy, lần mở lại có thể vẫn theo tiêu chí vừa chọn.</p><h2>Cách dùng MRSTUDY đề xuất</h2><p>Với thư mục nhận tài liệu hằng ngày, thử sắp theo ngày sửa đổi để xem tệp vừa làm việc. Với kho tài liệu theo khách hàng, sắp theo tên và giữ thư mục ở đầu có thể thuận tiện hơn. Đây là gợi ý tổ chức, chưa phải kết quả đo thời gian thao tác tại cửa hàng.</p><p>Hãy kiểm tra tên cột và chiều sắp xếp trước khi cho rằng tệp đã biến mất. Bài được biên soạn từ tài liệu Apple, đối chiếu ngày 26/12/2026. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
+  "id": "iphone-chinh-do-sang-den-pin",
+  "type": "knowledge",
+  "title": "Chỉnh độ sáng đèn pin iPhone trong Trung tâm điều khiển",
+  "category": "Mẹo iPhone",
+  "description": "Nhấn giữ nút đèn pin để chọn mức sáng phù hợp với việc đang làm.",
+  "date": "2026-12-26",
+  "readTime": 2,
+  "tags": [
+    "iPhone",
+    "Đèn pin",
+    "Trung tâm điều khiển"
+  ],
+  "image": "./assets/knowledge/iphone-chinh-do-sang-den-pin.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về chỉnh độ sáng đèn pin iphone trong trung tâm điều khiển",
+  "sources": [
+    {
+      "title": "Apple · Turn the flashlight on or off · công bố 17/11/2026 · đối chiếu 26/12/2026",
+      "url": "https://support.apple.com/en-us/105001"
+    }
+  ],
+  "body": "<p>Đèn flash phía sau iPhone có thể dùng như đèn pin. Ngoài bật và tắt nhanh, bạn còn có thể điều chỉnh độ sáng ngay trong Trung tâm điều khiển.</p><h2>Mở thanh chỉnh độ sáng</h2><p>Theo Apple, với iPhone có Face ID, vuốt xuống từ góc trên bên phải. Với iPhone có nút Home, vuốt lên từ cạnh dưới. Nhấn giữ nút Đèn pin, rồi kéo thanh trượt lên hoặc xuống để chọn độ sáng. Chạm nút Đèn pin để bật hoặc tắt.</p><h2>Nếu chưa có nút đèn pin</h2><p>Trong giao diện hiện hành được Apple hướng dẫn, mở Trung tâm điều khiển, chạm giữ vùng trống, chọn Thêm điều khiển (Add a Control), rồi chọn Đèn pin. Tên lệnh và bố cục có thể khác theo ngôn ngữ hoặc phiên bản iOS.</p><h2>Phân biệt mức sáng và vùng chiếu</h2><p>Apple có hướng dẫn riêng để thay đổi vùng chiếu qua Dynamic Island trên thiết bị hỗ trợ. Bài này dùng thanh độ sáng trong Trung tâm điều khiển, nên người dùng iPhone 13 hoặc iPhone 14 bản thường có thể làm theo mà không cần thao tác Dynamic Island.</p><h2>Cách dùng MRSTUDY đề xuất</h2><p>Chọn mức sáng vừa đủ để soi đồ vật gần hoặc tìm vật nhỏ trong góc tối. Sau khi dùng, tắt đèn để tránh để sáng ngoài ý muốn. Không dùng ánh đèn điện thoại để đánh giá chính xác màu linh kiện hay chất lượng màn hình.</p><p>Các gợi ý sử dụng là biên tập của MRSTUDY, chưa phải kiểm nghiệm tại cửa hàng. Nguồn Apple công bố 17/11/2026, đối chiếu 26/12/2026. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "ipad-nhan-ban-tep-truoc-khi-sua",
   "type": "knowledge",
   "title": "Tạo bản sao tài liệu trên iPad trước khi chỉnh sửa",
