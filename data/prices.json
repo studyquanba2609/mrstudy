@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:04:00Z",
+  "updatedAt": "2026-12-26T07:04:30Z",
   "items": [
     {
       "name": "Duo 256G Night VN - Full VAT",
@@ -31,7 +31,7 @@
     {
       "name": "Duo 256G White - VN",
       "category": "phone",
-      "price": 60700000,
+      "price": 61200000,
       "status": "Chưa Active",
       "sim": "E sim",
       "origin": "VN",
@@ -121,11 +121,11 @@
     {
       "name": "Duo 512G Night VN",
       "category": "phone",
-      "price": null,
+      "price": 68200000,
       "status": "EK => h nay",
       "sim": "E sim",
       "origin": "VN",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "Duo 512G Night VN",
@@ -346,16 +346,16 @@
     {
       "name": "18 PM - 256G Black X/A (VN)",
       "category": "phone",
-      "price": null,
+      "price": 39000000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "18 PM - 256G Silver X/A (VN)",
       "category": "phone",
-      "price": 39100000,
+      "price": 39000000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
@@ -544,11 +544,11 @@
     {
       "name": "18 PM - 512G RED X/A (VN)",
       "category": "phone",
-      "price": null,
+      "price": 45400000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "18 PM - 512G Silver X/A (VN)",
@@ -958,7 +958,7 @@
     {
       "name": "18 Pro - 256G RED X/A (VN)",
       "category": "phone",
-      "price": 37000000,
+      "price": 36900000,
       "status": "Chưa Active",
       "sim": "1 sim",
       "origin": "VN",
@@ -2965,11 +2965,11 @@
     {
       "name": "Mini 8 (A20 Pro) - WF 128G - MIDNIGHT VN - MJ6F4ZA Full VAT",
       "category": "device",
-      "price": null,
+      "price": 20000000,
       "status": "Chưa Active",
       "sim": "",
       "origin": "",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "Mini 8 (A20 Pro) - WF 128G - STARLIGHT VN - MJ6J4ZA Full VAT",
@@ -3109,11 +3109,11 @@
     {
       "name": "iPad Gen 11- WF 128G – VÀNG VN MD4D4ZA - Full VAT",
       "category": "device",
-      "price": null,
+      "price": 12700000,
       "status": "Chưa Active",
       "sim": "",
       "origin": "",
-      "availability": "unavailable"
+      "availability": "priced"
     },
     {
       "name": "iPad Gen 11- WF 128G - BLUE VN - MD4A4ZA",
@@ -3127,11 +3127,11 @@
     {
       "name": "iPad Gen 11- WF 128G -SILVE VN - MD3Y4ZA",
       "category": "device",
-      "price": 11400000,
+      "price": null,
       "status": "Chưa Active",
       "sim": "",
       "origin": "",
-      "availability": "priced"
+      "availability": "unavailable"
     },
     {
       "name": "iPad Gen 11- WF 128G - PINK VN - MD4E4ZA",
@@ -4252,7 +4252,7 @@
     {
       "name": "Series 12 GPS 42mm Dark Bronze - Xanh Ô Liu S/M VN - MJEF4SA",
       "category": "device",
-      "price": 9900000,
+      "price": 9700000,
       "status": "Chưa Active",
       "sim": "",
       "origin": "",
@@ -4679,6 +4679,60 @@
       "status": "Actived 01/12",
       "sim": "E sim",
       "origin": "VN",
+      "availability": "priced"
+    },
+    {
+      "name": "Duo 512G White VN",
+      "category": "phone",
+      "price": 68200000,
+      "status": "EK => h nay",
+      "sim": "E sim",
+      "origin": "VN",
+      "availability": "priced"
+    },
+    {
+      "name": "18 PM - 512G Silver X/A (VN)",
+      "category": "phone",
+      "price": 44000000,
+      "status": "Actived 25/12",
+      "sim": "1 sim",
+      "origin": "VN",
+      "availability": "priced"
+    },
+    {
+      "name": "18 PM - 512G Silver X/A (VN)",
+      "category": "phone",
+      "price": 43900000,
+      "status": "Actived 24/12",
+      "sim": "1 sim",
+      "origin": "VN",
+      "availability": "priced"
+    },
+    {
+      "name": "18 PM - 2TB Silver X/A (VN)",
+      "category": "phone",
+      "price": 76000000,
+      "status": "EK => h nay",
+      "sim": "1 sim",
+      "origin": "VN",
+      "availability": "priced"
+    },
+    {
+      "name": "18 PM - 2TB RED X/A (VN)",
+      "category": "phone",
+      "price": 76000000,
+      "status": "EK => h nay",
+      "sim": "1 sim",
+      "origin": "VN",
+      "availability": "priced"
+    },
+    {
+      "name": "42mm GPS – Jet Black / Dây Black Sp Band (S/M) – MEQT4SA",
+      "category": "device",
+      "price": 8200000,
+      "status": "Chưa Active",
+      "sim": "",
+      "origin": "",
       "availability": "priced"
     }
   ]
