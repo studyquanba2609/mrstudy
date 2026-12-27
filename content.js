@@ -8,6 +8,50 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-safari-website-yeu-thich",
+  "type": "knowledge",
+  "title": "Lưu website yêu thích trong Safari trên iPad",
+  "category": "Mẹo iPad",
+  "description": "Đưa trang thường dùng vào Favorites và bật thanh yêu thích để mở lại thuận tiện.",
+  "date": "2026-12-27",
+  "readTime": 2,
+  "tags": [
+    "iPad",
+    "Mẹo sử dụng"
+  ],
+  "image": "./assets/knowledge/ipad-safari-website-yeu-thich.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về lưu website yêu thích trong safari trên ipad",
+  "sources": [
+    {
+      "title": "Apple · Bookmark a website as a favorite in Safari on iPad · không ghi ngày công bố · đối chiếu 27/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/ipad/ipad14143b15/27/ipados/27"
+    }
+  ],
+  "body": "<p>Với website cần ghé lại thường xuyên, Favorites trong Safari giúp bạn giữ đường dẫn ở nơi dễ mở. Có thể đổi tên mục đã lưu cho ngắn, dễ nhận biết.</p><h2>Thêm trang đang xem</h2><p>Theo hướng dẫn Apple cho iPadOS 27, mở website trong Safari, chạm nút Chia sẻ bên phải ô tìm kiếm, chọn Xem thêm (View More), rồi Thêm vào mục ưa thích (Add to Favorites).</p><h2>Sửa tên và bật thanh yêu thích</h2><p>Mở thanh bên Safari, chọn Dấu trang (Bookmarks), rồi Favorites. Nhấn giữ mục cần sửa, chọn Edit, nhập tên và lưu. Muốn bỏ một mục, nhấn giữ rồi chọn Delete. Để hiện thanh yêu thích, mở Cài đặt, vào Ứng dụng, chọn Safari và bật Show Favorites Bar.</p><h2>Cách dùng MRSTUDY đề xuất</h2><p>Chỉ giữ vài trang công việc cần mở hằng ngày và đặt tên dễ phân biệt. Sau khi lưu, mở lại một lần để kiểm tra đúng trang mong muốn. Đây là gợi ý tổ chức của MRSTUDY, chưa phải kết quả kiểm nghiệm tại cửa hàng.</p><p>Tên lệnh có thể khác theo ngôn ngữ và phiên bản hệ điều hành. Bài dựa trên tài liệu Apple không ghi ngày công bố, đối chiếu 27/12/2026. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
+  "id": "macbook-chon-ung-dung-mo-tep",
+  "type": "knowledge",
+  "title": "Chọn ứng dụng mở tệp trên MacBook và đổi mặc định theo loại",
+  "category": "Mẹo MacBook",
+  "description": "Dùng Open With cho một lần mở hoặc Get Info để đổi ứng dụng cho cả loại tệp.",
+  "date": "2026-12-27",
+  "readTime": 2,
+  "tags": [
+    "MacBook",
+    "Mẹo sử dụng"
+  ],
+  "image": "./assets/knowledge/macbook-chon-ung-dung-mo-tep.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về chọn ứng dụng mở tệp trên macbook và đổi mặc định theo loại",
+  "sources": [
+    {
+      "title": "Apple · Choose an app to open a file on Mac · không ghi ngày công bố · đối chiếu 27/12/2026",
+      "url": "https://support.apple.com/en-bh/guide/mac-help/mh35597/mac"
+    }
+  ],
+  "body": "<p>Khi một tài liệu mở bằng ứng dụng chưa phù hợp, Finder cho phép chọn lại ứng dụng. Phạm vi thay đổi tùy thao tác bạn dùng.</p><h2>Mở thử bằng ứng dụng khác</h2><p>Theo Apple, chọn tệp trong Finder, vào File, chọn Open With rồi chọn ứng dụng. Bạn cũng có thể giữ Control khi bấm tệp để mở menu Open With. Cách này dùng cho lần mở đó.</p><h2>Đổi cho cả loại tệp</h2><p>Chọn một tệp, vào File rồi Get Info. Trong cửa sổ thông tin, mở phần Open with, chọn ứng dụng và bấm Change All nếu muốn áp dụng cho mọi tệp cùng loại. Apple lưu ý bỏ qua Change All khi chỉ muốn thay đổi tệp đang chọn.</p><h2>Khi ứng dụng vẫn không mở được</h2><p>Apple cho biết tệp có thể hỏng hoặc ứng dụng không nhận định dạng đó. Có thể thử mở bằng ứng dụng khác.</p><h2>Cách dùng MRSTUDY đề xuất</h2><p>Hãy mở thử một tài liệu mẫu trước khi đổi mặc định cho cả loại. Sau đó đóng và mở lại tệp để kiểm tra lựa chọn. Đây là đề xuất thao tác của MRSTUDY, chưa phải kiểm nghiệm tại cửa hàng.</p><p>Nguồn Apple không ghi ngày công bố, đối chiếu 27/12/2026. Tên lệnh tùy ngôn ngữ macOS. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "macbook-finder-sap-xep-nhom-tep",
   "type": "knowledge",
   "title": "Sắp xếp và nhóm tệp trong Finder trên MacBook",
