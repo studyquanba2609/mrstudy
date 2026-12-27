@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-25T03:01:00Z",
+  "updatedAt": "2026-12-27T03:04:30Z",
   "items": [
+    {
+      "id": "deal-6444596296-download",
+      "topicDate": "2026-12-27",
+      "kind": "download",
+      "name": "MakeItHome - Screen extender",
+      "summary": "Tiện ích macOS giúp chuyển nhanh giữa các ứng dụng thường dùng bằng chuột. Miễn phí tải ở vùng Mỹ, vùng Việt Nam vẫn tính phí.",
+      "sourceUrl": "https://appdrop.rs/en/deal/makeithome-screen-extender-6444596296",
+      "checkedAt": "2026-12-27T03:04:30Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/makeithome-screen-extender/id6444596296?mt=12&uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-27T03:04:30Z"
+        }
+      ],
+      "icon": "./assets/deals/6444596296.svg"
+    },
     {
       "id": "deal-689697950-download",
       "topicDate": "2026-12-25",

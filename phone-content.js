@@ -1,6 +1,30 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "apple-plans-four-iphone-duo-upgrades",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "iPhone Duo có thể phải chờ đến thế hệ thứ ba để có Face ID",
+  "description": "Apple được cho là đang thử Face ID ở màn hình ngoài và cân nhắc thêm camera tele cho iPhone Duo.",
+  "date": "2026-12-27",
+  "sourceDate": "2026-12-26",
+  "readTime": 1,
+  "image": "./assets/news/apple-plans-four-iphone-duo-upgrades.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về điện thoại gập và nhận diện khuôn mặt",
+  "tags": [
+    "iPhone Duo",
+    "Face ID"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 26/12/2026",
+      "url": "https://www.macrumors.com/2026/12/26/apple-plans-four-iphone-duo-upgrades/"
+    }
+  ],
+  "body": "<p>Ngày 26/12/2026, MacRumors dẫn thông tin từ Mark Gurman của Bloomberg về bốn thay đổi Apple đang hướng tới cho dòng iPhone Duo. Ngoài thiết kế mỏng và nhẹ hơn, hãng được cho là muốn bổ sung camera tele, nút Tác vụ và Face ID. Các nâng cấp này có thể trải qua nhiều thế hệ, với mục tiêu hoàn thiện vào đời Duo 3. Riêng Face ID đã xuất hiện trên màn hình ngoài của một số nguyên mẫu Duo 2, theo Gurman. Tuy nhiên, đến giữa tháng 11, nhóm phát triển còn rất ít thời gian để hoàn tất tính năng này cho thế hệ thứ hai. Người dùng có thể phải chờ đến Duo 3. Apple chưa xác nhận lộ trình trên.</p>"
+},
+{
   "id": "leak-shows-iphone-18-18e-and-air-2-designs",
   "type": "news",
   "sourceSite": "MacRumors",
