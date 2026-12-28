@@ -1,6 +1,54 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-duo-2-will-get-iphone-18-pro-style-camera",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Cụm camera iPhone Duo 2 có thể giống iPhone 18 Pro",
+  "description": "Nguồn tin thay đổi cách mô tả cụm camera nhưng chưa xác nhận có ống kính tele.",
+  "date": "2026-12-28",
+  "sourceDate": "2026-12-27",
+  "readTime": 1,
+  "image": "./assets/news/iphone-duo-2-will-get-iphone-18-pro-style-camera.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Cụm camera iPhone Duo 2 có thể giống iPhone 18 Pro",
+  "tags": [
+    "iPhone Duo 2",
+    "Tin đồn"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 27/12/2026",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/"
+    }
+  ],
+  "body": "<p>Ngày 27/12/2026, MacRumors cho biết tài khoản Fixed Focus Digital trên Weibo tỏ ra tự tin hơn về khả năng iPhone Duo 2 sẽ có cụm camera sau tương tự iPhone 18 Pro. Điểm đáng chú ý nằm ở cách nguồn tin mô tả bộ phận này.</p><p>Hai ngày trước, người đăng chỉ so sánh hình dáng phần gờ camera trên một nguyên mẫu còn có thể thay đổi. Lần này, họ đề cập đến cả cụm camera. Cách gọi rộng hơn vẫn chưa đủ để kết luận hai máy dùng chung cảm biến. Nguồn tin cũng chưa nói mẫu điện thoại gập sẽ có camera tele riêng hay máy quét LiDAR. Apple chưa xác nhận thông tin này.</p>"
+},
+{
+  "id": "iphone-20-pro-to-be-wider-with-bigger-battery",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "iPhone 20 Pro và Pro Max có thể rộng hơn và dùng pin lớn hơn",
+  "description": "Tin đồn mới đề cập đến chiều ngang thân máy nhưng chưa cho biết dung lượng pin cụ thể.",
+  "date": "2026-12-28",
+  "sourceDate": "2026-12-27",
+  "readTime": 1,
+  "image": "./assets/news/iphone-20-pro-to-be-wider-with-bigger-battery.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · iPhone 20 Pro và Pro Max có thể rộng hơn và dùng pin lớn hơn",
+  "tags": [
+    "iPhone 20 Pro",
+    "Tin đồn"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 27/12/2026",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"
+    }
+  ],
+  "body": "<p>Ngày 27/12/2026, MacRumors dẫn bài đăng trên Weibo của Fixed Focus Digital cho rằng Apple có thể tăng nhẹ chiều ngang của cả iPhone 20 Pro lẫn iPhone 20 Pro Max. Hai mẫu máy cũng được dự đoán sẽ có pin dung lượng lớn hơn thế hệ trước.</p><p>Thân máy rộng hơn có thể dành thêm chỗ cho màn hình. Hồi tháng 8, một nguồn khác là Digital Chat Station từng nói Apple thử nghiệm màn hình 6,4 inch cho bản Pro và 7 inch cho bản Pro Max. Đây là các kích thước thử nghiệm. Apple chưa xác nhận thiết kế cuối cùng và hiện chưa có số liệu để kết luận thời lượng sử dụng sẽ tăng bao nhiêu.</p>"
+},
+{
   "id": "apple-plans-four-iphone-duo-upgrades",
   "type": "news",
   "sourceSite": "MacRumors",

@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-27T03:04:30Z",
+  "updatedAt": "2026-12-28T03:01:08Z",
   "items": [
+    {
+      "id": "deal-1641510005-download",
+      "topicDate": "2026-12-28",
+      "kind": "download",
+      "name": "BAST: Battery Status",
+      "summary": "BAST đọc nhật ký phân tích của thiết bị để hiển thị số chu kỳ sạc và thông tin pin. Miễn phí tải tại Mỹ.",
+      "sourceUrl": "https://appdrop.rs/en/deal/bast-battery-status-1641510005",
+      "checkedAt": "2026-12-28T03:01:08Z",
+      "regions": [
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/bast-battery-status/id1641510005?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-28T03:01:08Z"
+        }
+      ],
+      "icon": "./assets/deals/1641510005.svg"
+    },
+    {
+      "id": "deal-6758896883-download",
+      "topicDate": "2026-12-28",
+      "kind": "download",
+      "name": "airosphere: breathe your way",
+      "summary": "Ứng dụng hướng dẫn tập thở theo nhịp. Miễn phí tải tại Việt Nam và Mỹ.",
+      "sourceUrl": "https://appdrop.rs/en/deal/airosphere-breathe-your-way-6758896883",
+      "checkedAt": "2026-12-28T03:01:08Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/airosphere-breathe-your-way/id6758896883?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-28T03:01:08Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/airosphere-breathe-your-way/id6758896883?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-28T03:01:08Z"
+        }
+      ],
+      "icon": "./assets/deals/6758896883.svg"
+    },
     {
       "id": "deal-6444596296-download",
       "topicDate": "2026-12-27",
