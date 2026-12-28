@@ -8,6 +8,50 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-reachability-ha-noi-dung-man-hinh",
+  "type": "knowledge",
+  "title": "Dùng Reachability để chạm phần trên màn hình iPhone bằng một tay",
+  "category": "Mẹo iPhone",
+  "description": "Hạ phần nội dung phía trên xuống gần ngón cái trên iPhone 13, 14 và các máy Face ID phù hợp.",
+  "date": "2026-12-28",
+  "readTime": 2,
+  "tags": [
+    "iPhone",
+    "Mẹo sử dụng"
+  ],
+  "image": "./assets/knowledge/iphone-reachability-ha-noi-dung-man-hinh.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về dùng reachability để chạm phần trên màn hình iphone bằng một tay",
+  "sources": [
+    {
+      "title": "Apple · Reach the top of the iPhone screen with one hand · không ghi ngày công bố · đối chiếu 28/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iph145eba8e9/27/ios/27"
+    }
+  ],
+  "body": "<p>Khi cầm iPhone dọc bằng một tay, nút ở đầu màn hình có thể nằm ngoài tầm ngón cái. Reachability giúp đưa phần nội dung đó xuống gần hơn. Bài này hướng dẫn thao tác trên iPhone Face ID dạng thông thường, như iPhone 13 và iPhone 14.</p><h2>Bật tính năng</h2><p>Theo Apple, mở Cài đặt, chọn Trợ năng, vào Cảm ứng rồi bật Tầm với (Reachability). Tên hiển thị có thể khác theo ngôn ngữ máy.</p><h2>Hạ nội dung và trở lại bình thường</h2><p>Vuốt xuống ngay tại cạnh dưới màn hình để hạ phần phía trên. Khi muốn trở về toàn màn hình, chạm vào nửa trên màn hình. Hướng dẫn này dành cho lúc cầm máy theo chiều dọc.</p><h2>Cách dùng MRSTUDY đề xuất</h2><p>Thử trước trên một màn hình không có thao tác quan trọng để làm quen vị trí bắt đầu vuốt. Khi đã quen, dùng tính năng lúc cần chạm nút ở góc trên mà vẫn giữ tư thế cầm chắc. Đây là gợi ý sử dụng của MRSTUDY, chưa phải kiểm nghiệm tại cửa hàng.</p><p>Tài liệu Apple có thao tác riêng cho iPhone Duo và iPhone SE. Không áp dụng cử chỉ trong bài này cho mọi model. Nguồn không ghi ngày công bố, đối chiếu 28/12/2026. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
+  "id": "ipad-an-hien-trang-man-hinh-chinh",
+  "type": "knowledge",
+  "title": "Ẩn và hiện lại trang Màn hình chính trên iPad",
+  "category": "Mẹo iPad",
+  "description": "Giữ vài trang ứng dụng cần dùng và tìm những ứng dụng còn lại trong Thư viện ứng dụng.",
+  "date": "2026-12-28",
+  "readTime": 2,
+  "tags": [
+    "iPad",
+    "Mẹo sử dụng"
+  ],
+  "image": "./assets/knowledge/ipad-an-hien-trang-man-hinh-chinh.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về ẩn và hiện lại trang màn hình chính trên ipad",
+  "sources": [
+    {
+      "title": "Apple · Find and use your apps in App Library on iPad · không ghi ngày công bố · đối chiếu 28/12/2026",
+      "url": "https://support.apple.com/en-euro/guide/ipad/ipad9d0fc0d4/27/ipados/27"
+    }
+  ],
+  "body": "<p>Nếu iPad có nhiều trang biểu tượng, bạn có thể ẩn bớt trang ít dùng. Apple cho biết ứng dụng vẫn có thể tìm trong Thư viện ứng dụng, kể cả khi đã được đưa khỏi Màn hình chính.</p><h2>Chọn trang muốn hiển thị</h2><p>Chạm giữ nền Màn hình chính đến khi các biểu tượng rung. Chạm dãy dấu chấm phía dưới để xem hình thu nhỏ của các trang. Bỏ dấu chọn dưới trang muốn ẩn, rồi chạm Xong. Để hiện lại, lặp thao tác và đánh dấu chọn trang đó.</p><h2>Tìm ứng dụng sau khi ẩn trang</h2><p>Vuốt sang trái qua hết các trang Màn hình chính để tới Thư viện ứng dụng. Chạm ô tìm kiếm phía trên và nhập tên ứng dụng. Bạn cũng có thể mở Thư viện ứng dụng từ nút ngoài cùng bên phải Dock.</p><h2>Cách sắp xếp MRSTUDY đề xuất</h2><p>Trước tiên chỉ ẩn một trang ít dùng, sau đó thử tìm một ứng dụng trên trang vừa ẩn. Khi đã quen cách mở lại, hãy quyết định có cần ẩn thêm. Giữ các ứng dụng công việc thường xuyên dùng ở trang dễ tiếp cận. Đây là gợi ý tổ chức của MRSTUDY, chưa phải kiểm nghiệm tại cửa hàng.</p><p>Bài dựa trên hướng dẫn iPadOS 27 của Apple, không ghi ngày công bố, đối chiếu 28/12/2026. Tên lệnh có thể khác theo ngôn ngữ. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "ipad-safari-website-yeu-thich",
   "type": "knowledge",
   "title": "Lưu website yêu thích trong Safari trên iPad",
