@@ -1724,38 +1724,38 @@ window.MRSTUDY_DATA.articles.unshift(...[
     ]
   },
   {
-    "id": "iphone-14-sac-khong-day-duoc-khong-nhan-lightning",
-    "type": "repair",
-    "sourceSite": "Apple Support",
-    "category": "Hướng dẫn sửa chữa iPhone",
-    "title": "iPhone 14 sạc không dây được nhưng không nhận cáp Lightning",
-    "description": "Đổi từng phụ kiện, thử riêng hai đường sạc và xác định khi nào cần kiểm tra cổng Lightning.",
-    "date": "2026-11-19",
-    "sourceDate": "2026-11-04",
-    "readTime": 3,
-    "image": "./assets/editorial/iphone-14-sac-khong-day-duoc-khong-nhan-lightning.svg",
-    "imageAlt": "Minh họa gốc MRSTUDY về thử riêng sạc Lightning và sạc không dây trên iPhone 14",
-    "tags": [
-      "iPhone 14",
-      "Lightning",
-      "Sạc không vào"
-    ],
-    "body": "<p>Với iPhone 14 bản thường, sạc không dây vẫn hoạt động nhưng cắm Lightning không nhận là dấu hiệu cần kiểm tra đường sạc có dây. Cáp, bộ nguồn, bụi trong cổng hoặc đầu nối hư hỏng đều cần được xem xét.</p>\n<h2>Đổi từng phụ kiện để so sánh</h2>\n<p>Dùng cáp Lightning tương thích và bộ nguồn đã biết hoạt động, cắm trực tiếp vào ổ điện. Thay lần lượt cáp rồi bộ nguồn, thử cả hai chiều đầu Lightning. Nếu lỗi chỉ đi theo một cáp, hãy xử lý phụ kiện đó trước. Tránh tiếp tục dùng cáp rách, đầu cắm biến dạng hoặc bộ nguồn hỏng.</p>\n<h2>Thử riêng sạc có dây và không dây</h2>\n<p>Rút cáp khỏi iPhone trước khi đặt máy lên đế sạc không dây. Quan sát biểu tượng sạc và mức pin qua một khoảng thời gian, thay vì chỉ dựa vào tiếng báo lúc kết nối. Theo Apple, khi cắm cả hai đường cùng lúc, máy ưu tiên đường có dây. Vì vậy, phép thử cần tách riêng để tránh kết quả gây nhầm.</p>\n<h2>Kiểm tra cổng và bảo vệ dữ liệu</h2>\n<p>Rút mọi cáp và tắt máy trước khi quan sát cổng dưới ánh sáng tốt. Nếu thấy bụi, Apple hướng dẫn dùng bàn chải nhỏ, phi kim, lông mềm, sạch và khô. Không dùng khí nén hoặc để chất lỏng lọt vào cổng. Khi có cảnh báo chất lỏng, ngừng thử sạc có dây. Nếu máy còn hoạt động ổn định, sao lưu dữ liệu trước khi giao sửa.</p>\n<h2>Khi nào cần mở máy?</h2>\n<p>Nếu nhiều bộ cáp, nguồn tốt đều không nhận nhưng sạc không dây vẫn được, nhờ kỹ thuật viên kiểm tra cổng Lightning và kết nối bên trong theo tài liệu đúng model. Kết quả này chưa xác định được linh kiện hỏng cụ thể. Khi mở máy phải tuân thủ an toàn pin, bảo vệ cáp và linh kiện liên quan Face ID.</p>\n<h2>Hậu kiểm</h2>\n<p>Sau xử lý, thử lại cả hai chiều Lightning, theo dõi pin tăng và thử riêng sạc không dây. Nếu lỗi còn, cần chẩn đoán tiếp. Phần tháo lắp và phép đo chuyên môn cần theo tài liệu sửa chữa đầy đủ.</p>\n<a class=\"button button-dark\" href=\"https://support.apple.com/en-us/101969\" target=\"_blank\" rel=\"noopener noreferrer\">Xem tài liệu chẩn đoán đầy đủ của Apple ↗</a>",
-    "sources": [
-      {
-        "title": "Apple Support · Chẩn đoán pin, sạc và nguồn · 04/11/2026",
-        "url": "https://support.apple.com/en-us/101969"
-      },
-      {
-        "title": "Apple Support · Sổ tay iPhone 14 · 12/01/2026",
-        "url": "https://support.apple.com/en-us/100308"
-      },
-      {
-        "title": "Apple Support · iPhone không nhận sạc · 12/12/2025",
-        "url": "https://support.apple.com/en-gb/108805"
-      }
-    ]
-  },
+  "id": "iphone-14-sac-khong-day-duoc-khong-nhan-lightning",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Hướng dẫn sửa chữa iPhone",
+  "title": "iPhone 14 sạc không dây được nhưng không nhận cáp Lightning",
+  "description": "Đổi từng phụ kiện, thử riêng hai đường sạc và xác định khi nào cần kiểm tra cổng Lightning.",
+  "date": "2026-11-19",
+  "sourceDate": "2026-11-04",
+  "readTime": 4,
+  "image": "./assets/editorial/iphone-14-sac-khong-day-duoc-khong-nhan-lightning.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về thử riêng sạc Lightning và sạc không dây trên iPhone 14",
+  "tags": [
+    "iPhone 14",
+    "Lightning",
+    "Sạc không vào"
+  ],
+  "body": "<p>MRSTUDY nâng cấp ngày 28/12/2026, giữ ngày xuất bản và liên kết ban đầu. Nội dung áp dụng cho iPhone 14 bản thường.</p><p>Với iPhone 14 bản thường, sạc không dây vẫn hoạt động nhưng cắm Lightning không nhận là dấu hiệu cần kiểm tra đường sạc có dây. Cáp, bộ nguồn, bụi trong cổng hoặc đầu nối hư hỏng đều cần được xem xét.</p>\n<h2>Đổi từng phụ kiện để so sánh</h2>\n<p>Dùng cáp Lightning tương thích và bộ nguồn đã biết hoạt động, cắm trực tiếp vào ổ điện. Thay lần lượt cáp rồi bộ nguồn, thử cả hai chiều đầu Lightning. Nếu lỗi chỉ đi theo một cáp, hãy xử lý phụ kiện đó trước. Tránh tiếp tục dùng cáp rách, đầu cắm biến dạng hoặc bộ nguồn hỏng.</p>\n<h2>Thử riêng sạc có dây và không dây</h2>\n<p>Rút cáp khỏi iPhone trước khi đặt máy lên đế sạc không dây. Quan sát biểu tượng sạc và mức pin qua một khoảng thời gian, thay vì chỉ dựa vào tiếng báo lúc kết nối. Theo Apple, khi cắm cả hai đường cùng lúc, máy ưu tiên đường có dây. Vì vậy, phép thử cần tách riêng để tránh kết quả gây nhầm.</p>\n<h2>Kiểm tra cổng và bảo vệ dữ liệu</h2>\n<p>Rút mọi cáp và tắt máy trước khi quan sát cổng dưới ánh sáng tốt. Nếu thấy bụi, Apple hướng dẫn dùng bàn chải nhỏ, phi kim, lông mềm, sạch và khô. Không dùng khí nén hoặc để chất lỏng lọt vào cổng. Khi có cảnh báo chất lỏng, ngừng thử sạc có dây. Nếu máy còn hoạt động ổn định, sao lưu dữ liệu trước khi giao sửa.</p>\n<h2>Phân biệt mất kết nối và dừng sạc quanh 80%</h2><p>Apple cho biết sạc tối ưu có thể trì hoãn việc sạc đầy. Khi máy quá ấm, phần mềm cũng có thể hạn chế sạc trên 80% và tiếp tục sau khi nhiệt độ giảm. Vì vậy, mức pin đứng quanh 80% cần được ghi khác với việc cắm cáp hoàn toàn không nhận.</p><h2>Phiếu đối chiếu trước và sau sửa</h2><p>MRSTUDY đề xuất đặt tên từng bộ cáp và nguồn để tránh lẫn kết quả. Với mỗi lượt, ghi cáp nào, bộ nguồn nào, chiều đầu Lightning, mức pin ban đầu, biểu tượng sạc và kết quả quan sát. Thay một yếu tố mỗi lượt. Nếu phụ kiện đã hỏng, loại khỏi phép thử.</p><p>Ghi thêm lỗi xuất hiện liên tục hay chỉ khi cầm máy, sau rơi, vào nước hoặc sửa trước đó. Không bẻ đầu cắm để giữ máy ở tư thế nhận sạc. Nếu pin phồng, màn hở, có mùi lạ hoặc nóng bất thường, dừng sử dụng và giao cơ sở kiểm tra. Không tiếp tục thử sạc không dây trong tình trạng đó.</p><p>Sau sửa, đối chiếu lại bộ phụ kiện từng gây lỗi và một bộ hoạt động tốt. Yêu cầu cơ sở ghi hạng mục đã xử lý, linh kiện thay nếu có và giới hạn bảo hành. Nếu lỗi tái diễn, gửi lại phiếu theo dõi để chẩn đoán tiếp. Những mục ghi nhận này là đề xuất biên tập MRSTUDY, chưa phải kết quả kiểm nghiệm tại cửa hàng.</p><h2>Khi nào cần mở máy?</h2>\n<p>Nếu nhiều bộ cáp, nguồn tốt đều không nhận nhưng sạc không dây vẫn được, nhờ kỹ thuật viên kiểm tra cổng Lightning và kết nối bên trong theo tài liệu đúng model. Kết quả này chưa xác định được linh kiện hỏng cụ thể. Khi mở máy phải tuân thủ an toàn pin, bảo vệ cáp và linh kiện liên quan Face ID.</p>\n<h2>Hậu kiểm</h2>\n<p>Sau xử lý, thử lại cả hai chiều Lightning, theo dõi pin tăng và thử riêng sạc không dây. Nếu lỗi còn, cần chẩn đoán tiếp. Phần tháo lắp và phép đo chuyên môn cần theo tài liệu sửa chữa đầy đủ.</p>\n<a class=\"button button-dark\" href=\"https://support.apple.com/en-us/101969\" target=\"_blank\" rel=\"noopener noreferrer\">Xem tài liệu chẩn đoán đầy đủ của Apple ↗</a><p>Sau can thiệp bên trong, MRSTUDY đề nghị kiểm tra thêm cảm ứng, camera và Face ID. Việc sạc lại được chưa chứng minh khả năng kháng nước ban đầu đã phục hồi. Không kết luận phải thay cổng hoặc sửa bo mạch chỉ từ một phép thử bên ngoài. Nguồn Apple được đối chiếu ngày 28/12/2026. Hình là minh họa gốc MRSTUDY.</p>",
+  "sources": [
+    {
+      "title": "Apple Support · Chẩn đoán pin, sạc và nguồn · 04/11/2026 · đối chiếu 28/12/2026",
+      "url": "https://support.apple.com/en-us/101969"
+    },
+    {
+      "title": "Apple Support · Sổ tay iPhone 14 · 12/01/2026 · đối chiếu 28/12/2026",
+      "url": "https://support.apple.com/en-us/100308"
+    },
+    {
+      "title": "Apple Support · iPhone không nhận sạc · 12/12/2025 · đối chiếu 28/12/2026",
+      "url": "https://support.apple.com/en-gb/108805"
+    }
+  ]
+},
   {
     "id": "iphone-20-pro-mau-kinh-bao-ve-tin-don",
     "type": "news",
