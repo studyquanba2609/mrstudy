@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-alias-mo-nhanh-thu-muc",
+  "type": "knowledge",
+  "title": "Tạo alias trên MacBook để mở nhanh thư mục công việc",
+  "category": "Mẹo MacBook",
+  "description": "Đặt lối mở nhanh đến tệp hoặc thư mục thường dùng bằng alias trong Finder.",
+  "date": "2026-12-29",
+  "readTime": 2,
+  "tags": [
+    "MacBook",
+    "Finder",
+    "alias"
+  ],
+  "image": "./assets/knowledge/macbook-alias-mo-nhanh-thu-muc.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về alias liên kết đến thư mục trên MacBook",
+  "sources": [
+    {
+      "title": "Apple · Create and remove aliases on Mac · không ghi ngày công bố · đối chiếu 29/12/2026",
+      "url": "https://support.apple.com/en-mide/guide/mac-help/mchlp1046/27/mac/27"
+    }
+  ],
+  "body": "<p>Một thư mục công việc có thể nằm sâu qua nhiều cấp. Alias giúp bạn đặt một biểu tượng mở nhanh ở nơi thuận tiện. Theo Apple, khi mở alias, mục gốc sẽ được mở.</p><h2>Tạo alias trong Finder</h2><p>Chọn thư mục hoặc tệp cần dùng, mở menu File rồi chọn Make Alias. Kéo alias vừa tạo ra màn hình nền hoặc thư mục dễ tìm. Một cách khác là giữ Option và Command trong lúc kéo mục gốc sang vị trí muốn đặt alias.</p><h2>Cách dùng MRSTUDY đề xuất</h2><p>Với công việc tiếp nhận máy, bạn có thể giữ tài liệu trong thư mục công việc chính, rồi đặt alias của thư mục đó trên màn hình nền. Trước tiên hãy thử bằng một thư mục mẫu, mở alias và kiểm tra xem đã tới đúng nơi cần dùng chưa. Đây là gợi ý tổ chức của MRSTUDY, chưa phải kiểm nghiệm tại cửa hàng.</p><h2>Kiểm tra vị trí gốc</h2><p>Với mục trong thanh bên Finder, giữ Control và bấm mục đó, rồi chọn Show in Enclosing Folder. Với mục trong Dock, giữ Control và bấm, vào Options rồi chọn Show in Finder. Apple cho biết việc kéo mục ra khỏi thanh bên hoặc Dock chỉ gỡ lối truy cập đó, mục gốc vẫn còn trên máy.</p><p>Nguồn Apple không ghi ngày công bố, được đối chiếu ngày 29/12/2026. Tên menu có thể khác theo ngôn ngữ. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "iphone-reachability-ha-noi-dung-man-hinh",
   "type": "knowledge",
   "title": "Dùng Reachability để chạm phần trên màn hình iPhone bằng một tay",
