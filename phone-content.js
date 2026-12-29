@@ -1,6 +1,30 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "ios-27-unreleased-home-screen-changes",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "Apple được cho là đã thử cách giữ nguyên khoảng trống trên Màn hình chính iOS 27",
+  "description": "Một video hé lộ thanh công cụ nổi và cách chọn nhiều biểu tượng trong bản thử nghiệm.",
+  "date": "2026-12-29",
+  "sourceDate": "2026-12-28",
+  "readTime": 1,
+  "image": "./assets/news/ios-27-unreleased-home-screen-changes.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Apple được cho là đã thử cách giữ nguyên khoảng trống trên Màn hình chính iOS 27",
+  "tags": [
+    "iOS 27",
+    "Tin đồn"
+  ],
+  "sources": [
+    {
+      "title": "MacRumors · 28/12/2026",
+      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/"
+    }
+  ],
+  "body": "<p>Ngày 28/12/2026, MacRumors dẫn thông tin từ tài khoản pdfu về những thay đổi Apple được cho là từng thử khi phát triển iOS 27. Trong video minh họa, người dùng có thể kéo một ứng dụng sang trang khác mà vẫn giữ khoảng trống ở vị trí cũ. Các biểu tượng bên cạnh sẽ đứng yên nếu tắt tùy chọn tự sắp xếp lại.</p><p>Một thanh công cụ nổi còn có nút hoàn tác và cho phép chạm để chọn nhiều ứng dụng cùng lúc. Khi kéo cả nhóm, màn hình có thể báo trước từng biểu tượng sẽ nằm ở đâu. Theo nguồn tin, các thử nghiệm này đã xuất hiện từ bản beta đầu tiên. Apple chưa công bố thời điểm đưa chúng đến người dùng.</p>"
+},
+{
   "id": "iphone-duo-2-will-get-iphone-18-pro-style-camera",
   "type": "news",
   "sourceSite": "MacRumors",

@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-28T03:01:08Z",
+  "updatedAt": "2026-12-29T03:00:54Z",
   "items": [
+    {
+      "id": "deal-6832261345-download",
+      "topicDate": "2026-12-29",
+      "kind": "download",
+      "name": "Cipahi: Scripts for Safari",
+      "summary": "Quản lý JavaScript và CSS theo từng trang web trong Safari trên iPhone và iPad.",
+      "sourceUrl": "https://appdrop.rs/en/deal/cipahi-scripts-pour-safari-6832261345",
+      "checkedAt": "2026-12-29T03:00:54Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/cipahi-scripts-for-safari/id6832261345?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-29T03:00:54Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/cipahi-scripts-for-safari/id6832261345?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-29T03:00:54Z"
+        }
+      ],
+      "icon": "./assets/deals/6832261345.svg"
+    },
+    {
+      "id": "deal-1290096679-download",
+      "topicDate": "2026-12-29",
+      "kind": "download",
+      "name": "Facula",
+      "summary": "Duyệt và tải ảnh từ Unsplash ngay trên điện thoại.",
+      "sourceUrl": "https://appdrop.rs/en/deal/facula-1290096679",
+      "checkedAt": "2026-12-29T03:00:54Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/facula/id1290096679?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-29T03:00:54Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/facula/id1290096679?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-29T03:00:54Z"
+        }
+      ],
+      "icon": "./assets/deals/1290096679.svg"
+    },
+    {
+      "id": "deal-740204574-download",
+      "topicDate": "2026-12-29",
+      "kind": "download",
+      "name": "Ananda: Binaural Beats",
+      "summary": "Chọn âm thanh thiên nhiên kết hợp nhịp âm hai tai và hẹn giờ nghe khi nghỉ ngơi.",
+      "sourceUrl": "https://appdrop.rs/en/deal/ananda-binaural-beats-740204574",
+      "checkedAt": "2026-12-29T03:00:54Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/ananda-binaural-beats/id740204574?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-29T03:00:54Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/ananda-binaural-beats/id740204574?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-29T03:00:54Z"
+        }
+      ],
+      "icon": "./assets/deals/740204574.svg"
+    },
     {
       "id": "deal-1641510005-download",
       "topicDate": "2026-12-28",
