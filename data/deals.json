@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-30T03:07:00Z",
+  "updatedAt": "2026-12-30T07:00:00Z",
   "items": [
+    {
+      "id": "deal-6842912796-download",
+      "topicDate": "2026-12-30",
+      "kind": "download",
+      "name": "Cleantle-Photo Cleaner",
+      "summary": "Dọn thư viện ảnh và sắp xếp lại những khoảnh khắc yêu thích ngay trên máy.",
+      "sourceUrl": "https://appdrop.rs/en/deal/cleantle-photo-cleaner-6842912796",
+      "checkedAt": "2026-12-30T07:00:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/cleantle-photo-cleaner/id6842912796?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-30T07:00:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/cleantle-photo-cleaner/id6842912796?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-30T07:00:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6842912796.svg"
+    },
     {
       "id": "deal-6830363020-download",
       "topicDate": "2026-12-30",
