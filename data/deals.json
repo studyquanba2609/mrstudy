@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-29T03:00:54Z",
+  "updatedAt": "2026-12-30T03:07:00Z",
   "items": [
+    {
+      "id": "deal-6830363020-download",
+      "topicDate": "2026-12-30",
+      "kind": "download",
+      "name": "FeelDiary: Daily Journal",
+      "summary": "Ghi nhật ký hằng ngày bằng giọng nói hoặc nhập vài dòng ngắn.",
+      "sourceUrl": "https://appdrop.rs/en/deal/feeldiary-daily-journal-6830363020",
+      "checkedAt": "2026-12-30T03:07:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/feeldiary-daily-journal/id6830363020?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/feeldiary-daily-journal/id6830363020?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6830363020.svg"
+    },
+    {
+      "id": "deal-6846663375-download",
+      "topicDate": "2026-12-30",
+      "kind": "download",
+      "name": "Aussie Tradie Calculator",
+      "summary": "Ước tính vật liệu xây dựng theo hệ mét cho các công việc phổ biến tại Úc.",
+      "sourceUrl": "https://appdrop.rs/en/deal/aussie-tradie-calculator-6846663375",
+      "checkedAt": "2026-12-30T03:07:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/aussie-tradie-calculator/id6846663375?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/aussie-tradie-calculator/id6846663375?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6846663375.svg"
+    },
+    {
+      "id": "deal-6852155103-download",
+      "topicDate": "2026-12-30",
+      "kind": "download",
+      "name": "TrueVial: Spirit Level Tool",
+      "summary": "Dùng iPhone làm thước thủy để căn ngang khung ảnh hoặc kệ.",
+      "sourceUrl": "https://appdrop.rs/en/deal/truevial-bubble-level-tool-6852155103",
+      "checkedAt": "2026-12-30T03:07:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/truevial-spirit-level-tool/id6852155103?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/truevial-bubble-level-tool/id6852155103?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6852155103.svg"
+    },
+    {
+      "id": "deal-6799760170-download",
+      "topicDate": "2026-12-30",
+      "kind": "download",
+      "name": "Pralo Camera - AI Pose & CCD",
+      "summary": "Gợi ý tạo dáng và chọn góc máy khi chụp chân dung.",
+      "sourceUrl": "https://appdrop.rs/en/deal/pralo-ai-6799760170",
+      "checkedAt": "2026-12-30T03:07:00Z",
+      "regions": [
+        {
+          "code": "vn",
+          "name": "Việt Nam",
+          "url": "https://apps.apple.com/vn/app/pralo-camera-ai-pose-ccd/id6799760170?uo=4",
+          "downloadPrice": 0,
+          "currency": "VND",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        },
+        {
+          "code": "us",
+          "name": "Mỹ",
+          "url": "https://apps.apple.com/us/app/pralo-camera-ai-pose-ccd/id6799760170?uo=4",
+          "downloadPrice": 0,
+          "currency": "USD",
+          "checkedAt": "2026-12-30T03:07:00Z"
+        }
+      ],
+      "icon": "./assets/deals/6799760170.svg"
+    },
     {
       "id": "deal-6832261345-download",
       "topicDate": "2026-12-29",

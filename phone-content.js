@@ -1,6 +1,54 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "next-gen-iphone-20-screen-deliver-richer-purer",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "iPhone 20 có thể dùng vật liệu OLED mới để hiển thị sắc xanh lục thuần hơn",
+  "description": "Samsung Display được cho là đã thay đổi lớp phát sáng xanh lục trong bộ vật liệu M17.",
+  "date": "2026-12-30",
+  "sourceDate": "2026-12-29",
+  "readTime": 1,
+  "image": "./assets/news/next-gen-iphone-20-screen-deliver-richer-purer.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Ba điểm ảnh OLED đỏ, lục và lam",
+  "tags": [
+    "iPhone 20",
+    "OLED"
+  ],
+  "sources": [
+    {
+      "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
+      "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/"
+    }
+  ],
+  "body": "<p>MacRumors ngày 29/12/2026 dẫn tin từ The Elec cho biết Apple có thể đã duyệt sơ bộ bộ vật liệu OLED M17 của Samsung Display cho iPhone kỷ niệm 20 năm. Tấm nền hoàn chỉnh vẫn phải qua một vòng đánh giá riêng, dự kiến vào tháng 5 hoặc tháng 6 năm 2027.</p><p>Điểm mới nằm ở cách tạo ánh sáng xanh lục. Samsung kết hợp vật liệu lân quang và huỳnh quang để thu hẹp dải bước sóng phát ra. Về lý thuyết, cách này giúp màn hình thể hiện sắc xanh lục thuần hơn và mở rộng dải màu. Apple chưa xác nhận sẽ dùng M17. Hiệu quả thực tế trên iPhone vẫn cần được kiểm chứng.</p>"
+},
+{
+  "id": "iphone-18e-camera-control-rumor",
+  "type": "news",
+  "sourceSite": "MacRumors",
+  "category": "Tin iPhone · Tin đồn",
+  "title": "iPhone 18e có thể là mẫu dòng e đầu tiên có nút Camera Control",
+  "description": "Ảnh mô hình cho thấy một nút mới nằm dưới nút sườn bên phải.",
+  "date": "2026-12-30",
+  "sourceDate": "2026-12-29",
+  "readTime": 1,
+  "image": "./assets/news/iphone-18e-camera-control-rumor.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY · Nút camera bên cạnh điện thoại",
+  "tags": [
+    "iPhone 18e",
+    "Camera Control"
+  ],
+  "sources": [
+    {
+      "title": "iPhone 18e Rumored to Feature Camera Control",
+      "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/"
+    }
+  ],
+  "body": "<p>Trong ảnh mô hình iPhone 18 và 18e do Vadim Yuryev chia sẻ, hai máy trông gần như giống hệt khi nhìn từ cạnh phải. Cả hai đều có thêm một nút bên dưới nút sườn. Nhìn từ mặt lưng mới thấy khác biệt rõ hơn, với một camera trên mẫu 18e và hai camera trên mẫu 18.</p><p>Ngày 29/12/2026, MacRumors dẫn lời tài khoản Digital Chat Station cho biết phần vỏ iPhone 18e có thể được thiết kế lại để bổ sung nút điều khiển camera. Apple từng bỏ qua nút này trên cả iPhone 16e và 17e. Mô hình chỉ cho thấy vị trí nút, còn các thao tác mà nút hỗ trợ vẫn chưa được Apple xác nhận.</p>"
+},
+{
   "id": "ios-27-unreleased-home-screen-changes",
   "type": "news",
   "sourceSite": "MacRumors",
