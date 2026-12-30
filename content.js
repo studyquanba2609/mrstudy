@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "iphone-cat-xoay-can-thang-anh",
+  "type": "knowledge",
+  "title": "Cắt, xoay và căn thẳng ảnh trên iPhone trước khi đăng",
+  "category": "Mẹo iPhone",
+  "description": "Chọn khung ảnh và chỉnh đường nghiêng bằng công cụ có sẵn trong ứng dụng Ảnh.",
+  "date": "2026-12-30",
+  "readTime": 2,
+  "tags": [
+    "iPhone",
+    "Ảnh",
+    "Cắt ảnh"
+  ],
+  "image": "./assets/knowledge/iphone-cat-xoay-can-thang-anh.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về khung cắt và căn thẳng ảnh trên iPhone",
+  "sources": [
+    {
+      "title": "Apple · Crop, rotate, flip, or straighten photos and videos on iPhone · không ghi ngày công bố · đối chiếu 30/12/2026",
+      "url": "https://support.apple.com/en-ie/guide/iphone/iph0f3ebb1dd/27/ios/27"
+    }
+  ],
+  "body": "<p>Ảnh sản phẩm chụp hơi nghiêng hoặc có nhiều khoảng trống có thể chỉnh ngay trong ứng dụng Ảnh trên iPhone. Bài này dùng công cụ cắt và căn thẳng có sẵn, theo hướng dẫn Apple.</p><h2>Cắt theo vùng hoặc tỷ lệ</h2><p>Mở ảnh, chạm nút Sửa rồi chọn công cụ Cắt. Kéo các góc khung để giữ vùng cần dùng. Nếu muốn đổi tỷ lệ khung, mở khóa tỷ lệ ở góc trên bên phải. Bạn cũng có thể chọn một tỷ lệ đặt sẵn, như Vuông hoặc 9:16.</p><h2>Xoay và căn thẳng</h2><p>Nút Xoay đổi hướng ảnh từng góc 90 độ. Khi ảnh chỉ nghiêng nhẹ, chọn điều chỉnh căn thẳng bên dưới khung rồi kéo thanh trượt. Công cụ còn có điều chỉnh nghiêng theo chiều dọc và ngang. Chạm Xong để lưu. Nếu chưa muốn giữ thay đổi, chạm Hủy rồi bỏ các chỉnh sửa.</p><h2>Gợi ý chuẩn bị ảnh sản phẩm</h2><p>MRSTUDY đề xuất chọn tỷ lệ phù hợp nơi sẽ đăng trước, rồi xem lại các mép máy và chi tiết cần mô tả có còn đủ trong khung hay không. Với ảnh tình trạng máy, giữ rõ vùng trầy, nứt hoặc hư hỏng để người xem hiểu đúng sản phẩm. Đây là gợi ý biên tập, chưa phải kiểm nghiệm tại cửa hàng.</p><p>Khi bật Ảnh iCloud, các chỉnh sửa được lưu trên những thiết bị dùng thư viện đó. Nguồn Apple không ghi ngày công bố, đối chiếu ngày 30/12/2026. Tên nút có thể khác theo ngôn ngữ. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "macbook-alias-mo-nhanh-thu-muc",
   "type": "knowledge",
   "title": "Tạo alias trên MacBook để mở nhanh thư mục công việc",
