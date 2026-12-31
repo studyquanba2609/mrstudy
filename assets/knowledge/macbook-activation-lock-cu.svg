@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Minh họa kiểm tra Activation Lock trên MacBook cũ</title>
+<desc id="d">Minh họa gốc MRSTUDY: MacBook hiển thị màn hình thiết lập và biểu tượng tài khoản, nhắc kiểm tra liên kết chủ sở hữu trước khi mua.</desc>
+<rect width="1200" height="675" rx="36" fill="#101827"/>
+<circle cx="1010" cy="130" r="170" fill="#1d3554" opacity=".55"/>
+<rect x="170" y="105" width="860" height="450" rx="34" fill="#273449" stroke="#8293aa" stroke-width="8"/>
+<rect x="205" y="140" width="790" height="370" rx="18" fill="#f4f7fb"/>
+<rect x="205" y="140" width="790" height="42" rx="18" fill="#e5ebf3"/>
+<circle cx="235" cy="161" r="7" fill="#ef6a66"/><circle cx="258" cy="161" r="7" fill="#e9b44c"/><circle cx="281" cy="161" r="7" fill="#6abf8a"/>
+<circle cx="600" cy="270" r="48" fill="#dbeafe"/>
+<path d="M575 270v-16a25 25 0 0 1 50 0v16" fill="none" stroke="#285b9a" stroke-width="10" stroke-linecap="round"/>
+<rect x="563" y="267" width="74" height="58" rx="12" fill="#285b9a"/>
+<circle cx="600" cy="292" r="6" fill="#fff"/><path d="M600 298v12" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<text x="600" y="365" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#17263b">Kiểm tra liên kết chủ sở hữu</text>
+<text x="600" y="404" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#526174">Hoàn tất thiết lập trước khi thanh toán</text>
+<path d="M120 555h960l-58 42H178z" fill="#8293aa"/>
+<text x="600" y="635" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#cbd5e1">MINH HỌA GỐC MRSTUDY</text>
+</svg>
