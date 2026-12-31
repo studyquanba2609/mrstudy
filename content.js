@@ -8,6 +8,29 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "macbook-cu-kiem-tra-activation-lock",
+  "type": "knowledge",
+  "title": "Mua MacBook cũ: kiểm tra Activation Lock trước khi thanh toán",
+  "category": "Mẹo MacBook",
+  "description": "Phân biệt khóa gắn với tài khoản chủ sở hữu và màn hình quản lý của tổ chức khi thiết lập máy.",
+  "date": "2026-12-31",
+  "readTime": 3,
+  "tags": ["MacBook", "máy cũ", "Activation Lock", "MDM"],
+  "image": "./assets/knowledge/macbook-activation-lock-cu.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về kiểm tra Activation Lock khi mua MacBook cũ",
+  "sources": [
+    {
+      "title": "Apple Support · Activation Lock for Mac · đối chiếu 31/12/2026",
+      "url": "https://support.apple.com/en-gb/102541"
+    },
+    {
+      "title": "Apple Support · Intro to device management · đối chiếu 31/12/2026",
+      "url": "https://support.apple.com/guide/deployment/intro-to-device-management-depc0aadd3fe/web"
+    }
+  ],
+  "body": "<p>MacBook đã được xóa dữ liệu vẫn có thể yêu cầu xác thực của chủ cũ hoặc đăng ký lại với tổ chức khi thiết lập. Vì vậy, đừng chỉ kiểm tra máy có lên nguồn hay vào được màn hình đăng nhập; hãy cùng người bán đi qua bước thiết lập ban đầu trước khi thanh toán.</p><h2>Activation Lock là gì?</h2><p>Activation Lock liên kết máy với Tài khoản Apple khi tính năng Tìm được bật. Trên Mac, tính năng này chỉ có ở những mẫu đáp ứng yêu cầu của Apple, gồm Mac dùng Apple silicon và Mac có chip bảo mật Apple T2 trong cấu hình hệ thống được hỗ trợ. Khi khóa đang bật, máy có thể yêu cầu tài khoản Apple hoặc mật mã đã dùng trước đó để tắt Tìm, xóa hoặc kích hoạt lại.</p><h2>Kiểm tra cùng người bán</h2><ol><li>Yêu cầu người bán sao lưu dữ liệu cá nhân và xóa máy theo quy trình chính thức.</li><li>Kết nối Wi-Fi và bắt đầu thiết lập. Nếu màn hình yêu cầu Tài khoản Apple của chủ trước hoặc báo máy bị khóa với chủ sở hữu, chưa nhận máy.</li><li>Đề nghị chủ cũ tự xác thực hoặc gỡ máy khỏi tài khoản của họ qua Find My/iCloud theo hướng dẫn Apple. Sau đó khởi động lại quy trình thiết lập để kiểm tra lại.</li></ol><h2>Đừng nhầm với Quản lý từ xa (MDM)</h2><p>Activation Lock bảo vệ liên kết với tài khoản chủ sở hữu. MDM là hệ thống công ty hoặc trường học dùng để cấu hình, giám sát và quản lý thiết bị. Nếu trong lúc thiết lập xuất hiện màn hình Quản lý từ xa hoặc yêu cầu đăng ký tổ chức, người bán cần làm việc với bộ phận IT/quản trị viên có thẩm quyền để giải phóng máy hợp lệ. Không có thao tác cài lại macOS nào thay thế được việc tổ chức gỡ quản lý.</p><h2>Quy tắc an toàn khi mua máy</h2><p>Chỉ thanh toán sau khi máy hoàn tất thiết lập mà không còn yêu cầu tài khoản chủ cũ hoặc đăng ký quản lý không được giải thích rõ. Nếu người bán không thể xử lý ngay, hãy hoãn giao dịch. MRSTUDY khuyến nghị ghi lại model, số sê-ri trên chứng từ mua bán và thông tin bảo hành; đây là gợi ý kiểm tra tại cửa hàng, không phải cam kết rằng máy không có lịch sử rủi ro.</p><p>Nguồn Apple mô tả điều kiện và cách vận hành của Activation Lock cũng như MDM; đối chiếu ngày 31/12/2026. Hình là minh họa gốc MRSTUDY.</p>"
+},
+{
   "id": "iphone-cat-xoay-can-thang-anh",
   "type": "knowledge",
   "title": "Cắt, xoay và căn thẳng ảnh trên iPhone trước khi đăng",
