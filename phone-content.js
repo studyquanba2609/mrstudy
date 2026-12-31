@@ -1,6 +1,39 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-repair-assistant-hoan-tat-thay-linh-kien",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Linh kiện",
+  "title": "iPhone 14 hiện Finish Repair sau thay pin hoặc màn: xử lý thế nào?",
+  "description": "Kiểm tra trạng thái hiệu chuẩn sau sửa, điều kiện Repair Assistant và những điểm cần xác nhận trước khi nhận máy.",
+  "date": "2026-12-31",
+  "sourceDate": "2026-11-05",
+  "readTime": 3,
+  "image": "./assets/repair/iphone-14-black-screen.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về iPhone 14; không phải ảnh linh kiện thực tế",
+  "tags": [
+    "iPhone 14",
+    "Repair Assistant",
+    "Finish Repair",
+    "pin",
+    "màn hình",
+    "lịch sử linh kiện"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support · Use Repair Assistant to finish an iPhone or iPad repair · 05/11/2026",
+      "url": "https://support.apple.com/en-vn/120579"
+    },
+    {
+      "title": "Apple Support · Lịch sử linh kiện và dịch vụ của iPhone",
+      "url": "https://support.apple.com/vi-vn/102658"
+    }
+  ],
+  "body": "<h2>Finish Repair có nghĩa gì?</h2><p>Sau khi thay linh kiện trên iPhone 14, mục Cài đặt → Cài đặt chung → Giới thiệu → Lịch sử linh kiện và dịch vụ có thể hiện Finish Repair. Đây là trạng thái quy trình sửa chữa chưa hoàn tất hiệu chuẩn, không tự động chứng minh linh kiện là hàng giả hoặc máy đã hỏng. Apple cho biết Repair Assistant cài dữ liệu hiệu chuẩn để hoàn tất sửa chữa.</p><h2>Những linh kiện iPhone 14 được Apple liệt kê</h2><p>Trong tài liệu Repair Assistant, Apple liệt kê iPhone 14 và iPhone 15 hỗ trợ hoàn tất sửa chữa cho pin, màn hình, camera trước, camera sau và mặt kính lưng. Danh sách này không có nghĩa mọi linh kiện thay thế trên thị trường đều có thể hiệu chuẩn hoặc mọi trường hợp đều đủ điều kiện. Cần xác định đúng model, loại linh kiện và tình trạng máy trước khi hẹn khách quay lại.</p><h2>Kiểm tra an toàn trước khi chạy</h2><ul><li>Sao lưu dữ liệu khi máy còn hoạt động ổn định; không bắt đầu cập nhật hoặc can thiệp nếu dữ liệu quan trọng chưa được bảo vệ.</li><li>Đảm bảo iPhone kết nối Wi-Fi, pin trên 20% và đang chạy phiên bản iOS mới nhất theo yêu cầu Apple.</li><li>Ghi lại linh kiện đã thay, thời điểm sửa, thông báo đang hiển thị và lịch sử rơi hoặc vào nước.</li><li>Nếu pin phồng, máy nóng bất thường, màn bị đội lên hoặc có dấu hiệu hư hỏng vật lý, dừng sạc và thử nghiệm; chuyển kỹ thuật viên xử lý an toàn.</li></ul><h2>Hoàn tất bằng Repair Assistant</h2><p>Nếu điều kiện phù hợp, mở Cài đặt → Cài đặt chung → Giới thiệu → Lịch sử linh kiện và dịch vụ, chọn Restart &amp; Finish Repair bên cạnh linh kiện cần hoàn tất rồi làm theo hướng dẫn trên màn hình. Không tự ý khôi phục hoặc xóa máy chỉ để xử lý dòng trạng thái này.</p><p>Nếu quy trình không chạy, Apple hướng dẫn kiểm tra lại Wi-Fi, mức pin và phiên bản iOS, khởi động lại rồi thử lại. Nếu linh kiện do một cơ sở khác lắp, liên hệ nơi đó để họ hoàn tất quy trình. Apple lưu ý linh kiện có thể bị Activation Lock; cần làm việc với điểm sửa chữa đã lắp, không tìm cách vượt khóa.</p><h2>Phân biệt Finish Repair và Unknown</h2><p>Finish Repair là trạng thái chưa hoàn tất hiệu chuẩn. Unknown có thể xuất hiện khi linh kiện không chính hãng, không hoạt động như mong đợi, chưa được xác minh và liên kết với iPhone, hoặc đã bị sửa đổi. Hai nhãn không đồng nghĩa. Hãy chụp lại đúng dòng trạng thái và xem linh kiện nào được ghi nhận trước khi kết luận.</p><h2>Hậu kiểm trước khi bàn giao</h2><p>MRSTUDY đề xuất kiểm tra chức năng tương ứng với phần đã thay: pin và sạc; cảm ứng, độ sáng và hiển thị; camera trước/sau và lấy nét; mặt kính lưng cùng các chức năng liên quan. Kiểm tra Face ID nếu máy đã được mở hoặc có can thiệp khu vực cụm cảm biến. Xem lại Lịch sử linh kiện và dịch vụ để xác nhận trạng thái sau quy trình, ghi rõ linh kiện và kết quả trên phiếu bàn giao.</p><p>Repair Assistant hoàn tất hiệu chuẩn không thay thế kiểm tra chức năng thực tế, cũng không tự chứng minh máy còn khả năng kháng nước sau khi mở. Việc tháo lắp, kiểm tra cáp và xử lý pin cần kỹ thuật viên có chuyên môn cùng tài liệu đúng model; bài này không phải hướng dẫn tháo máy. Minh họa là hình gốc MRSTUDY, không phải ảnh sửa chữa thực tế.</p><p>Nguồn Apple về Repair Assistant công bố ngày 05/11/2026, đối chiếu ngày 31/12/2026. Phần tiếp nhận và hậu kiểm là đề xuất biên tập MRSTUDY.</p>"
+},
+
+{
   "id": "next-gen-iphone-20-screen-deliver-richer-purer",
   "type": "news",
   "sourceSite": "MacRumors",
