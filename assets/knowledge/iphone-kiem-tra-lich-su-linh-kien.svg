@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#10151d"/><rect x="55" y="55" width="1090" height="565" rx="34" fill="#1c2633" stroke="#52657b" stroke-width="3"/>
+<text x="95" y="135" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="700">MRSTUDY · KIỂM TRA IPHONE CŨ</text>
+<rect x="105" y="185" width="300" height="365" rx="35" fill="#0b0f14" stroke="#9aabba" stroke-width="8"/><rect x="125" y="220" width="260" height="300" rx="12" fill="#25394a"/>
+<text x="255" y="335" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="28">Cài đặt</text><text x="255" y="380" text-anchor="middle" fill="#b9d6ef" font-family="Arial,sans-serif" font-size="22">Cài đặt chung</text><text x="255" y="420" text-anchor="middle" fill="#b9d6ef" font-family="Arial,sans-serif" font-size="22">Giới thiệu</text>
+<path d="M455 365h100" stroke="#e9f2fb" stroke-width="6" stroke-linecap="round"/><path d="M535 345l22 20-22 20" fill="none" stroke="#e9f2fb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="595" y="195" width="470" height="115" rx="18" fill="#193b32" stroke="#63c69b" stroke-width="3"/><text x="630" y="245" fill="#8de2b8" font-family="Arial,sans-serif" font-size="25" font-weight="700">Genuine / Used</text><text x="630" y="280" fill="#fff" font-family="Arial,sans-serif" font-size="20">Đọc đúng trạng thái linh kiện</text>
+<rect x="595" y="335" width="470" height="115" rx="18" fill="#47321d" stroke="#e2a34f" stroke-width="3"/><text x="630" y="385" fill="#ffc878" font-family="Arial,sans-serif" font-size="25" font-weight="700">Unknown / Unverified</text><text x="630" y="420" fill="#fff" font-family="Arial,sans-serif" font-size="20">Cần hỏi rõ và kiểm tra thêm</text>
+<text x="595" y="510" fill="#c8d4e0" font-family="Arial,sans-serif" font-size="20">Minh họa gốc · không phải ảnh giao diện thật</text>
+</svg>
