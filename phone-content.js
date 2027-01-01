@@ -3001,5 +3001,24 @@ window.MRSTUDY_DATA.articles.unshift(...[
         "url": "https://support.apple.com/vi-vn/108765"
       }
     ]
-  }
+  },
+{
+  "id": "iphone-14-diem-anh-bat-thuong-display-pixel-anomalies",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Màn hình",
+  "title": "iPhone 14 có điểm ảnh bất thường: kiểm tra màn hình trước khi thay",
+  "description": "Dùng phép thử Display pixel anomalies trong Diagnostics Mode để ghi nhận điểm ảnh lỗi và tránh kết luận thay màn hình quá sớm.",
+  "date": "2027-01-01",
+  "sourceDate": "2026-09-18",
+  "readTime": 4,
+  "image": "./assets/repair/iphone-14-black-screen.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về kiểm tra màn hình iPhone 14; không phải ảnh lỗi panel thực tế",
+  "tags": ["iPhone 14", "điểm ảnh", "màn hình OLED", "Diagnostics Mode", "Display pixel anomalies"],
+  "sources": [
+    {"title": "Apple Support · When and how to use diagnostics mode with iPhone and iPad · 18/09/2026", "url": "https://support.apple.com/en-ph/101944"},
+    {"title": "Apple Support · If the screen isn't working on your iPhone or iPad", "url": "https://support.apple.com/en-ie/102567"}
+  ],
+  "body": "<h2>Dấu hiệu cần kiểm tra</h2><p>Bài này dành cho iPhone 14 có chấm sáng hoặc chấm tối cố định, vùng hiển thị sai màu, hoặc điểm bất thường vẫn xuất hiện khi đổi nội dung. Một vết bẩn trên kính, hình lưu tạm trong ứng dụng hay lỗi phần mềm có thể trông giống lỗi panel. Chỉ nhìn một ảnh chụp màn hình hoặc một ứng dụng chưa đủ kết luận phải thay màn.</p><h2>Loại trừ yếu tố bên ngoài trước</h2><ul><li>Lau nhẹ mặt kính bằng khăn mềm, khô, không xơ; tháo ốp hoặc miếng dán nếu chúng che khuất vùng cần quan sát.</li><li>Khởi động lại máy và xem dấu hiệu có còn xuất hiện ở nhiều ứng dụng, nền sáng/tối khác nhau hay không.</li><li>Nếu máy vừa rơi, bị ép cong hoặc tiếp xúc chất lỏng, ghi lại sự kiện và không cố ấn, nắn màn hình.</li><li>Nếu pin phồng, màn hình bị đội lên hoặc máy nóng bất thường, ngừng sạc và không tiếp tục thử; chuyển kỹ thuật viên kiểm tra an toàn.</li></ul><h2>Kiểm tra bằng Display pixel anomalies</h2><p>Apple liệt kê iPhone 14 trở lên hỗ trợ Diagnostics Mode trong Recovery Assistant và yêu cầu thiết bị có kết nối Wi-Fi. Trong nhóm phép thử màn hình, Display pixel anomalies hiển thị các màu và mẫu hình để người dùng nhận diện, đánh dấu bất thường trên panel. Thực hiện theo hướng dẫn đang hiển thị trên máy; nếu không thể vào chế độ chẩn đoán hoặc không tự tin thao tác, nhờ điểm dịch vụ hỗ trợ.</p><p>Đừng nhầm phép thử này với Multi-Touch: Display pixel anomalies tập trung vào bất thường điểm ảnh/hiển thị, còn Multi-Touch kiểm tra vùng nhận chạm. Một phép thử đạt không loại trừ mọi lỗi chập chờn hoặc hư hỏng chỉ xuất hiện trong điều kiện khác.</p><h2>Nguyên nhân khả dĩ và hướng xử lý</h2><p>Điểm ảnh bất thường có thể liên quan panel bị va đập/đè ép, ảnh hưởng chất lỏng, kết nối màn hình hoặc lỗi hiển thị phần mềm. Kết quả chẩn đoán giúp ghi nhận triệu chứng nhưng không tự chỉ ra duy nhất linh kiện nào hỏng. Nếu dấu hiệu biến mất sau khởi động lại và không tái hiện trong các mẫu thử, theo dõi thêm và ghi lại điều kiện phát sinh. Nếu điểm bất thường cố định, lặp lại trong nhiều nội dung hoặc có thêm sọc/loang mực, nên kiểm tra tại cơ sở sửa chữa trước khi quyết định thay màn.</p><h2>Hậu kiểm sau sửa</h2><p>Trước khi nhận máy, kiểm tra nền sáng và tối, màu cơ bản, độ sáng, cảm ứng toàn màn hình, camera trước và Face ID. Xem lại Lịch sử linh kiện và dịch vụ nếu có thay màn, hỏi rõ loại linh kiện và tình trạng hiệu chuẩn. Sao lưu dữ liệu trước khi giao máy; không cung cấp mật mã tài khoản Apple cho người không cần thiết và thống nhất trước mọi thao tác có thể xóa dữ liệu.</p><h2>Giới hạn kỹ thuật</h2><p>Diagnostics Mode là công cụ sàng lọc, không phải kết luận thay màn hoặc báo giá. Bài này không hướng dẫn tháo máy, xử lý cáp hay thay panel. Việc mở máy cần kỹ thuật viên có chuyên môn và quy trình đúng model; sau khi mở máy, không mặc định khả năng kháng nước còn như ban đầu. Hình minh họa là tài sản biên tập do MRSTUDY tự vẽ, không phải ảnh panel hỏng thực tế.</p><p>Nguồn Apple Diagnostics Mode: công bố 18/09/2026, đối chiếu ngày 01/01/2027. Hướng dẫn kiểm tra màn hình Apple được đối chiếu ngày 01/01/2027.</p>"
+}
 ]);
