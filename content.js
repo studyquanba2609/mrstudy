@@ -31,6 +31,30 @@ window.MRSTUDY_DATA = {
   "body": "<p>MacBook đã được xóa dữ liệu vẫn có thể yêu cầu xác thực của chủ cũ hoặc đăng ký lại với tổ chức khi thiết lập. Vì vậy, đừng chỉ kiểm tra máy có lên nguồn hay vào được màn hình đăng nhập; hãy cùng người bán đi qua bước thiết lập ban đầu trước khi thanh toán.</p><h2>Activation Lock là gì?</h2><p>Activation Lock liên kết máy với Tài khoản Apple khi tính năng Tìm được bật. Trên Mac, tính năng này chỉ có ở những mẫu đáp ứng yêu cầu của Apple, gồm Mac dùng Apple silicon và Mac có chip bảo mật Apple T2 trong cấu hình hệ thống được hỗ trợ. Khi khóa đang bật, máy có thể yêu cầu tài khoản Apple hoặc mật mã đã dùng trước đó để tắt Tìm, xóa hoặc kích hoạt lại.</p><h2>Kiểm tra cùng người bán</h2><ol><li>Yêu cầu người bán sao lưu dữ liệu cá nhân và xóa máy theo quy trình chính thức.</li><li>Kết nối Wi-Fi và bắt đầu thiết lập. Nếu màn hình yêu cầu Tài khoản Apple của chủ trước hoặc báo máy bị khóa với chủ sở hữu, chưa nhận máy.</li><li>Đề nghị chủ cũ tự xác thực hoặc gỡ máy khỏi tài khoản của họ qua Find My/iCloud theo hướng dẫn Apple. Sau đó khởi động lại quy trình thiết lập để kiểm tra lại.</li></ol><h2>Đừng nhầm với Quản lý từ xa (MDM)</h2><p>Activation Lock bảo vệ liên kết với tài khoản chủ sở hữu. MDM là hệ thống công ty hoặc trường học dùng để cấu hình, giám sát và quản lý thiết bị. Nếu trong lúc thiết lập xuất hiện màn hình Quản lý từ xa hoặc yêu cầu đăng ký tổ chức, người bán cần làm việc với bộ phận IT/quản trị viên có thẩm quyền để giải phóng máy hợp lệ. Không có thao tác cài lại macOS nào thay thế được việc tổ chức gỡ quản lý.</p><h2>Quy tắc an toàn khi mua máy</h2><p>Chỉ thanh toán sau khi máy hoàn tất thiết lập mà không còn yêu cầu tài khoản chủ cũ hoặc đăng ký quản lý không được giải thích rõ. Nếu người bán không thể xử lý ngay, hãy hoãn giao dịch. MRSTUDY khuyến nghị ghi lại model, số sê-ri trên chứng từ mua bán và thông tin bảo hành; đây là gợi ý kiểm tra tại cửa hàng, không phải cam kết rằng máy không có lịch sử rủi ro.</p><p>Nguồn Apple mô tả điều kiện và cách vận hành của Activation Lock cũng như MDM; đối chiếu ngày 31/12/2026. Hình là minh họa gốc MRSTUDY.</p>"
 },
 {
+  "id": "iphone-kiem-tra-lich-su-linh-kien",
+  "type": "knowledge",
+  "title": "Kiểm tra lịch sử linh kiện iPhone trước khi mua máy cũ",
+  "category": "Mẹo iPhone",
+  "description": "Đọc mục Parts and Service History để hiểu thông tin pin, màn hình và một số linh kiện đã được ghi nhận.",
+  "date": "2027-01-01",
+  "readTime": 3,
+  "tags": ["iPhone", "máy cũ", "pin", "màn hình", "Parts and Service History"],
+  "image": "./assets/knowledge/iphone-kiem-tra-lich-su-linh-kien.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về kiểm tra lịch sử linh kiện iPhone trong phần Giới thiệu",
+  "sources": [
+    {
+      "title": "Apple Support · iPhone Parts and Service History · đối chiếu 01/01/2027",
+      "url": "https://support.apple.com/en-us/102658"
+    },
+    {
+      "title": "Apple Support · If you want to buy a preowned iPhone · đối chiếu 01/01/2027",
+      "url": "https://support.apple.com/en-us/104999"
+    }
+  ],
+  "body": "<p>Khi mua iPhone đã qua sử dụng, ngoại hình đẹp chưa đủ để biết máy từng thay pin hay màn hình hay chưa. Trên những mẫu và phiên bản iOS được hỗ trợ, Apple cung cấp mục <strong>Parts and Service History</strong> (Lịch sử linh kiện và dịch vụ) trong phần thông tin thiết bị.</p><h2>Mở lịch sử linh kiện ở đâu?</h2><p>Vào <strong>Cài đặt → Cài đặt chung → Giới thiệu</strong>, rồi tìm mục Parts and Service History nếu mục này xuất hiện. Theo Apple, khả năng hiển thị phụ thuộc vào model iPhone, phiên bản iOS và loại linh kiện từng được ghi nhận; không phải máy nào cũng có cùng danh sách.</p><h2>Hiểu các nhãn thường gặp</h2><ul><li><strong>Genuine:</strong> Apple ghi nhận linh kiện được thay bằng linh kiện Apple chính hãng và hoàn tất theo quy trình của hãng.</li><li><strong>Used:</strong> linh kiện chính hãng đã được sử dụng hoặc lắp trên một iPhone khác trước đó; trạng thái này được hỗ trợ trên một số model và phiên bản iOS nhất định.</li><li><strong>Unknown:</strong> linh kiện có thể không chính hãng, hoạt động không như mong đợi, chưa được xác minh/liên kết sau sửa chữa hoặc không thể xác minh.</li><li><strong>Unverified:</strong> Apple ghi nhận bo mạch logic từng được thay nhưng chưa xác minh; điều này có thể ảnh hưởng một số tính năng.</li></ul><p>Các nhãn này không tự động kết luận toàn bộ chiếc iPhone tốt hay xấu. Hãy đọc đúng linh kiện được ghi nhãn và tìm hiểu nguyên nhân với người bán.</p><h2>Những giới hạn cần nhớ</h2><p>Apple cho biết thông tin có thể khác theo model. Ví dụ, các đời iPhone 12 trở lên có thể hiển thị nhiều loại linh kiện hơn một số đời cũ; lịch sử chỉ hiển thị lần dịch vụ gần nhất nếu một linh kiện đã được sửa nhiều lần. Vì vậy, không thấy mục này không đồng nghĩa máy chắc chắn chưa từng sửa.</p><h2>Kết hợp kiểm tra trước khi thanh toán</h2><p>Đối chiếu lịch sử linh kiện với tình trạng thực tế: kiểm tra cảm ứng toàn màn hình, độ sáng, camera, Face ID/Touch ID (nếu có), loa, micro, cổng sạc và tình trạng pin. Yêu cầu người bán giải thích hoặc cung cấp chứng từ cho những lần thay thế đã khai báo. Đây là checklist kinh nghiệm kiểm tra tại cửa hàng của MRSTUDY, không phải phép thử xác nhận linh kiện độc lập.</p><p>Nguồn Apple mô tả ý nghĩa các nhãn và giới hạn hiển thị; đối chiếu ngày 01/01/2027. Hình là minh họa gốc MRSTUDY, không phải ảnh chụp giao diện iOS.</p>"
+},
+
+{
   "id": "iphone-cat-xoay-can-thang-anh",
   "type": "knowledge",
   "title": "Cắt, xoay và căn thẳng ảnh trên iPhone trước khi đăng",
