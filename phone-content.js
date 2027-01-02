@@ -1,6 +1,31 @@
 /* Tin iPhone và tóm tắt hướng dẫn sửa chữa do MRSTUDY biên soạn. */
 window.MRSTUDY_DATA.articles.unshift(...[
 {
+  "id": "iphone-14-den-flash-khong-hoat-dong",
+  "type": "repair",
+  "sourceSite": "Apple Support",
+  "category": "Sửa chữa · Camera và đèn flash",
+  "title": "iPhone 14 đèn flash hoặc đèn pin không sáng: kiểm tra trước khi sửa",
+  "description": "Phân biệt lỗi cài đặt, phụ kiện che cụm camera và sự cố đèn flash trước khi quyết định kiểm tra phần cứng.",
+  "date": "2027-01-02",
+  "readTime": 4,
+  "image": "./assets/editorial/iphone-settings.svg",
+  "imageAlt": "Minh họa giao diện iPhone do MRSTUDY biên soạn; không phải ảnh cụm đèn flash thực tế",
+  "tags": ["iPhone 14", "đèn flash", "đèn pin", "camera", "chẩn đoán"],
+  "sources": [
+    {
+      "title": "Apple Support · Nếu camera hoặc đèn flash trên iPhone không hoạt động · đối chiếu 02/01/2027",
+      "url": "https://support.apple.com/vi-vn/102514"
+    },
+    {
+      "title": "Apple Support · iPhone 14 Repair Manual · công bố 20/01/2026",
+      "url": "https://support.apple.com/en-gb/100308"
+    }
+  ],
+  "body": "<h2>Triệu chứng cần ghi nhận</h2><p>Trên iPhone 14, đèn flash có thể không sáng khi chụp ảnh, chỉ hoạt động lúc được lúc không, hoặc đèn pin trong Trung tâm điều khiển không bật. Hai biểu hiện này cần được ghi riêng: lỗi khi chụp có thể liên quan thiết lập flash hoặc ứng dụng Camera, trong khi đèn pin không sáng cũng cần được kiểm tra độc lập. Một lần không sáng chưa đủ kết luận phải thay cụm camera hay đèn flash.</p><h2>Kiểm tra bên ngoài trước</h2><ul><li>Tháo ốp, miếng dán hoặc phụ kiện gắn quanh camera; đặc biệt loại có nam châm hoặc có thể che đèn flash.</li><li>Lau nhẹ vùng ống kính và đèn flash bằng khăn vi sợi sạch, khô. Không dùng vật nhọn hoặc chất lỏng đổ trực tiếp lên cụm camera.</li><li>Mở Trung tâm điều khiển và thử đèn pin. Sau đó mở Camera, chụp thử với thiết lập flash bật chủ động thay vì chỉ để Auto.</li><li>Khởi động lại iPhone và cập nhật iOS khi máy ổn định, đủ pin và đã sao lưu dữ liệu quan trọng.</li></ul><h2>Nguyên nhân khả dĩ</h2><p>Phụ kiện hoặc ốp có thể che đèn flash hay gây ảnh hưởng do nam châm đặt gần camera. Nếu flash chỉ hoạt động không đều, cần kiểm tra thiết lập Auto và thử bật flash chủ động. Nếu cả đèn pin lẫn flash khi chụp đều không hoạt động sau khi đã loại trừ phụ kiện và khởi động lại, có thể cần kiểm tra phần cứng. Rơi, va đập hoặc chất lỏng là thông tin cần ghi nhận, nhưng không tự xác định được linh kiện hỏng.</p><h2>Phương án xử lý</h2><p>Nếu lỗi biến mất sau khi tháo ốp hoặc phụ kiện, không cần mở máy; tư vấn khách đổi phụ kiện phù hợp và kiểm tra lại. Nếu chỉ lỗi trong một ứng dụng, thử Camera mặc định và ghi lại tên ứng dụng bị ảnh hưởng. Nếu đèn pin và flash vẫn không hoạt động, hoặc camera có thêm dấu hiệu đen màn, rung hay hình ảnh bất thường, chuyển kỹ thuật viên kiểm tra theo tài liệu iPhone 14 Repair Manual. Không tự ý thay camera, đèn flash hoặc can thiệp bo mạch chỉ dựa trên một triệu chứng.</p><h2>Hậu kiểm trước khi bàn giao</h2><p>Thử đèn pin từ Trung tâm điều khiển, chụp ảnh với flash tắt và bật chủ động, rồi kiểm tra flash ở chế độ Camera phù hợp. Xác nhận camera trước và sau vẫn mở, lấy nét và lưu ảnh bình thường. Ghi rõ phụ kiện đã tháo khi thử, điều kiện tái hiện lỗi và kết quả sau sửa. Nếu đã thay camera hoặc can thiệp khu vực camera trước/TrueDepth, kiểm tra Face ID riêng; không mặc định chức năng này vẫn bình thường.</p><h2>Cảnh báo và giới hạn kỹ thuật</h2><p>Sao lưu dữ liệu trước khi giao máy và thống nhất trước mọi thao tác có thể xóa dữ liệu. Không mở máy nếu pin phồng, máy nóng bất thường, có mùi lạ hoặc nghi đã vào nước; dừng sạc và chuyển kỹ thuật viên có chuyên môn xử lý an toàn. Việc mở máy có thể ảnh hưởng khả năng kháng nước; không cam kết giữ nguyên nếu chưa kiểm tra và thực hiện đúng quy trình. Bài này là hướng dẫn khoanh vùng, không phải quy trình tháo lắp hoặc kết luận thay linh kiện. Minh họa là hình giao diện gốc do MRSTUDY biên soạn, không phải ảnh sửa chữa thực tế.</p><p>Nguồn Apple Support được đối chiếu ngày 02/01/2027. Tài liệu sửa chữa iPhone 14 của Apple công bố ngày 20/01/2026.</p>"
+},
+
+{
   "id": "iphone-14-repair-assistant-hoan-tat-thay-linh-kien",
   "type": "repair",
   "sourceSite": "Apple Support",
