@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#101820"/>
+<rect x="70" y="70" width="1060" height="535" rx="34" fill="#172633" stroke="#536879" stroke-width="3"/>
+<text x="115" y="145" fill="#ffffff" font-family="Arial,sans-serif" font-size="38" font-weight="700">MRSTUDY · KIẾN THỨC iPAD</text>
+<rect x="140" y="190" width="370" height="345" rx="28" fill="#0b1118" stroke="#a9bdcc" stroke-width="8"/>
+<rect x="165" y="220" width="320" height="285" rx="12" fill="#e9f0f5"/>
+<text x="195" y="270" fill="#172633" font-family="Arial,sans-serif" font-size="23" font-weight="700">Cài đặt · Giới thiệu</text>
+<rect x="190" y="295" width="270" height="2" fill="#b5c3ce"/>
+<text x="195" y="340" fill="#172633" font-family="Arial,sans-serif" font-size="20">Lịch sử linh kiện</text>
+<rect x="195" y="360" width="235" height="42" rx="10" fill="#d7eee2"/>
+<text x="212" y="388" fill="#17623c" font-family="Arial,sans-serif" font-size="19" font-weight="700">Genuine · Chính hãng</text>
+<rect x="195" y="415" width="235" height="42" rx="10" fill="#f8e7c7"/>
+<text x="212" y="443" fill="#80520c" font-family="Arial,sans-serif" font-size="19" font-weight="700">Used · Đã qua sử dụng</text>
+<text x="565" y="270" fill="#ffffff" font-family="Arial,sans-serif" font-size="44" font-weight="700">Kiểm tra iPad</text>
+<text x="565" y="330" fill="#c9d6df" font-family="Arial,sans-serif" font-size="30">trước khi mua máy cũ</text>
+<path d="M570 390 H1030" stroke="#4fa3d1" stroke-width="5" stroke-linecap="round"/>
+<text x="565" y="445" fill="#dce8ef" font-family="Arial,sans-serif" font-size="24">Xem linh kiện · Đọc đúng nhãn</text>
+<text x="565" y="485" fill="#dce8ef" font-family="Arial,sans-serif" font-size="24">Đối chiếu model · Kiểm tra thực tế</text>
+<text x="565" y="555" fill="#8ea6b8" font-family="Arial,sans-serif" font-size="18">Minh họa gốc MRSTUDY · Không phải ảnh chụp iPadOS</text>
+</svg>
