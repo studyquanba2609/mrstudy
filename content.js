@@ -8,6 +8,30 @@ window.MRSTUDY_DATA = {
   ],
   articles:[
 {
+  "id": "ipad-kiem-tra-lich-su-linh-kien",
+  "type": "knowledge",
+  "title": "Kiểm tra lịch sử linh kiện iPad trước khi mua máy cũ",
+  "category": "Mẹo iPad",
+  "description": "Xem thông tin linh kiện được ghi nhận trên một số mẫu iPad và hiểu đúng giới hạn của lịch sử dịch vụ.",
+  "date": "2027-01-02",
+  "readTime": 3,
+  "tags": ["iPad", "máy cũ", "linh kiện", "Parts and Service History", "màn hình"],
+  "image": "./assets/knowledge/ipad-kiem-tra-lich-su-linh-kien.svg",
+  "imageAlt": "Minh họa gốc MRSTUDY về mục Lịch sử linh kiện và dịch vụ trên iPad; không phải ảnh chụp iPadOS",
+  "sources": [
+    {
+      "title": "Apple Support · iPad parts and service history · đối chiếu 02/01/2027",
+      "url": "https://support.apple.com/en-ie/117706"
+    },
+    {
+      "title": "Apple Support · iPhone Parts and Service History · đối chiếu 02/01/2027 (tham khảo cách giải thích nhãn)",
+      "url": "https://support.apple.com/vi-vn/102658"
+    }
+  ],
+  "body": "<p>Khi mua iPad đã qua sử dụng, người bán có thể nói máy còn nguyên bản hoặc đã thay một linh kiện. Trên một số mẫu iPad được hỗ trợ, bạn có thể đối chiếu thêm thông tin trong mục <strong>Lịch sử linh kiện và dịch vụ</strong> ở phần Giới thiệu. Đây là dữ liệu do hệ thống Apple ghi nhận, không phải bản kiểm định toàn diện chiếc máy.</p><h2>Mở mục lịch sử ở đâu?</h2><p>Trên iPad, vào <strong>Cài đặt → Cài đặt chung → Giới thiệu</strong>. Nếu thiết bị có linh kiện được ghi nhận đã thay thế hoặc có trạng thái cần hiển thị, phần Lịch sử linh kiện và dịch vụ sẽ xuất hiện. Apple lưu ý danh sách linh kiện có thể xem phụ thuộc model. Hướng dẫn hiện hành nêu các nhóm hỗ trợ khác nhau ở iPad Pro M4/M5, iPad Air M2/M3/M4, iPad mini A17 Pro/A20 Pro và iPad A16.</p><h2>Hiểu các nhãn chính</h2><ul><li><strong>Genuine (Chính hãng):</strong> Apple ghi nhận linh kiện thay thế là linh kiện chính hãng và quy trình được hoàn tất theo yêu cầu của hãng.</li><li><strong>Used (Đã qua sử dụng):</strong> linh kiện chính hãng đã từng được sử dụng hoặc lắp trên một iPad khác trước đó.</li><li><strong>Unknown (Không xác định):</strong> linh kiện có thể không chính hãng, hoạt động không như mong đợi hoặc chưa được xác minh/liên kết đúng cách sau sửa chữa.</li></ul><p>Không nên diễn giải một nhãn thành kết luận rằng toàn bộ iPad tốt hay xấu. Hãy xem nhãn nằm cạnh linh kiện nào và hỏi người bán về lịch sử tương ứng.</p><h2>Vì sao không thấy mục này?</h2><p>Apple cho biết mục lịch sử chỉ hiển thị khi iPad có linh kiện được thay thế hoặc có trạng thái cần ghi nhận. Vì vậy, không thấy mục này không chứng minh chắc chắn máy chưa từng sửa. Nếu một linh kiện được dịch vụ nhiều lần, thông tin hiển thị có thể chỉ là lần dịch vụ gần nhất.</p><h2>Checklist khi xem máy tại cửa hàng</h2><ol><li>Đối chiếu tên model trong Cài đặt → Cài đặt chung → Giới thiệu với danh sách model được Apple hỗ trợ.</li><li>Đọc từng nhãn trong Lịch sử linh kiện và dịch vụ; chụp lại màn hình nếu người bán đồng ý.</li><li>Kiểm tra thực tế màn hình, cảm ứng toàn vùng, camera, loa, micro, nút bấm và cổng sạc.</li><li>Hỏi chứng từ hoặc thông tin bảo hành cho linh kiện đã thay, nếu người bán có.</li><li>Kiểm tra Activation Lock và hoàn tất thiết lập hợp lệ trước khi thanh toán.</li></ol><p>Checklist kiểm tra thực tế là kinh nghiệm tư vấn của MRSTUDY, không phải phép thử xác thực linh kiện của Apple. Nếu thông tin trên máy và lời người bán không khớp, nên tạm hoãn giao dịch để làm rõ.</p><p>Nguồn Apple mô tả các model iPad và nhãn có thể xuất hiện; đối chiếu ngày 02/01/2027. Hình là minh họa gốc MRSTUDY, không phải ảnh chụp giao diện iPadOS.</p>"
+},
+
+{
   "id": "macbook-cu-kiem-tra-activation-lock",
   "type": "knowledge",
   "title": "Mua MacBook cũ: kiểm tra Activation Lock trước khi thanh toán",
